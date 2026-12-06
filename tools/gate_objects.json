@@ -1,0 +1,774 @@
+{
+ "objects": [
+  {
+   "gate": "Gate-ExitNautiloid",
+   "inst": "S_TUT_Helm_ControlPanel",
+   "uuid": "bcbba417-6403-40a6-aef6-6785d585df2a",
+   "label": "Helm control panel",
+   "level": "TUT_Avernus_C",
+   "x": -82.36,
+   "y": 18.13,
+   "z": -388.97
+  },
+  {
+   "gate": "Gate-WithersCrypt",
+   "inst": "S_CHA_OUTSIDE_Entrance_Door_000",
+   "uuid": "2647dac6-234b-4e6f-8321-f88e95359fc4",
+   "label": "Chapel entrance door",
+   "level": "WLD_Main_A",
+   "x": 284.41,
+   "y": 15.32,
+   "z": 372.69
+  },
+  {
+   "gate": "Gate-WithersCrypt",
+   "inst": "S_CHA_OUTSIDE_CryptHatch",
+   "uuid": "76d53fd7-dc26-4dde-822a-485e0f19937a",
+   "label": "Chapel crypt hatch",
+   "level": "WLD_Main_A",
+   "x": 318.07,
+   "y": 9.58,
+   "z": 364.01
+  },
+  {
+   "gate": "Gate-WithersCrypt",
+   "inst": "S_CHA_OUTSIDE_Crypt_Door",
+   "uuid": "d06d5638-c69a-4fcc-b996-c305acbb7ebf",
+   "label": "Chapel crypt door",
+   "level": "WLD_Main_A",
+   "x": 284.68,
+   "y": 2.23,
+   "z": 305.81
+  },
+  {
+   "gate": "Gate-WithersCrypt",
+   "inst": "S_CHA_OUTSIDE_Fissure_GrapplingVines_001",
+   "uuid": "c64eb1e0-cb5a-46a6-af3f-7bf2b2505e84",
+   "label": "Fissure vines",
+   "level": "WLD_Main_A",
+   "x": 284.8,
+   "y": 26.88,
+   "z": 342.57
+  },
+  {
+   "gate": "Gate-WithersCrypt",
+   "inst": "S_CHA_OUTSIDE_Fissure_Boulder",
+   "uuid": "29a94ca5-cede-4932-88c5-3942334e4990",
+   "label": "Fissure boulder",
+   "level": "WLD_Main_A",
+   "x": 284.8,
+   "y": 24.11,
+   "z": 342.56
+  },
+  {
+   "gate": "Gate-RuinedVillageWell",
+   "inst": "S_FOR_VillageWell",
+   "uuid": "21be1469-8f1c-4934-9235-112364aa3df9",
+   "label": "Village well",
+   "level": "WLD_Main_A",
+   "x": 20.18,
+   "y": 31.27,
+   "z": 400.17
+  },
+  {
+   "gate": "Gate-RuinedVillageWell",
+   "inst": "S_FOR_MasterworkOutsideDoor",
+   "uuid": "c899d16c-60b1-4339-b09f-8eb00e157be8",
+   "label": "Masterwork forge door",
+   "level": "WLD_Main_A",
+   "x": 46.67,
+   "y": 29.92,
+   "z": 413.64
+  },
+  {
+   "gate": "Gate-GoblinCamp",
+   "inst": "S_GOB_ThroneRoom_Door_Entrance",
+   "uuid": "bf8a7b29-383d-4344-bbe6-b72f10c1ba50",
+   "label": "Shattered Sanctum front door",
+   "level": "WLD_Main_A",
+   "x": -104.43,
+   "y": 10.68,
+   "z": 462.87
+  },
+  {
+   "gate": "Gate-GoblinCamp",
+   "inst": "S_GOB_Festivities_SecretEntrance_Door",
+   "uuid": "ddbb3184-e682-47b7-ac0f-94d631b3f3ed",
+   "label": "Shattered Sanctum secret door",
+   "level": "WLD_Main_A",
+   "x": -104.5,
+   "y": 22.0,
+   "z": 483.4
+  },
+  {
+   "gate": "Gate-Underdark",
+   "inst": "S_FOR_VillageWell",
+   "uuid": "21be1469-8f1c-4934-9235-112364aa3df9",
+   "label": "Village well",
+   "level": "WLD_Main_A",
+   "x": 20.18,
+   "y": 31.27,
+   "z": 400.17
+  },
+  {
+   "gate": "Gate-Underdark",
+   "inst": "S_FOR_MasterworkOutsideDoor",
+   "uuid": "c899d16c-60b1-4339-b09f-8eb00e157be8",
+   "label": "Masterwork forge door",
+   "level": "WLD_Main_A",
+   "x": 46.67,
+   "y": 29.92,
+   "z": 413.64
+  },
+  {
+   "gate": "Gate-HagsFireplace",
+   "inst": "S_HAG_HagLair_PortalToLair",
+   "uuid": "b9e148b4-7b9b-45e5-bef4-f0673fffc93e",
+   "label": "Teahouse fireplace",
+   "level": "WLD_Main_A",
+   "x": -78.23,
+   "y": -0.69,
+   "z": 273.8
+  },
+  {
+   "gate": "Gate-ZhentarimBasement",
+   "inst": "S_PLA_EscapingZhentarim_Hatch",
+   "uuid": "6f4de170-be4f-4bbb-bb37-69f2a5ddd929",
+   "label": "Zhentarim hideout hatch",
+   "level": "WLD_Main_A",
+   "x": -126.37,
+   "y": 37.76,
+   "z": 617.27
+  },
+  {
+   "gate": "Gate-Grymforge",
+   "inst": "S_UND_EbonLake_RaftAtCave_FullRaft",
+   "uuid": "a24aa852-9f72-48bc-8d94-7a92da7ca4c1",
+   "label": "Raft to Grymforge",
+   "level": "WLD_Main_A",
+   "x": -11.6,
+   "y": -0.2,
+   "z": -212.06
+  },
+  {
+   "gate": "Gate-MountainPass",
+   "inst": "S_PLA_TeleporterToCrecheFromPlains",
+   "uuid": "016525f4-0ddd-4cf1-85ab-3feaa6f6292a",
+   "label": "Mountain pass (Risen Road)",
+   "level": "WLD_Main_A",
+   "x": -178.24,
+   "y": 24.11,
+   "z": 540.21
+  },
+  {
+   "gate": "Gate-MountainPass",
+   "inst": "S_GOB_TeleporterToCrecheFromGoblinCamp",
+   "uuid": "a81232d7-af15-4c77-b0e1-d7e791fd463b",
+   "label": "Mountain pass (goblin camp)",
+   "level": "WLD_Main_A",
+   "x": -161.7,
+   "y": 24.6,
+   "z": 331.6
+  },
+  {
+   "gate": "Gate-Creche",
+   "inst": "S_TELEPORT_CrecheDungonEntrance",
+   "uuid": "f1e59d69-7dfd-42aa-b0eb-45e2db3129bc",
+   "label": "Creche entrance",
+   "level": "CRE_Main_A",
+   "x": 74.45,
+   "y": -0.78,
+   "z": 78.63
+  },
+  {
+   "gate": "Gate-Act2",
+   "inst": "S_UND_Elevator_Fort_ToShadowlands",
+   "uuid": "e48a9110-dabc-4471-bcae-3cc8aa57b8c5",
+   "label": "Grymforge elevator to Act 2",
+   "level": "WLD_Main_A",
+   "x": -595.58,
+   "y": 5.2,
+   "z": 381.85
+  },
+  {
+   "gate": "Gate-Act2",
+   "inst": "S_CRE_TeleporterToSCL02",
+   "uuid": "45ddbbd7-9316-477a-8e37-1d11256b40f6",
+   "label": "Mountain pass road to Act 2",
+   "level": "CRE_Main_A",
+   "x": -143.24,
+   "y": 46.19,
+   "z": -127.07
+  },
+  {
+   "gate": "Gate-LastLightBasement",
+   "inst": "S_Door_HavenCellarEntry",
+   "uuid": "0ab0a1e5-9a71-4038-94f9-6ad3f990a534",
+   "label": "Last Light Inn cellar door",
+   "level": "SCL_Main_A",
+   "x": -46.16,
+   "y": 19.4,
+   "z": 144.19
+  },
+  {
+   "gate": "Gate-ReithwinsMasonsGuild",
+   "inst": "S_TWN_MasonsGuild_HatchToBasement",
+   "uuid": "ccb81739-f582-406d-ae54-a4a46aab7030",
+   "label": "Mason's Guild basement hatch",
+   "level": "SCL_Main_A",
+   "x": -128.57,
+   "y": 25.93,
+   "z": 26.89
+  },
+  {
+   "gate": "Gate-SharTrials",
+   "inst": "S_TELEPORTDOOR_Invisible_A_MausoleumEntry",
+   "uuid": "2716d53b-ec00-4e80-a638-6475576eb5c1",
+   "label": "Grand Mausoleum entrance",
+   "level": "SCL_Main_A",
+   "x": -192.46,
+   "y": 37.52,
+   "z": 113.27
+  },
+  {
+   "gate": "Gate-SharTrials",
+   "inst": "S_SHA_NightsongPrison_ShadowfellEntranceHelper",
+   "uuid": "1fc893ad-277f-4bb3-914c-9bdef4ff0385",
+   "label": "Shadowfell entrance",
+   "level": "SCL_Main_A",
+   "x": -717.53,
+   "y": -61.91,
+   "z": -862.46
+  },
+  {
+   "gate": "Gate-ProgressiveMoonlightTowers-0",
+   "inst": "S_MOO_MainTowerEntrance",
+   "uuid": "c9007d4d-8dfe-4b1a-a8cd-7b489710d29e",
+   "label": "Moonrise front door",
+   "level": "SCL_Main_A",
+   "x": -152.4,
+   "y": 26.98,
+   "z": -145.09
+  },
+  {
+   "gate": "Gate-ProgressiveMoonlightTowers-0",
+   "inst": "DOOR_Single_Dungeon_Abbey_B_028",
+   "uuid": "1518702f-a47c-4032-abdf-f58738f68426",
+   "label": "Moonrise side door",
+   "level": "SCL_RuinsBattlefield_G",
+   "x": -113.3,
+   "y": 22.0,
+   "z": -173.67
+  },
+  {
+   "gate": "Gate-ProgressiveMoonlightTowers-0",
+   "inst": "DOOR_Single_Dungeon_Abbey_B_027",
+   "uuid": "74c3eec5-df87-4cc5-b8fc-11f3c446de35",
+   "label": "Moonrise back door A",
+   "level": "SCL_RuinsBattlefield_G",
+   "x": -192.07,
+   "y": 22.01,
+   "z": -200.84
+  },
+  {
+   "gate": "Gate-ProgressiveMoonlightTowers-0",
+   "inst": "DOOR_Single_Dungeon_Abbey_B_019",
+   "uuid": "521bb9c1-1de1-4e3d-9bd3-fe2fa2ad5c9f",
+   "label": "Moonrise back door B",
+   "level": "SCL_RuinsBattlefield_G",
+   "x": -130.68,
+   "y": 21.96,
+   "z": -208.6
+  },
+  {
+   "gate": "Gate-ProgressiveMoonlightTowers-0",
+   "inst": "DOOR_Single_Dungeon_Abbey_B_029",
+   "uuid": "e815e895-45dc-47cd-a011-4172c258e799",
+   "label": "Moonrise back door C",
+   "level": "SCL_RuinsBattlefield_G",
+   "x": -113.23,
+   "y": 22.0,
+   "z": -200.18
+  },
+  {
+   "gate": "Gate-ProgressiveMoonlightTowers-0",
+   "inst": "S_MOO_DockDoor",
+   "uuid": "ada141ae-e0a8-4915-a9c7-355093370992",
+   "label": "Moonrise prison dock door",
+   "level": "SCL_Main_A",
+   "x": -103.21,
+   "y": 8.34,
+   "z": -186.8
+  },
+  {
+   "gate": "Gate-ProgressiveMoonlightTowers-0",
+   "inst": "S_MOO_StairsToPrison",
+   "uuid": "78b1cd2c-0edb-441d-a389-6163ba7dba48",
+   "label": "Moonrise prison stairs",
+   "level": "SCL_Main_A",
+   "x": -173.15,
+   "y": 18.03,
+   "z": -200.32
+  },
+  {
+   "gate": "Gate-ProgressiveMoonlightTowers-1",
+   "inst": "S_MOO_RoofAccessDoor",
+   "uuid": "0eca4cd0-6fa5-421f-80e9-446c2b758606",
+   "label": "Moonrise roof door",
+   "level": "SCL_Main_A",
+   "x": -162.81,
+   "y": 38.61,
+   "z": -211.14
+  },
+  {
+   "gate": "Gate-ProgressiveMoonlightTowers-2",
+   "inst": "S_MOO_TentaclelessTeleporter",
+   "uuid": "c29cec63-82da-4579-b11d-75a5a08bbe1b",
+   "label": "Teleporter to the colony",
+   "level": "SCL_Main_A",
+   "x": -122.0,
+   "y": 73.9,
+   "z": -174.19
+  },
+  {
+   "gate": "Gate-ProgressiveMoonlightTowers-2",
+   "inst": "S_COL_Elevator_Controller",
+   "uuid": "38c76a3f-beaf-417b-be7e-62773c705c8f",
+   "label": "Colony elevator to Ketheric",
+   "level": "PLT_COL_Elevator",
+   "x": 2.91,
+   "y": 0.99,
+   "z": 0.54
+  },
+  {
+   "gate": "Gate-ProgressiveMoonlightTowers-2",
+   "inst": "S_COL_KethericShowdown_Door",
+   "uuid": "378bd363-b818-4326-9883-d5a9cd5a1fcc",
+   "label": "Door to Ketheric",
+   "level": "SCL_Main_A",
+   "x": 812.9,
+   "y": -43.36,
+   "z": -25.03
+  },
+  {
+   "gate": "Gate-Act3",
+   "inst": "S_TWN_ActExit",
+   "uuid": "4df293a7-c9b7-4be4-b4a9-42400ddbe209",
+   "label": "Act 3 exit",
+   "level": "SCL_Main_A",
+   "x": -289.97,
+   "y": 23.14,
+   "z": -13.35
+  },
+  {
+   "gate": "Gate-LowerCityEast",
+   "inst": "S_WYR_LevelSwapTeleporter_Heapside",
+   "uuid": "e10905f8-7b12-491f-aedb-bb9300cf721c",
+   "label": "Wyrm's Rock north transition to the Lower City",
+   "level": "BGO_Main_A",
+   "x": 2.67,
+   "y": 40.54,
+   "z": 275.62
+  },
+  {
+   "gate": "Gate-LowerCitySewers",
+   "inst": "S_Teleport_DEC_GEN_Manhole_B_001",
+   "uuid": "2088da19-8d27-4331-9602-11bdf78f7769",
+   "label": "Manhole, Lower City East",
+   "level": "CTY_Main_A",
+   "x": 127.65,
+   "y": 43.79,
+   "z": -30.25
+  },
+  {
+   "gate": "Gate-LowerCitySewers",
+   "inst": "S_Door_Teleport_Guildhall_Exit",
+   "uuid": "de4a18e0-4cfa-413e-bee6-978e459421a6",
+   "label": "Guildhall entrance, Lower City East",
+   "level": "CTY_Main_A",
+   "x": 62.21,
+   "y": 10.86,
+   "z": -97.76
+  },
+  {
+   "gate": "Gate-LowerCitySewers",
+   "inst": "S_LOW_DevilsFee_HatchToBasement",
+   "uuid": "6fb8cf28-dfe1-4259-8ccb-59ce7f805f28",
+   "label": "Devil's Fee hatch",
+   "level": "CTY_Main_A",
+   "x": -35.71,
+   "y": 37.34,
+   "z": 18.59
+  },
+  {
+   "gate": "Gate-LowerCitySewers",
+   "inst": "S_LOW_KurwinCoffin_TeleportMound",
+   "uuid": "8712c8d1-c013-4b6c-b626-0dcd66c85830",
+   "label": "Graveyard mound",
+   "level": "CTY_Main_A",
+   "x": 29.43,
+   "y": 41.15,
+   "z": 15.01
+  },
+  {
+   "gate": "Gate-LowerCitySewers",
+   "inst": "S_Teleport_DEC_GEN_Manhole_B_000",
+   "uuid": "9be87997-ac69-48ca-b78b-7f2ca4525a87",
+   "label": "Manhole, Lower City Central",
+   "level": "CTY_Main_A",
+   "x": -160.67,
+   "y": 24.46,
+   "z": -61.01
+  },
+  {
+   "gate": "Gate-LowerCitySewers",
+   "inst": "S_Teleport_DEC_GEN_Manhole_A_000",
+   "uuid": "b08b830a-a6f0-4b68-9cf3-09af8f6cabe0",
+   "label": "Manhole by Heapside prison",
+   "level": "CTY_Main_A",
+   "x": -1262.01,
+   "y": -0.04,
+   "z": 741.03
+  },
+  {
+   "gate": "Gate-LowerCitySewers",
+   "inst": "S_DOOR_Invisible_Prison_ToiletEscape",
+   "uuid": "93f71101-6b75-42d6-be2d-2b579e619e8e",
+   "label": "Heapside prison toilet escape",
+   "level": "CTY_Main_A",
+   "x": -1254.89,
+   "y": -0.12,
+   "z": 742.39
+  },
+  {
+   "gate": "Gate-LowerCitySewers",
+   "inst": "S_DOOR_Hatch_Dungeon_Abbey_A_000",
+   "uuid": "71d4d617-de81-4582-9428-9ce94af0d4b6",
+   "label": "Gardener's store room hatch, Lower City West",
+   "level": "CTY_Main_A",
+   "x": -1606.54,
+   "y": 0.0,
+   "z": 514.8
+  },
+  {
+   "gate": "Gate-LowerCitySewers",
+   "inst": "S_DOOR_Invisible_WarehouseDocksBasement_to_Sewer",
+   "uuid": "956e5881-43b4-4283-939b-d773829a73ef",
+   "label": "Flymm Cargo basement to sewers",
+   "level": "CTY_Main_A",
+   "x": -1098.34,
+   "y": 0.12,
+   "z": 334.81
+  },
+  {
+   "gate": "Gate-LowerCitySewers",
+   "inst": "S_Teleport_HatchElfsongBasement",
+   "uuid": "965b224a-50aa-4b5a-a330-a20e0281381c",
+   "label": "Knights of the Shield hideout to sewers",
+   "level": "BGO_ElfsongBasement_A",
+   "x": -23.46,
+   "y": -0.11,
+   "z": 64.83
+  },
+  {
+   "gate": "Gate-LowerCitySewers",
+   "inst": "S_DOOR_Invisible_A_CazadorSecret_toSewer",
+   "uuid": "fab6923e-6e2f-4ae3-8427-e0a2d1a4a471",
+   "label": "Cazador's dungeon to sewers",
+   "level": "CTY_Main_A",
+   "x": -1982.36,
+   "y": -5.86,
+   "z": 842.81
+  },
+  {
+   "gate": "Gate-ElfsongBasement",
+   "inst": "S_HatchtoElfsongbasement",
+   "uuid": "5755d423-07b6-4dd1-845c-23eff0bdf854",
+   "label": "Elfsong Tavern hatch",
+   "level": "CTY_Main_A",
+   "x": 57.19,
+   "y": 37.96,
+   "z": 7.51
+  },
+  {
+   "gate": "Gate-ElfsongBasement",
+   "inst": "S_Teleport_Ladder_SewerKoS",
+   "uuid": "0cde8901-1428-4522-98eb-97351ee4a31a",
+   "label": "Sewers ladder into the Knights of the Shield hideout",
+   "level": "BGO_UC_Sewer_D_Backup",
+   "x": 254.77,
+   "y": 23.84,
+   "z": 42.69
+  },
+  {
+   "gate": "Gate-SorcerousSundries",
+   "inst": "S_LOW_PortalToRamazith",
+   "uuid": "74a258c4-774f-49d2-a673-1389bca439b5",
+   "label": "Shop floor to Ramazith's Tower",
+   "level": "CTY_Main_A",
+   "x": 13.58,
+   "y": 30.61,
+   "z": -82.57
+  },
+  {
+   "gate": "Gate-SorcerousSundries",
+   "inst": "S_SorcSundries_BasementTeleport_001",
+   "uuid": "e3a08981-e43d-4a41-94dc-7af1aa378ece",
+   "label": "Sorcerous Sundries shop basement to the ruins",
+   "level": "CTY_Main_A",
+   "x": 6.74,
+   "y": 30.9,
+   "z": -71.62
+  },
+  {
+   "gate": "Gate-HouseOfHope",
+   "inst": "S_LOW_DevilsFee_PortalToHouseOfHope",
+   "uuid": "839e5ee7-1793-4a43-9e91-6da575e188ac",
+   "label": "Devil's Fee portal",
+   "level": "CTY_Main_A",
+   "x": -32.16,
+   "y": 44.17,
+   "z": 5.19
+  },
+  {
+   "gate": "Gate-MurderTribunal",
+   "inst": "S_LOW_MurderTribunal_CellarDoor",
+   "uuid": "1aa896d7-f2ad-4430-ab90-2dd00c876145",
+   "label": "Cundahollow house cellar door",
+   "level": "CTY_Main_A",
+   "x": 91.94,
+   "y": 40.49,
+   "z": 17.17
+  },
+  {
+   "gate": "Gate-MurderTribunal",
+   "inst": "S_LOW_MurderTribunal_Bookcase_Button",
+   "uuid": "2e18ba69-b6b1-486e-8acf-c24e32dac5b6",
+   "label": "Bookcase button to the Tribunal cellar",
+   "level": "CTY_Main_A",
+   "x": 86.22,
+   "y": 42.29,
+   "z": 14.28
+  },
+  {
+   "gate": "Gate-BlushingMermaid",
+   "inst": "S_LOW_BlushingMermaid_CellarDoor_Upstairs",
+   "uuid": "25633b00-cb37-43a6-97cc-707c1f9f4b83",
+   "label": "Tavern to cellar",
+   "level": "CTY_Main_A",
+   "x": -122.83,
+   "y": 22.21,
+   "z": -95.02
+  },
+  {
+   "gate": "Gate-BlushingMermaid",
+   "inst": "S_LOW_BlushingMermaid_CellarDoor_Upstairs_2",
+   "uuid": "3d43d839-e612-468a-8c9b-c186febce1cf",
+   "label": "Tavern to cellar",
+   "level": "CTY_Main_A",
+   "x": -125.58,
+   "y": 22.23,
+   "z": -95.58
+  },
+  {
+   "gate": "Gate-BlushingMermaid",
+   "inst": "S_BlushingMermaidCellar_SideDoor",
+   "uuid": "105c39e8-cd7d-4916-bd05-72d8356005cd",
+   "label": "Cellar side door",
+   "level": "CTY_Main_A",
+   "x": -2352.39,
+   "y": 4.87,
+   "z": -124.32
+  },
+  {
+   "gate": "Gate-BlushingMermaid",
+   "inst": "S_DOOR_BlushingMermaidCellar_Slider",
+   "uuid": "169715a2-b2ee-4551-a110-d8caf1a11d04",
+   "label": "Cellar sliding door",
+   "level": "CTY_Main_A",
+   "x": -2341.52,
+   "y": 4.56,
+   "z": -117.1
+  },
+  {
+   "gate": "Gate-CazadorPalace",
+   "inst": "S_LOW_CazadorsPalace_BackHallDoor",
+   "uuid": "5021c572-3a48-4fc4-ad7e-40e48fc3f8ed",
+   "label": "Central to the palace",
+   "level": "CTY_Main_A",
+   "x": -84.06,
+   "y": 55.51,
+   "z": 10.09
+  },
+  {
+   "gate": "Gate-CazadorPalace",
+   "inst": "S_DOOR_Invisible_A_CazadorSecret_toDungeon",
+   "uuid": "61cebd40-b770-4f29-9090-fa0b6777b1e4",
+   "label": "Sewers to Cazador's dungeon",
+   "level": "CTY_Main_A",
+   "x": -113.06,
+   "y": 12.38,
+   "z": 886.72
+  },
+  {
+   "gate": "Gate-CazadorPalace",
+   "inst": "S_Ladder_Metal_10n5H_A_CazPayload",
+   "uuid": "8f8aa7ee-09fa-48a8-b666-44e5d1862207",
+   "label": "Baldur's Mouth basement to the palace",
+   "level": "CTY_Main_A",
+   "x": -889.34,
+   "y": 44.0,
+   "z": 1080.0
+  },
+  {
+   "gate": "Gate-CazadorPalace",
+   "inst": "S_CazadorHatchFirst",
+   "uuid": "eca68075-da13-41bc-8567-1cab78d6739e",
+   "label": "Attic crawlspace to the palace",
+   "level": "CTY_Main_A",
+   "x": -719.97,
+   "y": 44.0,
+   "z": 1083.57
+  },
+  {
+   "gate": "Gate-CountingHouse",
+   "inst": "S_DOORTELEPORT_Vault_000",
+   "uuid": "38d32292-889b-4f3d-9841-ca318376ee06",
+   "label": "Counting House lobby to the vaults",
+   "level": "CTY_Main_A",
+   "x": -91.86,
+   "y": -3.03,
+   "z": -162.29
+  },
+  {
+   "gate": "Gate-SteelWatchFoundry",
+   "inst": "S_LOW_DoorToDriverPrep",
+   "uuid": "f50c202f-70c4-4b4e-8951-400de6b1a2bb",
+   "label": "Foundry ground floor into the works",
+   "level": "CTY_Main_A",
+   "x": -328.36,
+   "y": 2.7,
+   "z": -149.09
+  },
+  {
+   "gate": "Gate-SteelWatchFoundry",
+   "inst": "S_LOW_ElevatorToInstallRoom",
+   "uuid": "a637edb4-a14c-47f8-a4b8-e900ea1af5a2",
+   "label": "Elevator into the works",
+   "level": "CTY_Main_A",
+   "x": -305.91,
+   "y": 4.45,
+   "z": -149.01
+  },
+  {
+   "gate": "Gate-SteelWatchFoundry",
+   "inst": "S_LOW_FoundryFrontDoor",
+   "uuid": "98556121-7aba-4b50-9336-e183b9906650",
+   "label": "Front door (to the security office floor)",
+   "level": "CTY_Main_A",
+   "x": -252.63,
+   "y": 6.7,
+   "z": -149.16
+  },
+  {
+   "gate": "Gate-SteelWatchFoundry",
+   "inst": "S_LOW_FoundryFenceGateSide",
+   "uuid": "4fe3e877-380c-4878-a112-bfa53c83fe09",
+   "label": "Side fence gate",
+   "level": "CTY_Main_A",
+   "x": -234.56,
+   "y": 4.61,
+   "z": -180.33
+  },
+  {
+   "gate": "Gate-SteelWatchFoundry",
+   "inst": "S_LOW_FoundryVent_Outside",
+   "uuid": "f96e5a1c-d778-4eeb-a5a5-b2a02f471cca",
+   "label": "Vent",
+   "level": "CTY_Main_A",
+   "x": -247.42,
+   "y": 4.98,
+   "z": -125.69
+  },
+  {
+   "gate": "Gate-HouseOfGrief",
+   "inst": "S_LOW_GriefEntrance",
+   "uuid": "af780377-dc6e-4350-be13-3cdeeb93f20f",
+   "label": "Front entrance",
+   "level": "BGH_House_of_Grief",
+   "x": -25.25,
+   "y": 3.27,
+   "z": -2.48
+  },
+  {
+   "gate": "Gate-HouseOfGrief",
+   "inst": "S_LOW_GriefDoor",
+   "uuid": "1aa5ac36-b156-4efe-8214-2056381e5f0a",
+   "label": "Door",
+   "level": "BGH_House_of_Grief",
+   "x": -17.6,
+   "y": 2.67,
+   "z": 10.39
+  },
+  {
+   "gate": "Gate-HouseOfGrief",
+   "inst": "S_DOOR_Invisible_A_ToGrotto",
+   "uuid": "fb614206-fede-4849-969c-a2f71ab33c6a",
+   "label": "House to the Sharran grotto",
+   "level": "CTY_Main_A",
+   "x": -276.48,
+   "y": 27.28,
+   "z": 4.88
+  },
+  {
+   "gate": "Gate-UndercityRuins",
+   "inst": "S_TELEPORT_Ladder_AncientLairExit",
+   "uuid": "2cd95e02-7524-4705-a789-5632922a1a7a",
+   "label": "Ancient Lair exit ladder",
+   "level": "CTY_Main_A",
+   "x": -1390.32,
+   "y": 1.04,
+   "z": 91.28
+  },
+  {
+   "gate": "Gate-AncientLair",
+   "inst": "S_DOOR_Invisible_AncientLair_000",
+   "uuid": "c1e919e0-997c-4848-b2a8-bd59a382a892",
+   "label": "Sewers to the lair",
+   "level": "CTY_Main_A",
+   "x": -181.79,
+   "y": 19.08,
+   "z": 933.67
+  },
+  {
+   "gate": "Gate-AncientLair",
+   "inst": "DOOR_CTY_AncientLairEscape_001",
+   "uuid": "d90256b6-5ec5-427f-a819-b0a9a74deb35",
+   "label": "Undercity Ruins to the lair",
+   "level": "CTY_Main_A",
+   "x": -157.21,
+   "y": 20.09,
+   "z": 952.87
+  },
+  {
+   "gate": "Gate-AncientLair",
+   "inst": "S_LOW_AncientLairEntranceDoor",
+   "uuid": "13b8694c-dd66-486d-8487-3e7561e0ba21",
+   "label": "Lair entrance door",
+   "level": "CTY_Main_A",
+   "x": -1370.42,
+   "y": 0.55,
+   "z": 58.01
+  },
+  {
+   "gate": "Gate-Endgame",
+   "inst": "S_END_ToMorphicPoolBoat",
+   "uuid": "82964763-8581-4980-86b1-1ceeb287f43f",
+   "label": "The boat",
+   "level": "CTY_Main_A",
+   "x": -92.04,
+   "y": -32.59,
+   "z": 1157.64
+  }
+ ]
+}

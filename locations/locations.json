@@ -141,8 +141,8 @@
                 "map_locations": [
                     {
                         "map": "tutorial",
-                        "x": 644,
-                        "y": 233
+                        "x": 678,
+                        "y": 236
                     }
                 ]
             },
@@ -159,8 +159,8 @@
                 "map_locations": [
                     {
                         "map": "tutorial",
-                        "x": 643,
-                        "y": 262
+                        "x": 676,
+                        "y": 265
                     }
                 ]
             },
@@ -177,8 +177,8 @@
                 "map_locations": [
                     {
                         "map": "tutorial",
-                        "x": 619,
-                        "y": 217
+                        "x": 652,
+                        "y": 222
                     }
                 ]
             },
@@ -195,8 +195,8 @@
                 "map_locations": [
                     {
                         "map": "tutorial",
-                        "x": 533,
-                        "y": 250
+                        "x": 576,
+                        "y": 253
                     }
                 ]
             },
@@ -213,8 +213,8 @@
                 "map_locations": [
                     {
                         "map": "tutorial",
-                        "x": 539,
-                        "y": 221
+                        "x": 581,
+                        "y": 224
                     }
                 ]
             },
@@ -231,8 +231,8 @@
                 "map_locations": [
                     {
                         "map": "tutorial",
-                        "x": 561,
-                        "y": 255
+                        "x": 604,
+                        "y": 258
                     }
                 ]
             },
@@ -305,8 +305,8 @@
                 "map_locations": [
                     {
                         "map": "tutorial",
-                        "x": 759,
-                        "y": 170,
+                        "x": 780,
+                        "y": 181,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -327,8 +327,8 @@
                 "map_locations": [
                     {
                         "map": "tutorial",
-                        "x": 836,
-                        "y": 302,
+                        "x": 849,
+                        "y": 299,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -349,8 +349,8 @@
                 "map_locations": [
                     {
                         "map": "tutorial",
-                        "x": 865,
-                        "y": 386,
+                        "x": 875,
+                        "y": 375,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -371,10 +371,38 @@
                 "map_locations": [
                     {
                         "map": "tutorial",
-                        "x": 907,
-                        "y": 165,
+                        "x": 913,
+                        "y": 176,
                         "size": 12,
                         "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Nautiloid Control Panel — Helm control panel",
+                "sections": [
+                    {
+                        "name": "Helm control panel",
+                        "hosted_item": "gate_nautiloid_control_panel",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_nautiloid_control_panel"
+                ],
+                "map_locations": [
+                    {
+                        "map": "tutorial",
+                        "x": 565,
+                        "y": 245,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_nautiloid_control_panel"
+                        ]
                     }
                 ]
             }
@@ -11622,6 +11650,66 @@
                 "access_rules": [
                     "level_fragment:6,gate_blighted_village_well,gate_underdark"
                 ]
+            },
+            {
+                "name": "Locked: Blighted Village Well / Underdark — Masterwork forge door",
+                "sections": [
+                    {
+                        "name": "Masterwork forge door",
+                        "hosted_item": "gate_blighted_village_well,gate_underdark",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_blighted_village_well",
+                    "gate_underdark"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village",
+                        "x": 223,
+                        "y": 235,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_blighted_village_well",
+                            "gate_underdark"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Blighted Village Well / Underdark — Village well",
+                "sections": [
+                    {
+                        "name": "Village well",
+                        "hosted_item": "gate_blighted_village_well,gate_underdark",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_blighted_village_well",
+                    "gate_underdark"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village",
+                        "x": 168,
+                        "y": 263,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_blighted_village_well",
+                            "gate_underdark"
+                        ]
+                    }
+                ]
             }
         ],
         "access_rules": [
@@ -17136,6 +17224,34 @@
                         "y": 360,
                         "size": 12,
                         "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Zhentarim Basement — Zhentarim hideout hatch",
+                "sections": [
+                    {
+                        "name": "Zhentarim hideout hatch",
+                        "hosted_item": "gate_zhentarim_basement",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_zhentarim_basement"
+                ],
+                "map_locations": [
+                    {
+                        "map": "waukeen",
+                        "x": 52,
+                        "y": 196,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_zhentarim_basement"
+                        ]
                     }
                 ]
             }
@@ -24753,6 +24869,90 @@
                 "access_rules": [
                     "level_fragment:8,gate_goblin_camp"
                 ]
+            },
+            {
+                "name": "Locked: Mountain Pass — Mountain pass (goblin camp)",
+                "sections": [
+                    {
+                        "name": "Mountain pass (goblin camp)",
+                        "hosted_item": "gate_mountain_pass",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_mountain_pass"
+                ],
+                "map_locations": [
+                    {
+                        "map": "goblin_camp",
+                        "x": 84,
+                        "y": 469,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_mountain_pass"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Goblin Camp — Shattered Sanctum front door",
+                "sections": [
+                    {
+                        "name": "Shattered Sanctum front door",
+                        "hosted_item": "gate_goblin_camp",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_goblin_camp"
+                ],
+                "map_locations": [
+                    {
+                        "map": "goblin_camp",
+                        "x": 237,
+                        "y": 118,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_goblin_camp"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Goblin Camp — Shattered Sanctum secret door",
+                "sections": [
+                    {
+                        "name": "Shattered Sanctum secret door",
+                        "hosted_item": "gate_goblin_camp",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_goblin_camp"
+                ],
+                "map_locations": [
+                    {
+                        "map": "goblin_camp",
+                        "x": 237,
+                        "y": 63,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_goblin_camp"
+                        ]
+                    }
+                ]
             }
         ],
         "access_rules": [
@@ -30396,6 +30596,34 @@
                         "shape": "diamond"
                     }
                 ]
+            },
+            {
+                "name": "Locked: Grymforge — Raft to Grymforge",
+                "sections": [
+                    {
+                        "name": "Raft to Grymforge",
+                        "hosted_item": "gate_grymforge",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_grymforge"
+                ],
+                "map_locations": [
+                    {
+                        "map": "underdark",
+                        "x": 397,
+                        "y": 228,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_grymforge"
+                        ]
+                    }
+                ]
             }
         ],
         "access_rules": [
@@ -34717,6 +34945,34 @@
                         "shape": "diamond"
                     }
                 ]
+            },
+            {
+                "name": "Locked: Act 2 — Grymforge elevator to Act 2",
+                "sections": [
+                    {
+                        "name": "Grymforge elevator to Act 2",
+                        "hosted_item": "gate_act2",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_act2"
+                ],
+                "map_locations": [
+                    {
+                        "map": "grymforge",
+                        "x": 283,
+                        "y": 268,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_act2"
+                        ]
+                    }
+                ]
             }
         ],
         "access_rules": [
@@ -37259,6 +37515,90 @@
                         "y": 198,
                         "size": 12,
                         "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Creche — Creche entrance",
+                "sections": [
+                    {
+                        "name": "Creche entrance",
+                        "hosted_item": "gate_creche",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_creche"
+                ],
+                "map_locations": [
+                    {
+                        "map": "monastery",
+                        "x": 740,
+                        "y": 46,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_creche"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Mountain Pass — Mountain pass (Risen Road)",
+                "sections": [
+                    {
+                        "name": "Mountain pass (Risen Road)",
+                        "hosted_item": "gate_mountain_pass",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_mountain_pass"
+                ],
+                "map_locations": [
+                    {
+                        "map": "monastery",
+                        "x": 167,
+                        "y": 235,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_mountain_pass"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Act 2 — Mountain pass road to Act 2",
+                "sections": [
+                    {
+                        "name": "Mountain pass road to Act 2",
+                        "hosted_item": "gate_act2",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_act2"
+                ],
+                "map_locations": [
+                    {
+                        "map": "monastery",
+                        "x": 163,
+                        "y": 413,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_act2"
+                        ]
                     }
                 ]
             }
@@ -43667,6 +44007,174 @@
                 ],
                 "access_rules": [
                     "level_fragment:10,gate_underdark"
+                ]
+            },
+            {
+                "name": "Locked: Wither's Crypt — Chapel crypt door",
+                "sections": [
+                    {
+                        "name": "Chapel crypt door",
+                        "hosted_item": "gate_withers_crypt",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_withers_crypt"
+                ],
+                "map_locations": [
+                    {
+                        "map": "act1_interiors",
+                        "x": 103,
+                        "y": 182,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_withers_crypt"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Wither's Crypt — Chapel crypt hatch",
+                "sections": [
+                    {
+                        "name": "Chapel crypt hatch",
+                        "hosted_item": "gate_withers_crypt",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_withers_crypt"
+                ],
+                "map_locations": [
+                    {
+                        "map": "act1_interiors",
+                        "x": 177,
+                        "y": 53,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_withers_crypt"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Wither's Crypt — Chapel entrance door",
+                "sections": [
+                    {
+                        "name": "Chapel entrance door",
+                        "hosted_item": "gate_withers_crypt",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_withers_crypt"
+                ],
+                "map_locations": [
+                    {
+                        "map": "act1_interiors",
+                        "x": 103,
+                        "y": 34,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_withers_crypt"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Wither's Crypt — Fissure boulder",
+                "sections": [
+                    {
+                        "name": "Fissure boulder",
+                        "hosted_item": "gate_withers_crypt",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_withers_crypt"
+                ],
+                "map_locations": [
+                    {
+                        "map": "act1_interiors",
+                        "x": 103,
+                        "y": 101,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_withers_crypt"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Wither's Crypt — Fissure vines",
+                "sections": [
+                    {
+                        "name": "Fissure vines",
+                        "hosted_item": "gate_withers_crypt",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_withers_crypt"
+                ],
+                "map_locations": [
+                    {
+                        "map": "act1_interiors",
+                        "x": 104,
+                        "y": 101,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_withers_crypt"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Hag's Fireplace — Teahouse fireplace",
+                "sections": [
+                    {
+                        "name": "Teahouse fireplace",
+                        "hosted_item": "gate_hags_fireplace",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_hags_fireplace"
+                ],
+                "map_locations": [
+                    {
+                        "map": "act1_interiors",
+                        "x": 990,
+                        "y": 325,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_hags_fireplace"
+                        ]
+                    }
                 ]
             }
         ]
@@ -55351,6 +55859,90 @@
                         "shape": "diamond"
                     }
                 ]
+            },
+            {
+                "name": "Locked: Act 3 — Act 3 exit",
+                "sections": [
+                    {
+                        "name": "Act 3 exit",
+                        "hosted_item": "gate_act3",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_act3"
+                ],
+                "map_locations": [
+                    {
+                        "map": "west_act2",
+                        "x": 65,
+                        "y": 322,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_act3"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Shar Trials — Grand Mausoleum entrance",
+                "sections": [
+                    {
+                        "name": "Grand Mausoleum entrance",
+                        "hosted_item": "gate_shar_trials",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_shar_trials"
+                ],
+                "map_locations": [
+                    {
+                        "map": "west_act2",
+                        "x": 205,
+                        "y": 141,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_shar_trials"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Reithwin's Mason's Guild — Mason's Guild basement hatch",
+                "sections": [
+                    {
+                        "name": "Mason's Guild basement hatch",
+                        "hosted_item": "gate_reithwins_masons_guild",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_reithwins_masons_guild"
+                ],
+                "map_locations": [
+                    {
+                        "map": "west_act2",
+                        "x": 296,
+                        "y": 264,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_reithwins_masons_guild"
+                        ]
+                    }
+                ]
             }
         ],
         "access_rules": [
@@ -59728,6 +60320,34 @@
                 ],
                 "access_rules": [
                     "level_fragment:26,gate_last_light_basement"
+                ]
+            },
+            {
+                "name": "Locked: Last Light Basement — Last Light Inn cellar door",
+                "sections": [
+                    {
+                        "name": "Last Light Inn cellar door",
+                        "hosted_item": "gate_last_light_basement",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_last_light_basement"
+                ],
+                "map_locations": [
+                    {
+                        "map": "last_light",
+                        "x": 162,
+                        "y": 290,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_last_light_basement"
+                        ]
+                    }
                 ]
             }
         ],
@@ -65731,6 +66351,258 @@
                 ],
                 "access_rules": [
                     "level_fragment:26,gate_progressive_moonlight_towers:2"
+                ]
+            },
+            {
+                "name": "Locked: Moonlight Towers 1 — Moonrise back door A",
+                "sections": [
+                    {
+                        "name": "Moonrise back door A",
+                        "hosted_item": "gate_progressive_moonlight_towers",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_progressive_moonlight_towers:1"
+                ],
+                "map_locations": [
+                    {
+                        "map": "moonrise",
+                        "x": 88,
+                        "y": 337,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_progressive_moonlight_towers:1"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Moonlight Towers 1 — Moonrise back door B",
+                "sections": [
+                    {
+                        "name": "Moonrise back door B",
+                        "hosted_item": "gate_progressive_moonlight_towers",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_progressive_moonlight_towers:1"
+                ],
+                "map_locations": [
+                    {
+                        "map": "moonrise",
+                        "x": 240,
+                        "y": 356,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_progressive_moonlight_towers:1"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Moonlight Towers 1 — Moonrise back door C",
+                "sections": [
+                    {
+                        "name": "Moonrise back door C",
+                        "hosted_item": "gate_progressive_moonlight_towers",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_progressive_moonlight_towers:1"
+                ],
+                "map_locations": [
+                    {
+                        "map": "moonrise",
+                        "x": 283,
+                        "y": 335,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_progressive_moonlight_towers:1"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Moonlight Towers 1 — Moonrise front door",
+                "sections": [
+                    {
+                        "name": "Moonrise front door",
+                        "hosted_item": "gate_progressive_moonlight_towers",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_progressive_moonlight_towers:1"
+                ],
+                "map_locations": [
+                    {
+                        "map": "moonrise",
+                        "x": 186,
+                        "y": 199,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_progressive_moonlight_towers:1"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Moonlight Towers 1 — Moonrise prison dock door",
+                "sections": [
+                    {
+                        "name": "Moonrise prison dock door",
+                        "hosted_item": "gate_progressive_moonlight_towers",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_progressive_moonlight_towers:1"
+                ],
+                "map_locations": [
+                    {
+                        "map": "moonrise",
+                        "x": 308,
+                        "y": 302,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_progressive_moonlight_towers:1"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Moonlight Towers 1 — Moonrise prison stairs",
+                "sections": [
+                    {
+                        "name": "Moonrise prison stairs",
+                        "hosted_item": "gate_progressive_moonlight_towers",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_progressive_moonlight_towers:1"
+                ],
+                "map_locations": [
+                    {
+                        "map": "moonrise",
+                        "x": 135,
+                        "y": 336,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_progressive_moonlight_towers:1"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Moonlight Towers 2 — Moonrise roof door",
+                "sections": [
+                    {
+                        "name": "Moonrise roof door",
+                        "hosted_item": "gate_moonlight_tier2",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_progressive_moonlight_towers:2"
+                ],
+                "map_locations": [
+                    {
+                        "map": "moonrise",
+                        "x": 160,
+                        "y": 363,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_progressive_moonlight_towers:2"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Moonlight Towers 1 — Moonrise side door",
+                "sections": [
+                    {
+                        "name": "Moonrise side door",
+                        "hosted_item": "gate_progressive_moonlight_towers",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_progressive_moonlight_towers:1"
+                ],
+                "map_locations": [
+                    {
+                        "map": "moonrise",
+                        "x": 283,
+                        "y": 270,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_progressive_moonlight_towers:1"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Moonlight Towers 3 — Teleporter to the colony",
+                "sections": [
+                    {
+                        "name": "Teleporter to the colony",
+                        "hosted_item": "gate_moonlight_tier3",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_progressive_moonlight_towers:3"
+                ],
+                "map_locations": [
+                    {
+                        "map": "moonrise",
+                        "x": 262,
+                        "y": 271,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_progressive_moonlight_towers:3"
+                        ]
+                    }
                 ]
             }
         ],
@@ -72075,6 +72947,34 @@
                         "shape": "diamond"
                     }
                 ]
+            },
+            {
+                "name": "Locked: Shar Trials — Shadowfell entrance",
+                "sections": [
+                    {
+                        "name": "Shadowfell entrance",
+                        "hosted_item": "gate_shar_trials",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_shar_trials"
+                ],
+                "map_locations": [
+                    {
+                        "map": "shar_gauntlet",
+                        "x": 302,
+                        "y": 342,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_shar_trials"
+                        ]
+                    }
+                ]
             }
         ],
         "access_rules": [
@@ -74274,6 +75174,34 @@
                 ],
                 "access_rules": [
                     "level_fragment:30,gate_progressive_moonlight_towers:3"
+                ]
+            },
+            {
+                "name": "Locked: Moonlight Towers 3 — Door to Ketheric",
+                "sections": [
+                    {
+                        "name": "Door to Ketheric",
+                        "hosted_item": "gate_moonlight_tier3",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_progressive_moonlight_towers:3"
+                ],
+                "map_locations": [
+                    {
+                        "map": "mindflayer",
+                        "x": 587,
+                        "y": 233,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_progressive_moonlight_towers:3"
+                        ]
+                    }
                 ]
             }
         ],
@@ -91236,6 +92164,34 @@
                         "y": 159,
                         "size": 12,
                         "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Lower City East — Wyrm's Rock north transition to the Lower City",
+                "sections": [
+                    {
+                        "name": "Wyrm's Rock north transition to the Lower City",
+                        "hosted_item": "gate_lower_city_east",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_lower_city_east"
+                ],
+                "map_locations": [
+                    {
+                        "map": "wyrms_crossing",
+                        "x": 260,
+                        "y": 61,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_lower_city_east"
+                        ]
                     }
                 ]
             }
@@ -110122,6 +111078,454 @@
                 "access_rules": [
                     "level_fragment:38,gate_murder_tribunal,gate_lower_city_east"
                 ]
+            },
+            {
+                "name": "Locked: Murder Tribunal — Bookcase button to the Tribunal cellar",
+                "sections": [
+                    {
+                        "name": "Bookcase button to the Tribunal cellar",
+                        "hosted_item": "gate_murder_tribunal",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_murder_tribunal"
+                ],
+                "map_locations": [
+                    {
+                        "map": "lower_city_east",
+                        "x": 695,
+                        "y": 102,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_murder_tribunal"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Cazador's Palace — Central to the palace",
+                "sections": [
+                    {
+                        "name": "Central to the palace",
+                        "hosted_item": "gate_cazadors_palace",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_cazadors_palace"
+                ],
+                "map_locations": [
+                    {
+                        "map": "lower_city_east",
+                        "x": 485,
+                        "y": 107,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_cazadors_palace"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Counting House — Counting House lobby to the vaults",
+                "sections": [
+                    {
+                        "name": "Counting House lobby to the vaults",
+                        "hosted_item": "gate_counting_house",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_counting_house"
+                ],
+                "map_locations": [
+                    {
+                        "map": "lower_city_east",
+                        "x": 476,
+                        "y": 319,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_counting_house"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Murder Tribunal — Cundahollow house cellar door",
+                "sections": [
+                    {
+                        "name": "Cundahollow house cellar door",
+                        "hosted_item": "gate_murder_tribunal",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_murder_tribunal"
+                ],
+                "map_locations": [
+                    {
+                        "map": "lower_city_east",
+                        "x": 702,
+                        "y": 98,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_murder_tribunal"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Lower City Sewers — Devil's Fee hatch",
+                "sections": [
+                    {
+                        "name": "Devil's Fee hatch",
+                        "hosted_item": "gate_lower_city_sewers",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_lower_city_sewers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "lower_city_east",
+                        "x": 545,
+                        "y": 97,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_lower_city_sewers"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: House of Hope — Devil's Fee portal",
+                "sections": [
+                    {
+                        "name": "Devil's Fee portal",
+                        "hosted_item": "gate_house_of_hope",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_house_of_hope"
+                ],
+                "map_locations": [
+                    {
+                        "map": "lower_city_east",
+                        "x": 549,
+                        "y": 113,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_house_of_hope"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Elfsong Basement — Elfsong Tavern hatch",
+                "sections": [
+                    {
+                        "name": "Elfsong Tavern hatch",
+                        "hosted_item": "gate_elfsong_basement",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_elfsong_basement"
+                ],
+                "map_locations": [
+                    {
+                        "map": "lower_city_east",
+                        "x": 659,
+                        "y": 110,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_elfsong_basement"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Lower City Sewers — Graveyard mound",
+                "sections": [
+                    {
+                        "name": "Graveyard mound",
+                        "hosted_item": "gate_lower_city_sewers",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_lower_city_sewers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "lower_city_east",
+                        "x": 625,
+                        "y": 101,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_lower_city_sewers"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Lower City Sewers — Guildhall entrance, Lower City East",
+                "sections": [
+                    {
+                        "name": "Guildhall entrance, Lower City East",
+                        "hosted_item": "gate_lower_city_sewers",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_lower_city_sewers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "lower_city_east",
+                        "x": 665,
+                        "y": 240,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_lower_city_sewers"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Lower City Sewers — Manhole, Lower City Central",
+                "sections": [
+                    {
+                        "name": "Manhole, Lower City Central",
+                        "hosted_item": "gate_lower_city_sewers",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_lower_city_sewers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "lower_city_east",
+                        "x": 391,
+                        "y": 194,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_lower_city_sewers"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Lower City Sewers — Manhole, Lower City East",
+                "sections": [
+                    {
+                        "name": "Manhole, Lower City East",
+                        "hosted_item": "gate_lower_city_sewers",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_lower_city_sewers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "lower_city_east",
+                        "x": 745,
+                        "y": 157,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_lower_city_sewers"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Sorcerous Sundries — Shop floor to Ramazith's Tower",
+                "sections": [
+                    {
+                        "name": "Shop floor to Ramazith's Tower",
+                        "hosted_item": "gate_sorcerous_sundries",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_sorcerous_sundries"
+                ],
+                "map_locations": [
+                    {
+                        "map": "lower_city_east",
+                        "x": 605,
+                        "y": 221,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_sorcerous_sundries"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Steel Watch Foundry — Side fence gate",
+                "sections": [
+                    {
+                        "name": "Side fence gate",
+                        "hosted_item": "gate_steel_watch_foundry",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_steel_watch_foundry"
+                ],
+                "map_locations": [
+                    {
+                        "map": "lower_city_east",
+                        "x": 300,
+                        "y": 341,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_steel_watch_foundry"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Sorcerous Sundries — Sorcerous Sundries shop basement to the ruins",
+                "sections": [
+                    {
+                        "name": "Sorcerous Sundries shop basement to the ruins",
+                        "hosted_item": "gate_sorcerous_sundries",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_sorcerous_sundries"
+                ],
+                "map_locations": [
+                    {
+                        "map": "lower_city_east",
+                        "x": 597,
+                        "y": 208,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_sorcerous_sundries"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Blushing Mermaid — Tavern to cellar",
+                "sections": [
+                    {
+                        "name": "Tavern to cellar",
+                        "hosted_item": "gate_blushing_mermaid",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_blushing_mermaid"
+                ],
+                "map_locations": [
+                    {
+                        "map": "lower_city_east",
+                        "x": 434,
+                        "y": 237,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_blushing_mermaid"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Blushing Mermaid — Tavern to cellar #2",
+                "sections": [
+                    {
+                        "name": "Tavern to cellar",
+                        "hosted_item": "gate_blushing_mermaid",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_blushing_mermaid"
+                ],
+                "map_locations": [
+                    {
+                        "map": "lower_city_east",
+                        "x": 438,
+                        "y": 236,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_blushing_mermaid"
+                        ]
+                    }
+                ]
             }
         ],
         "access_rules": [
@@ -117123,6 +118527,202 @@
                 "access_rules": [
                     "level_fragment:38,gate_murder_tribunal,gate_undercity_ruins,gate_lower_city_sewers"
                 ]
+            },
+            {
+                "name": "Locked: Undercity Ruins — Ancient Lair exit ladder",
+                "sections": [
+                    {
+                        "name": "Ancient Lair exit ladder",
+                        "hosted_item": "gate_undercity_ruins",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_undercity_ruins"
+                ],
+                "map_locations": [
+                    {
+                        "map": "lower_city_sewers",
+                        "x": 491,
+                        "y": 64,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_undercity_ruins"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Ancient Lair — Lair entrance door",
+                "sections": [
+                    {
+                        "name": "Lair entrance door",
+                        "hosted_item": "gate_ancient_lair",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_ancient_lair"
+                ],
+                "map_locations": [
+                    {
+                        "map": "lower_city_sewers",
+                        "x": 539,
+                        "y": 144,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_ancient_lair"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Elfsong Basement — Sewers ladder into the Knights of the Shield hideout",
+                "sections": [
+                    {
+                        "name": "Sewers ladder into the Knights of the Shield hideout",
+                        "hosted_item": "gate_elfsong_basement",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_elfsong_basement"
+                ],
+                "map_locations": [
+                    {
+                        "map": "lower_city_sewers",
+                        "x": 907,
+                        "y": 195,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_elfsong_basement"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Cazador's Palace — Sewers to Cazador's dungeon",
+                "sections": [
+                    {
+                        "name": "Sewers to Cazador's dungeon",
+                        "hosted_item": "gate_cazadors_palace",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_cazadors_palace"
+                ],
+                "map_locations": [
+                    {
+                        "map": "lower_city_sewers",
+                        "x": 821,
+                        "y": 147,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_cazadors_palace"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Ancient Lair — Sewers to the lair",
+                "sections": [
+                    {
+                        "name": "Sewers to the lair",
+                        "hosted_item": "gate_ancient_lair",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_ancient_lair"
+                ],
+                "map_locations": [
+                    {
+                        "map": "lower_city_sewers",
+                        "x": 785,
+                        "y": 123,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_ancient_lair"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Endgame — The boat",
+                "sections": [
+                    {
+                        "name": "The boat",
+                        "hosted_item": "gate_endgame",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_endgame"
+                ],
+                "map_locations": [
+                    {
+                        "map": "lower_city_sewers",
+                        "x": 134,
+                        "y": 111,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_endgame"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Ancient Lair — Undercity Ruins to the lair",
+                "sections": [
+                    {
+                        "name": "Undercity Ruins to the lair",
+                        "hosted_item": "gate_ancient_lair",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_ancient_lair"
+                ],
+                "map_locations": [
+                    {
+                        "map": "lower_city_sewers",
+                        "x": 798,
+                        "y": 113,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_ancient_lair"
+                        ]
+                    }
+                ]
             }
         ],
         "access_rules": [
@@ -119112,6 +120712,34 @@
                         "y": 358,
                         "size": 12,
                         "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Lower City Sewers — Knights of the Shield hideout to sewers",
+                "sections": [
+                    {
+                        "name": "Knights of the Shield hideout to sewers",
+                        "hosted_item": "gate_lower_city_sewers",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_lower_city_sewers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "elfsong_basement",
+                        "x": 640,
+                        "y": 132,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_lower_city_sewers"
+                        ]
                     }
                 ]
             }
@@ -125027,6 +126655,62 @@
                         "shape": "diamond"
                     }
                 ]
+            },
+            {
+                "name": "Locked: Cazador's Palace — Attic crawlspace to the palace",
+                "sections": [
+                    {
+                        "name": "Attic crawlspace to the palace",
+                        "hosted_item": "gate_cazadors_palace",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_cazadors_palace"
+                ],
+                "map_locations": [
+                    {
+                        "map": "cazador",
+                        "x": 868,
+                        "y": 207,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_cazadors_palace"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Cazador's Palace — Baldur's Mouth basement to the palace",
+                "sections": [
+                    {
+                        "name": "Baldur's Mouth basement to the palace",
+                        "hosted_item": "gate_cazadors_palace",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_cazadors_palace"
+                ],
+                "map_locations": [
+                    {
+                        "map": "cazador",
+                        "x": 648,
+                        "y": 222,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_cazadors_palace"
+                        ]
+                    }
+                ]
             }
         ],
         "access_rules": [
@@ -125746,6 +127430,118 @@
                         "map": "steel_watch_foundry",
                         "x": 709,
                         "y": 405
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Steel Watch Foundry — Elevator into the works",
+                "sections": [
+                    {
+                        "name": "Elevator into the works",
+                        "hosted_item": "gate_steel_watch_foundry",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_steel_watch_foundry"
+                ],
+                "map_locations": [
+                    {
+                        "map": "steel_watch_foundry",
+                        "x": 648,
+                        "y": 142,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_steel_watch_foundry"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Steel Watch Foundry — Foundry ground floor into the works",
+                "sections": [
+                    {
+                        "name": "Foundry ground floor into the works",
+                        "hosted_item": "gate_steel_watch_foundry",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_steel_watch_foundry"
+                ],
+                "map_locations": [
+                    {
+                        "map": "steel_watch_foundry",
+                        "x": 594,
+                        "y": 142,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_steel_watch_foundry"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Steel Watch Foundry — Front door (to the security office floor)",
+                "sections": [
+                    {
+                        "name": "Front door (to the security office floor)",
+                        "hosted_item": "gate_steel_watch_foundry",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_steel_watch_foundry"
+                ],
+                "map_locations": [
+                    {
+                        "map": "steel_watch_foundry",
+                        "x": 777,
+                        "y": 143,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_steel_watch_foundry"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Steel Watch Foundry — Vent",
+                "sections": [
+                    {
+                        "name": "Vent",
+                        "hosted_item": "gate_steel_watch_foundry",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_steel_watch_foundry"
+                ],
+                "map_locations": [
+                    {
+                        "map": "steel_watch_foundry",
+                        "x": 790,
+                        "y": 86,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_steel_watch_foundry"
+                        ]
                     }
                 ]
             }
@@ -128388,6 +130184,34 @@
                         "y": 341,
                         "size": 12,
                         "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Lower City Sewers — Flymm Cargo basement to sewers",
+                "sections": [
+                    {
+                        "name": "Flymm Cargo basement to sewers",
+                        "hosted_item": "gate_lower_city_sewers",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_lower_city_sewers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "iron_throne",
+                        "x": 536,
+                        "y": 250,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_lower_city_sewers"
+                        ]
                     }
                 ]
             }
@@ -140644,6 +142468,146 @@
                 "access_rules": [
                     "level_fragment:38,gate_murder_tribunal,gate_lower_city_east"
                 ]
+            },
+            {
+                "name": "Locked: Blushing Mermaid — Cellar side door",
+                "sections": [
+                    {
+                        "name": "Cellar side door",
+                        "hosted_item": "gate_blushing_mermaid",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_blushing_mermaid"
+                ],
+                "map_locations": [
+                    {
+                        "map": "lower_city_interiors",
+                        "x": 1540,
+                        "y": 305,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_blushing_mermaid"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Blushing Mermaid — Cellar sliding door",
+                "sections": [
+                    {
+                        "name": "Cellar sliding door",
+                        "hosted_item": "gate_blushing_mermaid",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_blushing_mermaid"
+                ],
+                "map_locations": [
+                    {
+                        "map": "lower_city_interiors",
+                        "x": 1558,
+                        "y": 294,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_blushing_mermaid"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Lower City Sewers — Gardener's store room hatch, Lower City West",
+                "sections": [
+                    {
+                        "name": "Gardener's store room hatch, Lower City West",
+                        "hosted_item": "gate_lower_city_sewers",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_lower_city_sewers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "lower_city_interiors",
+                        "x": 1054,
+                        "y": 299,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_lower_city_sewers"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Lower City Sewers — Heapside prison toilet escape",
+                "sections": [
+                    {
+                        "name": "Heapside prison toilet escape",
+                        "hosted_item": "gate_lower_city_sewers",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_lower_city_sewers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "lower_city_interiors",
+                        "x": 1603,
+                        "y": 150,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_lower_city_sewers"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: Lower City Sewers — Manhole by Heapside prison",
+                "sections": [
+                    {
+                        "name": "Manhole by Heapside prison",
+                        "hosted_item": "gate_lower_city_sewers",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_lower_city_sewers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "lower_city_interiors",
+                        "x": 1589,
+                        "y": 153,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_lower_city_sewers"
+                        ]
+                    }
+                ]
             }
         ]
     },
@@ -145329,6 +147293,118 @@
                 ],
                 "access_rules": [
                     "level_fragment:34"
+                ]
+            },
+            {
+                "name": "Locked: Lower City Sewers — Cazador's dungeon to sewers",
+                "sections": [
+                    {
+                        "name": "Cazador's dungeon to sewers",
+                        "hosted_item": "gate_lower_city_sewers",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_lower_city_sewers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "act3_interiors",
+                        "x": 1025,
+                        "y": 377,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_lower_city_sewers"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: House of Grief — Door",
+                "sections": [
+                    {
+                        "name": "Door",
+                        "hosted_item": "gate_house_of_grief",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_house_of_grief"
+                ],
+                "map_locations": [
+                    {
+                        "map": "act3_interiors",
+                        "x": 602,
+                        "y": 549,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_house_of_grief"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: House of Grief — Front entrance",
+                "sections": [
+                    {
+                        "name": "Front entrance",
+                        "hosted_item": "gate_house_of_grief",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_house_of_grief"
+                ],
+                "map_locations": [
+                    {
+                        "map": "act3_interiors",
+                        "x": 607,
+                        "y": 605,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_house_of_grief"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Locked: House of Grief — House to the Sharran grotto",
+                "sections": [
+                    {
+                        "name": "House to the Sharran grotto",
+                        "hosted_item": "gate_house_of_grief",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_house_of_grief"
+                ],
+                "map_locations": [
+                    {
+                        "map": "act3_interiors",
+                        "x": 562,
+                        "y": 549,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_house_of_grief"
+                        ]
+                    }
                 ]
             }
         ]

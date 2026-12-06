@@ -1121,6 +1121,7 @@ def emit_locations_json(
     extra_regions: dict[str, tuple[str, ...]] | None = None,
     container_rows: dict[str, list[dict]] | None = None,
     container_out: dict | None = None,
+    locks: dict | None = None,
 ) -> list:
     """Return the locations.json payload as a Python list.
 
@@ -1283,6 +1284,16 @@ def emit_locations_json(
         if container_rows and container_rows.get(slug):
             children.extend(_container_children(
                 slug, display, container_rows[slug], used_xy, quest_grid_idx, container_out))
+        if locks:
+            import container_pins as CP
+            import gate_pins as GP
+            mine = [p for p in locks["placed"] if p["tab"] == slug]
+            if mine:
+                kids = GP.build_lock_children(
+                    mine, locks["names"], locks["codes"], CP._project, CP._free_pixel,
+                    map_dims_for, map_size_for, used_xy, sanitize_for_code_path).get(slug, [])
+                children.extend(kids)
+                locks["count"] = locks.get("count", 0) + len(kids)
         region_rule = access_rule_for(slug)
         if region_rule:
             # PopTracker access_rules entries are AND-joined within a single
@@ -1589,6 +1600,26 @@ def main(argv: list[str] | None = None) -> int:
         print(f"[OK] Containers: {len(rows)} selected rows across {len(container_by_tab)} tabs "
               f"({moved} on Interiors tabs).")
 
+    # Lock pins (tools/gate_pins.py): the objects BlockEntrances gates lock.
+    import gate_pins as GP
+    import container_pins as CP
+    import project as P
+    locks = None
+    gate_objs = GP.load_gate_objects(args.pack_root)
+    if gate_objs:
+        items_json = json.loads((args.pack_root / "items" / "items.json").read_text(encoding="utf-8"))
+        codes = set()
+        for it in items_json:
+            for c in [it.get("codes", "")] + [s.get("codes", "") for s in it.get("stages", [])]:
+                codes.update(x.strip() for x in c.split(",") if x.strip())
+        world_xz = CP.load_container_module(args.apworld).world_xz
+        placed, unplaced = GP.route(gate_objs, P.load_projections(args.pack_root), world_xz,
+                                    MAP_SPLITS, set(REGION_ORDER))
+        locks = {"placed": placed, "names": GP.gate_item_names(args.apworld), "codes": codes}
+        print(f"[OK] Locks: {len(placed)} of {len(gate_objs)} gate objects placed on a map.")
+        for u in unplaced:
+            print(f"     not placed: {u}")
+
     if args.check:
         print("[OK] --check passed; no files written.")
         return 0
@@ -1619,7 +1650,9 @@ def main(argv: list[str] | None = None) -> int:
                emit_locations_json(by_region, npc_pins, overworld_pins,
                                    merged_origin_by_id(args.apworld),
                                    parse_location_extra_regions(args.apworld),
-                                   container_by_tab, container_out))
+                                   container_by_tab, container_out, locks))
+    if locks:
+        print(f"[OK] Lock pins: {locks.get('count', 0)}")
     n_cont = len(container_out.get("pairs", []))
     print(f"[OK] Wrote locations/locations.json ({len(locations)} sections + {n_cont} container sections)")
     if n_cont:

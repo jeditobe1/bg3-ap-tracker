@@ -168,6 +168,29 @@
         ]
     },
     {
+        "name": "Show Locks",
+        "type": "progressive",
+        "allow_disabled": false,
+        "loop": true,
+        "initial_stage_idx": 0,
+        "stages": [
+            { "name": "Show Locks: on",  "img": "images/items/block_entrances_on.png",  "codes": "show_locks" },
+            { "name": "Show Locks: off", "img": "images/items/block_entrances_off.png", "codes": "", "inherit_codes": false }
+        ]
+    },
+    {
+        "name": "Moonlight Towers: tier 2 open",
+        "type": "toggle",
+        "img": "images/items/gate_progressive_moonlight_towers.png",
+        "codes": "gate_moonlight_tier2"
+    },
+    {
+        "name": "Moonlight Towers: tier 3 open",
+        "type": "toggle",
+        "img": "images/items/gate_progressive_moonlight_towers.png",
+        "codes": "gate_moonlight_tier3"
+    },
+    {
         "name": "Block Entrances (Region Locking)",
         "type": "toggle",
         "img": "images/items/block_entrances_on.png",

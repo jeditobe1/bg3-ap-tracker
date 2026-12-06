@@ -293,7 +293,7 @@ REGION_DEFINITIONS = {
                 # area, where the prologue's chests are (x 34..61,
                 # z -442..-360); a frame that stopped at the helm left
                 # them in the bottom panel.
-                "world_bbox_override": (-95.0, -455.0, 80.0, -345.0),
+                "world_bbox_override": (-115.0, -455.0, 80.0, -345.0),
                 "cell": (1, 0, 1, 1),
             },
         ],
