@@ -141,8 +141,8 @@
                 "map_locations": [
                     {
                         "map": "tutorial",
-                        "x": 756,
-                        "y": 290
+                        "x": 644,
+                        "y": 233
                     }
                 ]
             },
@@ -159,8 +159,8 @@
                 "map_locations": [
                     {
                         "map": "tutorial",
-                        "x": 759,
-                        "y": 318
+                        "x": 643,
+                        "y": 262
                     }
                 ]
             },
@@ -177,8 +177,8 @@
                 "map_locations": [
                     {
                         "map": "tutorial",
-                        "x": 731,
-                        "y": 269
+                        "x": 619,
+                        "y": 217
                     }
                 ]
             },
@@ -195,8 +195,8 @@
                 "map_locations": [
                     {
                         "map": "tutorial",
-                        "x": 617,
-                        "y": 305
+                        "x": 533,
+                        "y": 250
                     }
                 ]
             },
@@ -213,8 +213,8 @@
                 "map_locations": [
                     {
                         "map": "tutorial",
-                        "x": 631,
-                        "y": 279
+                        "x": 539,
+                        "y": 221
                     }
                 ]
             },
@@ -231,8 +231,8 @@
                 "map_locations": [
                     {
                         "map": "tutorial",
-                        "x": 645,
-                        "y": 311
+                        "x": 561,
+                        "y": 255
                     }
                 ]
             },
@@ -305,26 +305,38 @@
                 "map_locations": [
                     {
                         "map": "tutorial",
-                        "x": 908,
-                        "y": 207,
+                        "x": 759,
+                        "y": 170,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Nautiloid — Chests & bags (unmapped: TUT_Avernus_C) #1",
+                "name": "Nautiloid — Chests & bags #2",
                 "sections": [
-                    {
-                        "name": "Nautiloid: Cartilaginous Chest 1 (61, -360)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
                     {
                         "name": "Nautiloid: Cartilaginous Chest 2 (34, -411)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "tutorial",
+                        "x": 836,
+                        "y": 302,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Nautiloid — Chests & bags #3",
+                "sections": [
                     {
                         "name": "Nautiloid: Cartilaginous Chest 3 (45, -442)",
                         "chest_unopened_img": "images/items/container_chest.png",
@@ -337,8 +349,30 @@
                 "map_locations": [
                     {
                         "map": "tutorial",
-                        "x": 32,
-                        "y": 568,
+                        "x": 865,
+                        "y": 386,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Nautiloid — Chests & bags #4",
+                "sections": [
+                    {
+                        "name": "Nautiloid: Cartilaginous Chest 1 (61, -360)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "tutorial",
+                        "x": 907,
+                        "y": 165,
                         "size": 12,
                         "shape": "diamond"
                     }

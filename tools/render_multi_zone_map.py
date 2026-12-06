@@ -289,8 +289,11 @@ REGION_DEFINITIONS = {
                 "patch_building": ["Nautiloid"],
                 "patch_floors": [1],
                 # Helm chars cluster at x[-76,-37] z[-394,-380] (~40x14
-                # world). Bbox covers the helm symbol + immediate deck.
-                "world_bbox_override": (-115.0, -415.0, 5.0, -360.0),
+                # world). The frame runs east past the helm to the wake-up
+                # area, where the prologue's chests are (x 34..61,
+                # z -442..-360); a frame that stopped at the helm left
+                # them in the bottom panel.
+                "world_bbox_override": (-95.0, -455.0, 80.0, -345.0),
                 "cell": (1, 0, 1, 1),
             },
         ],
