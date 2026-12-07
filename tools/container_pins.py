@@ -202,7 +202,7 @@ def build_container_children(
     map (kills, quests) and is updated in place.
 
     A zone may carry "_map": it is drawn on another map than the tab's own (a
-    tab split over two maps, see generate_pack.MAP_SPLITS). Pins in it go on
+    sub-tab map, see generate_pack.SUB_MAPS). Pins in it go on
     that map; the bottom panel always stays on the tab's own map.
     """
     extra_zones = extra_zones or {}

@@ -41,1465 +41,6 @@
     }
   },
   "regions": {
-    "act1_interiors": {
-      "canvas": [
-        1200,
-        640
-      ],
-      "zones": [
-        {
-          "canvas_rect": [
-            0,
-            32,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "WLD_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "crypt",
-          "title": "Dank Crypt",
-          "world_bbox": [
-            263.0,
-            295.5,
-            317.1,
-            373.7
-          ],
-          "world_bbox_base": [
-            263.0,
-            295.5,
-            317.1,
-            373.7
-          ],
-          "world_bbox_filter": [
-            272.0,
-            304.5,
-            308.1,
-            364.7
-          ]
-        },
-        {
-          "canvas_rect": [
-            242,
-            32,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "WLD_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "grove",
-          "title": "Emerald Grove",
-          "world_bbox": [
-            -80.8,
-            37.6,
-            -28.5,
-            96.5
-          ],
-          "world_bbox_base": [
-            -80.8,
-            37.6,
-            -28.5,
-            96.5
-          ],
-          "world_bbox_filter": [
-            -71.8,
-            46.6,
-            -37.5,
-            87.5
-          ]
-        },
-        {
-          "canvas_rect": [
-            484,
-            32,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "WLD_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "grove",
-          "title": "Emerald Grove 2",
-          "world_bbox": [
-            159.8,
-            63.6,
-            201.1,
-            100.3
-          ],
-          "world_bbox_base": [
-            159.8,
-            63.6,
-            201.1,
-            100.3
-          ],
-          "world_bbox_filter": [
-            168.8,
-            72.6,
-            192.1,
-            91.3
-          ]
-        },
-        {
-          "canvas_rect": [
-            726,
-            32,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "WLD_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "grove",
-          "title": "Emerald Grove 3",
-          "world_bbox": [
-            25.8,
-            49.8,
-            108.0,
-            95.6
-          ],
-          "world_bbox_base": [
-            25.8,
-            49.8,
-            108.0,
-            95.6
-          ],
-          "world_bbox_filter": [
-            34.8,
-            58.8,
-            99.0,
-            86.6
-          ]
-        },
-        {
-          "canvas_rect": [
-            968,
-            32,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "WLD_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "grove",
-          "title": "Grove Interiors",
-          "world_bbox": [
-            -465.8,
-            -218.6,
-            -407.0,
-            -164.7
-          ],
-          "world_bbox_base": [
-            -465.8,
-            -218.6,
-            -407.0,
-            -164.7
-          ],
-          "world_bbox_filter": [
-            -456.8,
-            -209.6,
-            -416.0,
-            -173.7
-          ]
-        },
-        {
-          "canvas_rect": [
-            0,
-            249,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "WLD_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "grove",
-          "title": "Emerald Grove 4",
-          "world_bbox": [
-            134.2,
-            342.0,
-            181.4,
-            384.1
-          ],
-          "world_bbox_base": [
-            134.2,
-            342.0,
-            181.4,
-            384.1
-          ],
-          "world_bbox_filter": [
-            143.2,
-            351.0,
-            172.4,
-            375.1
-          ]
-        },
-        {
-          "canvas_rect": [
-            242,
-            249,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "WLD_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "blighted_village",
-          "title": "Village Cellars",
-          "world_bbox": [
-            -730.8,
-            -428.8,
-            -686.8,
-            -337.4
-          ],
-          "world_bbox_base": [
-            -730.8,
-            -428.8,
-            -686.8,
-            -337.4
-          ],
-          "world_bbox_filter": [
-            -721.8,
-            -419.8,
-            -695.8,
-            -346.4
-          ]
-        },
-        {
-          "canvas_rect": [
-            484,
-            249,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "WLD_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "blighted_village",
-          "title": "Owlbear Cave",
-          "world_bbox": [
-            -373.7,
-            -150.6,
-            -313.3,
-            -87.6
-          ],
-          "world_bbox_base": [
-            -373.7,
-            -150.6,
-            -313.3,
-            -87.6
-          ],
-          "world_bbox_filter": [
-            -364.7,
-            -141.6,
-            -322.3,
-            -96.6
-          ]
-        },
-        {
-          "canvas_rect": [
-            726,
-            249,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "WLD_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "goblin_camp",
-          "title": "Goblin Camp",
-          "world_bbox": [
-            423.2,
-            9.4,
-            461.3,
-            66.3
-          ],
-          "world_bbox_base": [
-            423.2,
-            9.4,
-            461.3,
-            66.3
-          ],
-          "world_bbox_filter": [
-            432.2,
-            18.4,
-            452.3,
-            57.3
-          ]
-        },
-        {
-          "canvas_rect": [
-            968,
-            249,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "WLD_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "hag",
-          "title": "Sunlit Wetlands",
-          "world_bbox": [
-            -98.4,
-            205.7,
-            116.5,
-            322.2
-          ],
-          "world_bbox_base": [
-            -98.4,
-            205.7,
-            116.5,
-            322.2
-          ],
-          "world_bbox_filter": [
-            -79.6,
-            214.7,
-            97.7,
-            313.2
-          ]
-        },
-        {
-          "canvas_rect": [
-            0,
-            466,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "WLD_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "hag",
-          "title": "Sunlit Wetlands 2",
-          "world_bbox": [
-            -378.7,
-            528.5,
-            -276.3,
-            610.9
-          ],
-          "world_bbox_base": [
-            -378.7,
-            528.5,
-            -276.3,
-            610.9
-          ],
-          "world_bbox_filter": [
-            -369.7,
-            537.5,
-            -285.3,
-            601.9
-          ]
-        },
-        {
-          "canvas_rect": [
-            242,
-            466,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "WLD_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "hag",
-          "title": "Sunlit Wetlands 3",
-          "world_bbox": [
-            -428.7,
-            583.4,
-            -395.6,
-            618.8
-          ],
-          "world_bbox_base": [
-            -428.7,
-            583.4,
-            -395.6,
-            618.8
-          ],
-          "world_bbox_filter": [
-            -419.7,
-            592.4,
-            -404.6,
-            609.8
-          ]
-        },
-        {
-          "canvas_rect": [
-            484,
-            466,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "WLD_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "underdark",
-          "title": "Underdark",
-          "world_bbox": [
-            -450.0,
-            217.9,
-            -381.4,
-            344.9
-          ],
-          "world_bbox_base": [
-            -450.0,
-            217.9,
-            -381.4,
-            344.9
-          ],
-          "world_bbox_filter": [
-            -441.0,
-            226.9,
-            -390.4,
-            335.9
-          ]
-        },
-        {
-          "canvas_rect": [
-            726,
-            466,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "WLD_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "grymforge",
-          "title": "Grymforge",
-          "world_bbox": [
-            -662.5,
-            183.7,
-            -586.8,
-            276.1
-          ],
-          "world_bbox_base": [
-            -662.5,
-            183.7,
-            -586.8,
-            276.1
-          ],
-          "world_bbox_filter": [
-            -653.5,
-            192.7,
-            -595.8,
-            267.1
-          ]
-        },
-        {
-          "canvas_rect": [
-            968,
-            466,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "WLD_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "monastery",
-          "title": "Gith Creche",
-          "world_bbox": [
-            30.2,
-            -21.7,
-            140.9,
-            101.4
-          ],
-          "world_bbox_base": [
-            30.2,
-            -21.7,
-            140.9,
-            101.4
-          ],
-          "world_bbox_filter": [
-            39.2,
-            -12.7,
-            131.9,
-            92.4
-          ]
-        }
-      ]
-    },
-    "act2_interiors": {
-      "canvas": [
-        960,
-        640
-      ],
-      "zones": [
-        {
-          "canvas_rect": [
-            0,
-            32,
-            231,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "SCL_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "east_act2",
-          "title": "East Act 2",
-          "world_bbox": [
-            64.6,
-            -115.6,
-            182.2,
-            15.2
-          ],
-          "world_bbox_base": [
-            64.6,
-            -115.6,
-            182.2,
-            15.2
-          ],
-          "world_bbox_filter": [
-            73.6,
-            -106.5,
-            173.2,
-            6.1
-          ]
-        },
-        {
-          "canvas_rect": [
-            243,
-            32,
-            231,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "SCL_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "east_act2",
-          "title": "East Act 2 2",
-          "world_bbox": [
-            -77.4,
-            -132.6,
-            62.0,
-            -11.1
-          ],
-          "world_bbox_base": [
-            -77.4,
-            -132.6,
-            62.0,
-            -11.1
-          ],
-          "world_bbox_filter": [
-            -67.3,
-            -123.6,
-            51.9,
-            -20.1
-          ]
-        },
-        {
-          "canvas_rect": [
-            486,
-            32,
-            231,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "SCL_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "east_act2",
-          "title": "East Act 2 3",
-          "world_bbox": [
-            8.9,
-            132.6,
-            153.2,
-            200.8
-          ],
-          "world_bbox_base": [
-            8.9,
-            132.6,
-            153.2,
-            200.8
-          ],
-          "world_bbox_filter": [
-            19.5,
-            141.6,
-            142.5,
-            191.8
-          ]
-        },
-        {
-          "canvas_rect": [
-            729,
-            32,
-            231,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "SCL_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "east_act2",
-          "title": "East Act 2 4",
-          "world_bbox": [
-            90.1,
-            45.3,
-            156.3,
-            119.5
-          ],
-          "world_bbox_base": [
-            90.1,
-            45.3,
-            156.3,
-            119.5
-          ],
-          "world_bbox_filter": [
-            99.1,
-            54.3,
-            147.3,
-            110.5
-          ]
-        },
-        {
-          "canvas_rect": [
-            0,
-            249,
-            231,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "SCL_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "west_act2",
-          "title": "Reithwin Tollhouse Secret Cave",
-          "world_bbox": [
-            280.1,
-            -741.6,
-            337.9,
-            -686.3
-          ],
-          "world_bbox_base": [
-            280.1,
-            -741.6,
-            337.9,
-            -686.3
-          ],
-          "world_bbox_filter": [
-            289.1,
-            -732.6,
-            328.9,
-            -695.3
-          ]
-        },
-        {
-          "canvas_rect": [
-            243,
-            249,
-            231,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "SCL_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "west_act2",
-          "title": "House of Healing Morgue",
-          "world_bbox": [
-            28.5,
-            -1027.0,
-            107.2,
-            -985.6
-          ],
-          "world_bbox_base": [
-            28.5,
-            -1027.0,
-            107.2,
-            -985.6
-          ],
-          "world_bbox_filter": [
-            37.5,
-            -1018.0,
-            98.2,
-            -994.6
-          ]
-        },
-        {
-          "canvas_rect": [
-            486,
-            249,
-            231,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "SCL_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "west_act2",
-          "title": "Mason's Guild Basement",
-          "world_bbox": [
-            87.8,
-            -714.3,
-            162.2,
-            -664.7
-          ],
-          "world_bbox_base": [
-            87.8,
-            -714.3,
-            162.2,
-            -664.7
-          ],
-          "world_bbox_filter": [
-            96.8,
-            -705.3,
-            153.2,
-            -673.7
-          ]
-        },
-        {
-          "canvas_rect": [
-            729,
-            249,
-            231,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "SCL_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "west_act2",
-          "title": "Reithwin Town Shrine",
-          "world_bbox": [
-            204.3,
-            -865.7,
-            263.8,
-            -821.2
-          ],
-          "world_bbox_base": [
-            204.3,
-            -865.7,
-            263.8,
-            -821.2
-          ],
-          "world_bbox_filter": [
-            213.3,
-            -856.7,
-            254.8,
-            -830.2
-          ]
-        },
-        {
-          "canvas_rect": [
-            0,
-            466,
-            231,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "SCL_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "moonrise",
-          "title": "Moonrise Towers Prison",
-          "world_bbox": [
-            551.0,
-            -614.5,
-            617.1,
-            -551.9
-          ],
-          "world_bbox_base": [
-            551.0,
-            -614.5,
-            617.1,
-            -551.9
-          ],
-          "world_bbox_filter": [
-            560.0,
-            -605.5,
-            608.1,
-            -560.9
-          ]
-        }
-      ]
-    },
-    "act3_interiors": {
-      "canvas": [
-        1440,
-        640
-      ],
-      "zones": [
-        {
-          "canvas_rect": [
-            0,
-            32,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "BGO_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "rivington",
-          "title": "Open Hand Temple",
-          "world_bbox": [
-            -17.5,
-            -1041.9,
-            32.6,
-            -966.7
-          ],
-          "world_bbox_base": [
-            -17.5,
-            -1041.9,
-            32.6,
-            -966.7
-          ],
-          "world_bbox_filter": [
-            -8.5,
-            -1032.9,
-            23.6,
-            -975.7
-          ]
-        },
-        {
-          "canvas_rect": [
-            242,
-            32,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "BGO_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "rivington",
-          "title": "Smugglers Cave Basement",
-          "world_bbox": [
-            -1380.0,
-            -877.9,
-            -1312.9,
-            -805.4
-          ],
-          "world_bbox_base": [
-            -1380.0,
-            -877.9,
-            -1312.9,
-            -805.4
-          ],
-          "world_bbox_filter": [
-            -1371.0,
-            -868.9,
-            -1321.9,
-            -814.4
-          ]
-        },
-        {
-          "canvas_rect": [
-            484,
-            32,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "BGO_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "rivington",
-          "title": "Ironhand",
-          "world_bbox": [
-            -281.1,
-            -1100.7,
-            -224.3,
-            -1047.4
-          ],
-          "world_bbox_base": [
-            -281.1,
-            -1100.7,
-            -224.3,
-            -1047.4
-          ],
-          "world_bbox_filter": [
-            -272.1,
-            -1091.7,
-            -233.3,
-            -1056.4
-          ]
-        },
-        {
-          "canvas_rect": [
-            726,
-            32,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "BGO_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "rivington",
-          "title": "Merchant House Basement",
-          "world_bbox": [
-            320.4,
-            -1015.1,
-            383.2,
-            -959.7
-          ],
-          "world_bbox_base": [
-            320.4,
-            -1015.1,
-            383.2,
-            -959.7
-          ],
-          "world_bbox_filter": [
-            329.4,
-            -1006.1,
-            374.2,
-            -968.7
-          ]
-        },
-        {
-          "canvas_rect": [
-            968,
-            32,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "BGO_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "rivington",
-          "title": "Windmill Cellar",
-          "world_bbox": [
-            -255.8,
-            -825.9,
-            -211.3,
-            -780.0
-          ],
-          "world_bbox_base": [
-            -255.8,
-            -825.9,
-            -211.3,
-            -780.0
-          ],
-          "world_bbox_filter": [
-            -246.8,
-            -816.9,
-            -220.3,
-            -789.0
-          ]
-        },
-        {
-          "canvas_rect": [
-            1210,
-            32,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "BGO_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "rivington",
-          "title": "Rivington",
-          "world_bbox": [
-            -185.9,
-            66.0,
-            -98.8,
-            122.9
-          ],
-          "world_bbox_base": [
-            -185.9,
-            66.0,
-            -98.8,
-            122.9
-          ],
-          "world_bbox_filter": [
-            -176.9,
-            75.0,
-            -107.8,
-            113.9
-          ]
-        },
-        {
-          "canvas_rect": [
-            0,
-            249,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "BGO_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "rivington",
-          "title": "Rivington Well",
-          "world_bbox": [
-            -8.4,
-            -892.6,
-            57.1,
-            -831.8
-          ],
-          "world_bbox_base": [
-            -8.4,
-            -892.6,
-            57.1,
-            -831.8
-          ],
-          "world_bbox_filter": [
-            0.6,
-            -883.6,
-            48.1,
-            -840.8
-          ]
-        },
-        {
-          "canvas_rect": [
-            242,
-            249,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "BGO_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "wyrms_crossing",
-          "title": "Wyrmsway",
-          "world_bbox": [
-            -961.4,
-            -1000.1,
-            -895.0,
-            -939.5
-          ],
-          "world_bbox_base": [
-            -961.4,
-            -1000.1,
-            -895.0,
-            -939.5
-          ],
-          "world_bbox_filter": [
-            -952.4,
-            -991.1,
-            -904.0,
-            -948.5
-          ]
-        },
-        {
-          "canvas_rect": [
-            484,
-            249,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "CTY_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "sorcerous_sundries",
-          "title": "Sorcerous Sundries",
-          "world_bbox": [
-            303.3,
-            976.8,
-            429.9,
-            1069.8
-          ],
-          "world_bbox_base": [
-            303.3,
-            976.8,
-            429.9,
-            1069.8
-          ],
-          "world_bbox_filter": [
-            312.3,
-            985.8,
-            420.9,
-            1060.8
-          ]
-        },
-        {
-          "canvas_rect": [
-            726,
-            249,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "CTY_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "sorcerous_sundries",
-          "title": "Sorcerous Sundries 2",
-          "world_bbox": [
-            -1628.0,
-            91.1,
-            -1587.3,
-            129.0
-          ],
-          "world_bbox_base": [
-            -1628.0,
-            91.1,
-            -1587.3,
-            129.0
-          ],
-          "world_bbox_filter": [
-            -1619.0,
-            100.1,
-            -1596.3,
-            120.0
-          ]
-        },
-        {
-          "canvas_rect": [
-            968,
-            249,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "CTY_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "cazador",
-          "title": "UC Cazador Chapel",
-          "world_bbox": [
-            -2002.9,
-            822.1,
-            -1908.7,
-            902.0
-          ],
-          "world_bbox_base": [
-            -2002.9,
-            822.1,
-            -1908.7,
-            902.0
-          ],
-          "world_bbox_filter": [
-            -1993.9,
-            831.1,
-            -1917.7,
-            893.0
-          ]
-        },
-        {
-          "canvas_rect": [
-            1210,
-            249,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "CTY_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "house_of_grief",
-          "title": "Sharran Grotto",
-          "world_bbox": [
-            -350.7,
-            -1625.5,
-            -279.7,
-            -1576.2
-          ],
-          "world_bbox_base": [
-            -350.7,
-            -1625.5,
-            -279.7,
-            -1576.2
-          ],
-          "world_bbox_filter": [
-            -341.7,
-            -1616.5,
-            -288.7,
-            -1585.2
-          ]
-        },
-        {
-          "canvas_rect": [
-            0,
-            466,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "CTY_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "house_of_grief",
-          "title": "Sharran Grotto 2",
-          "world_bbox": [
-            -484.0,
-            -1689.5,
-            -433.2,
-            -1623.1
-          ],
-          "world_bbox_base": [
-            -484.0,
-            -1689.5,
-            -433.2,
-            -1623.1
-          ],
-          "world_bbox_filter": [
-            -475.0,
-            -1680.5,
-            -442.2,
-            -1632.1
-          ]
-        },
-        {
-          "canvas_rect": [
-            242,
-            466,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "CTY_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "house_of_grief",
-          "title": "Sharran Grotto 3",
-          "world_bbox": [
-            -422.1,
-            -1619.7,
-            -381.2,
-            -1574.4
-          ],
-          "world_bbox_base": [
-            -422.1,
-            -1619.7,
-            -381.2,
-            -1574.4
-          ],
-          "world_bbox_filter": [
-            -413.1,
-            -1610.7,
-            -390.2,
-            -1583.4
-          ]
-        },
-        {
-          "canvas_rect": [
-            484,
-            466,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "CTY_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "house_of_grief",
-          "title": "House of Grief",
-          "world_bbox": [
-            -290.1,
-            -19.0,
-            -243.4,
-            27.0
-          ],
-          "world_bbox_base": [
-            -290.1,
-            -19.0,
-            -243.4,
-            27.0
-          ],
-          "world_bbox_filter": [
-            -281.1,
-            -10.0,
-            -252.4,
-            18.0
-          ]
-        },
-        {
-          "canvas_rect": [
-            726,
-            466,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "END_Main",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "endgame",
-          "title": "Netherbrain",
-          "world_bbox": [
-            -979.3,
-            3666.3,
-            -875.0,
-            3731.3
-          ],
-          "world_bbox_base": [
-            -979.3,
-            3666.3,
-            -875.0,
-            3731.3
-          ],
-          "world_bbox_filter": [
-            -970.3,
-            3675.3,
-            -884.0,
-            3722.3
-          ]
-        },
-        {
-          "canvas_rect": [
-            968,
-            466,
-            230,
-            173
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "END_Main",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "endgame",
-          "title": "Netherbrain 2",
-          "world_bbox": [
-            -925.0,
-            3797.8,
-            -880.5,
-            3841.6
-          ],
-          "world_bbox_base": [
-            -925.0,
-            3797.8,
-            -880.5,
-            3841.6
-          ],
-          "world_bbox_filter": [
-            -916.0,
-            3806.8,
-            -889.5,
-            3832.6
-          ]
-        }
-      ]
-    },
     "astral": {
       "canvas": [
         960,
@@ -1654,6 +195,84 @@
         }
       ]
     },
+    "blighted_village_interiors": {
+      "canvas": [
+        960,
+        640
+      ],
+      "zones": [
+        {
+          "canvas_rect": [
+            0,
+            32,
+            474,
+            608
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "WLD_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "blighted_village",
+          "title": "Village Cellars",
+          "world_bbox": [
+            -730.8,
+            -428.8,
+            -686.8,
+            -337.4
+          ],
+          "world_bbox_base": [
+            -730.8,
+            -428.8,
+            -686.8,
+            -337.4
+          ],
+          "world_bbox_filter": [
+            -721.8,
+            -419.8,
+            -695.8,
+            -346.4
+          ]
+        },
+        {
+          "canvas_rect": [
+            486,
+            32,
+            474,
+            608
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "WLD_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "blighted_village",
+          "title": "Owlbear Cave",
+          "world_bbox": [
+            -373.7,
+            -150.6,
+            -313.3,
+            -87.6
+          ],
+          "world_bbox_base": [
+            -373.7,
+            -150.6,
+            -313.3,
+            -87.6
+          ],
+          "world_bbox_filter": [
+            -364.7,
+            -141.6,
+            -322.3,
+            -96.6
+          ]
+        }
+      ]
+    },
     "cazador": {
       "canvas": [
         960,
@@ -1765,6 +384,49 @@
         }
       ]
     },
+    "cazador_interiors": {
+      "canvas": [
+        960,
+        640
+      ],
+      "zones": [
+        {
+          "canvas_rect": [
+            0,
+            32,
+            960,
+            608
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "CTY_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "cazador",
+          "title": "UC Cazador Chapel",
+          "world_bbox": [
+            -2002.9,
+            822.1,
+            -1908.7,
+            902.0
+          ],
+          "world_bbox_base": [
+            -2002.9,
+            822.1,
+            -1908.7,
+            902.0
+          ],
+          "world_bbox_filter": [
+            -1993.9,
+            831.1,
+            -1917.7,
+            893.0
+          ]
+        }
+      ]
+    },
     "creche": {
       "canvas": [
         960,
@@ -1837,6 +499,49 @@
         }
       ]
     },
+    "crypt_interiors": {
+      "canvas": [
+        960,
+        640
+      ],
+      "zones": [
+        {
+          "canvas_rect": [
+            0,
+            32,
+            960,
+            608
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "WLD_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "crypt",
+          "title": "Dank Crypt",
+          "world_bbox": [
+            263.0,
+            295.5,
+            317.1,
+            373.7
+          ],
+          "world_bbox_base": [
+            263.0,
+            295.5,
+            317.1,
+            373.7
+          ],
+          "world_bbox_filter": [
+            272.0,
+            304.5,
+            308.1,
+            364.7
+          ]
+        }
+      ]
+    },
     "east_act2": {
       "canvas": [
         960,
@@ -1873,6 +578,154 @@
             -20.3930198,
             102.005396,
             147.0239033
+          ]
+        }
+      ]
+    },
+    "east_act2_interiors": {
+      "canvas": [
+        960,
+        640
+      ],
+      "zones": [
+        {
+          "canvas_rect": [
+            0,
+            32,
+            312,
+            282
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "SCL_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "east_act2",
+          "title": "East Act 2",
+          "world_bbox": [
+            64.6,
+            -115.6,
+            182.2,
+            15.2
+          ],
+          "world_bbox_base": [
+            64.6,
+            -115.6,
+            182.2,
+            15.2
+          ],
+          "world_bbox_filter": [
+            73.6,
+            -106.5,
+            173.2,
+            6.1
+          ]
+        },
+        {
+          "canvas_rect": [
+            324,
+            32,
+            312,
+            282
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "SCL_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "east_act2",
+          "title": "East Act 2 2",
+          "world_bbox": [
+            -77.4,
+            -132.6,
+            62.0,
+            -11.1
+          ],
+          "world_bbox_base": [
+            -77.4,
+            -132.6,
+            62.0,
+            -11.1
+          ],
+          "world_bbox_filter": [
+            -67.3,
+            -123.6,
+            51.9,
+            -20.1
+          ]
+        },
+        {
+          "canvas_rect": [
+            648,
+            32,
+            312,
+            282
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "SCL_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "east_act2",
+          "title": "East Act 2 3",
+          "world_bbox": [
+            8.9,
+            132.6,
+            153.2,
+            200.8
+          ],
+          "world_bbox_base": [
+            8.9,
+            132.6,
+            153.2,
+            200.8
+          ],
+          "world_bbox_filter": [
+            19.5,
+            141.6,
+            142.5,
+            191.8
+          ]
+        },
+        {
+          "canvas_rect": [
+            0,
+            358,
+            312,
+            282
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "SCL_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "east_act2",
+          "title": "East Act 2 4",
+          "world_bbox": [
+            90.1,
+            45.3,
+            156.3,
+            119.5
+          ],
+          "world_bbox_base": [
+            90.1,
+            45.3,
+            156.3,
+            119.5
+          ],
+          "world_bbox_filter": [
+            99.1,
+            54.3,
+            147.3,
+            110.5
           ]
         }
       ]
@@ -2131,6 +984,84 @@
         }
       ]
     },
+    "endgame_interiors": {
+      "canvas": [
+        960,
+        640
+      ],
+      "zones": [
+        {
+          "canvas_rect": [
+            0,
+            32,
+            474,
+            608
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "END_Main",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "endgame",
+          "title": "Netherbrain",
+          "world_bbox": [
+            -979.3,
+            3666.3,
+            -875.0,
+            3731.3
+          ],
+          "world_bbox_base": [
+            -979.3,
+            3666.3,
+            -875.0,
+            3731.3
+          ],
+          "world_bbox_filter": [
+            -970.3,
+            3675.3,
+            -884.0,
+            3722.3
+          ]
+        },
+        {
+          "canvas_rect": [
+            486,
+            32,
+            474,
+            608
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "END_Main",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "endgame",
+          "title": "Netherbrain 2",
+          "world_bbox": [
+            -925.0,
+            3797.8,
+            -880.5,
+            3841.6
+          ],
+          "world_bbox_base": [
+            -925.0,
+            3797.8,
+            -880.5,
+            3841.6
+          ],
+          "world_bbox_filter": [
+            -916.0,
+            3806.8,
+            -889.5,
+            3832.6
+          ]
+        }
+      ]
+    },
     "goblin_camp": {
       "canvas": [
         960,
@@ -2195,6 +1126,49 @@
             -87.559,
             414.359,
             66.898
+          ]
+        }
+      ]
+    },
+    "goblin_camp_interiors": {
+      "canvas": [
+        960,
+        640
+      ],
+      "zones": [
+        {
+          "canvas_rect": [
+            0,
+            32,
+            960,
+            608
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "WLD_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "goblin_camp",
+          "title": "Goblin Camp",
+          "world_bbox": [
+            423.2,
+            9.4,
+            461.3,
+            66.3
+          ],
+          "world_bbox_base": [
+            423.2,
+            9.4,
+            461.3,
+            66.3
+          ],
+          "world_bbox_filter": [
+            432.2,
+            18.4,
+            452.3,
+            57.3
           ]
         }
       ]
@@ -2305,6 +1279,189 @@
         }
       ]
     },
+    "grove_interiors": {
+      "canvas": [
+        960,
+        640
+      ],
+      "zones": [
+        {
+          "canvas_rect": [
+            0,
+            32,
+            312,
+            282
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "WLD_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "grove",
+          "title": "Emerald Grove",
+          "world_bbox": [
+            -80.8,
+            37.6,
+            -28.5,
+            96.5
+          ],
+          "world_bbox_base": [
+            -80.8,
+            37.6,
+            -28.5,
+            96.5
+          ],
+          "world_bbox_filter": [
+            -71.8,
+            46.6,
+            -37.5,
+            87.5
+          ]
+        },
+        {
+          "canvas_rect": [
+            324,
+            32,
+            312,
+            282
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "WLD_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "grove",
+          "title": "Emerald Grove 2",
+          "world_bbox": [
+            159.8,
+            63.6,
+            201.1,
+            100.3
+          ],
+          "world_bbox_base": [
+            159.8,
+            63.6,
+            201.1,
+            100.3
+          ],
+          "world_bbox_filter": [
+            168.8,
+            72.6,
+            192.1,
+            91.3
+          ]
+        },
+        {
+          "canvas_rect": [
+            648,
+            32,
+            312,
+            282
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "WLD_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "grove",
+          "title": "Emerald Grove 3",
+          "world_bbox": [
+            25.8,
+            49.8,
+            108.0,
+            95.6
+          ],
+          "world_bbox_base": [
+            25.8,
+            49.8,
+            108.0,
+            95.6
+          ],
+          "world_bbox_filter": [
+            34.8,
+            58.8,
+            99.0,
+            86.6
+          ]
+        },
+        {
+          "canvas_rect": [
+            0,
+            358,
+            312,
+            282
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "WLD_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "grove",
+          "title": "Grove Interiors",
+          "world_bbox": [
+            -465.8,
+            -218.6,
+            -407.0,
+            -164.7
+          ],
+          "world_bbox_base": [
+            -465.8,
+            -218.6,
+            -407.0,
+            -164.7
+          ],
+          "world_bbox_filter": [
+            -456.8,
+            -209.6,
+            -416.0,
+            -173.7
+          ]
+        },
+        {
+          "canvas_rect": [
+            324,
+            358,
+            312,
+            282
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "WLD_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "grove",
+          "title": "Emerald Grove 4",
+          "world_bbox": [
+            134.2,
+            342.0,
+            181.4,
+            384.1
+          ],
+          "world_bbox_base": [
+            134.2,
+            342.0,
+            181.4,
+            384.1
+          ],
+          "world_bbox_filter": [
+            143.2,
+            351.0,
+            172.4,
+            375.1
+          ]
+        }
+      ]
+    },
     "grymforge": {
       "canvas": [
         960,
@@ -2370,6 +1527,49 @@
         }
       ]
     },
+    "grymforge_interiors": {
+      "canvas": [
+        960,
+        640
+      ],
+      "zones": [
+        {
+          "canvas_rect": [
+            0,
+            32,
+            960,
+            608
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "WLD_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "grymforge",
+          "title": "Grymforge",
+          "world_bbox": [
+            -662.5,
+            183.7,
+            -586.8,
+            276.1
+          ],
+          "world_bbox_base": [
+            -662.5,
+            183.7,
+            -586.8,
+            276.1
+          ],
+          "world_bbox_filter": [
+            -653.5,
+            192.7,
+            -595.8,
+            267.1
+          ]
+        }
+      ]
+    },
     "hag": {
       "canvas": [
         960,
@@ -2402,6 +1602,119 @@
             187.3,
             115.4,
             277.8
+          ]
+        }
+      ]
+    },
+    "hag_interiors": {
+      "canvas": [
+        960,
+        640
+      ],
+      "zones": [
+        {
+          "canvas_rect": [
+            0,
+            32,
+            312,
+            608
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "WLD_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "hag",
+          "title": "Sunlit Wetlands",
+          "world_bbox": [
+            -98.4,
+            205.7,
+            116.5,
+            322.2
+          ],
+          "world_bbox_base": [
+            -98.4,
+            205.7,
+            116.5,
+            322.2
+          ],
+          "world_bbox_filter": [
+            -79.6,
+            214.7,
+            97.7,
+            313.2
+          ]
+        },
+        {
+          "canvas_rect": [
+            324,
+            32,
+            312,
+            608
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "WLD_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "hag",
+          "title": "Sunlit Wetlands 2",
+          "world_bbox": [
+            -378.7,
+            528.5,
+            -276.3,
+            610.9
+          ],
+          "world_bbox_base": [
+            -378.7,
+            528.5,
+            -276.3,
+            610.9
+          ],
+          "world_bbox_filter": [
+            -369.7,
+            537.5,
+            -285.3,
+            601.9
+          ]
+        },
+        {
+          "canvas_rect": [
+            648,
+            32,
+            312,
+            608
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "WLD_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "hag",
+          "title": "Sunlit Wetlands 3",
+          "world_bbox": [
+            -428.7,
+            583.4,
+            -395.6,
+            618.8
+          ],
+          "world_bbox_base": [
+            -428.7,
+            583.4,
+            -395.6,
+            618.8
+          ],
+          "world_bbox_filter": [
+            -419.7,
+            592.4,
+            -404.6,
+            609.8
           ]
         }
       ]
@@ -2444,6 +1757,154 @@
             -1672.7,
             -337.8,
             -1629.3
+          ]
+        }
+      ]
+    },
+    "house_of_grief_interiors": {
+      "canvas": [
+        960,
+        640
+      ],
+      "zones": [
+        {
+          "canvas_rect": [
+            0,
+            32,
+            312,
+            282
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "CTY_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "house_of_grief",
+          "title": "Sharran Grotto",
+          "world_bbox": [
+            -350.7,
+            -1625.5,
+            -279.7,
+            -1576.2
+          ],
+          "world_bbox_base": [
+            -350.7,
+            -1625.5,
+            -279.7,
+            -1576.2
+          ],
+          "world_bbox_filter": [
+            -341.7,
+            -1616.5,
+            -288.7,
+            -1585.2
+          ]
+        },
+        {
+          "canvas_rect": [
+            324,
+            32,
+            312,
+            282
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "CTY_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "house_of_grief",
+          "title": "Sharran Grotto 2",
+          "world_bbox": [
+            -484.0,
+            -1689.5,
+            -433.2,
+            -1623.1
+          ],
+          "world_bbox_base": [
+            -484.0,
+            -1689.5,
+            -433.2,
+            -1623.1
+          ],
+          "world_bbox_filter": [
+            -475.0,
+            -1680.5,
+            -442.2,
+            -1632.1
+          ]
+        },
+        {
+          "canvas_rect": [
+            648,
+            32,
+            312,
+            282
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "CTY_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "house_of_grief",
+          "title": "Sharran Grotto 3",
+          "world_bbox": [
+            -422.1,
+            -1619.7,
+            -381.2,
+            -1574.4
+          ],
+          "world_bbox_base": [
+            -422.1,
+            -1619.7,
+            -381.2,
+            -1574.4
+          ],
+          "world_bbox_filter": [
+            -413.1,
+            -1610.7,
+            -390.2,
+            -1583.4
+          ]
+        },
+        {
+          "canvas_rect": [
+            0,
+            358,
+            312,
+            282
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "CTY_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "house_of_grief",
+          "title": "House of Grief",
+          "world_bbox": [
+            -290.1,
+            -19.0,
+            -243.4,
+            27.0
+          ],
+          "world_bbox_base": [
+            -290.1,
+            -19.0,
+            -243.4,
+            27.0
+          ],
+          "world_bbox_filter": [
+            -281.1,
+            -10.0,
+            -252.4,
+            18.0
           ]
         }
       ]
@@ -2898,7 +2359,7 @@
         }
       ]
     },
-    "lower_city_interiors": {
+    "lower_city_east_interiors": {
       "canvas": [
         1680,
         760
@@ -4229,6 +3690,49 @@
         }
       ]
     },
+    "monastery_interiors": {
+      "canvas": [
+        960,
+        640
+      ],
+      "zones": [
+        {
+          "canvas_rect": [
+            0,
+            32,
+            960,
+            608
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "WLD_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "monastery",
+          "title": "Gith Creche",
+          "world_bbox": [
+            30.2,
+            -21.7,
+            140.9,
+            101.4
+          ],
+          "world_bbox_base": [
+            30.2,
+            -21.7,
+            140.9,
+            101.4
+          ],
+          "world_bbox_filter": [
+            39.2,
+            -12.7,
+            131.9,
+            92.4
+          ]
+        }
+      ]
+    },
     "moonrise": {
       "canvas": [
         960,
@@ -4306,6 +3810,49 @@
             -700.0,
             700.0,
             -600.0
+          ]
+        }
+      ]
+    },
+    "moonrise_interiors": {
+      "canvas": [
+        960,
+        640
+      ],
+      "zones": [
+        {
+          "canvas_rect": [
+            0,
+            32,
+            960,
+            608
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "SCL_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "moonrise",
+          "title": "Moonrise Towers Prison",
+          "world_bbox": [
+            551.0,
+            -614.5,
+            617.1,
+            -551.9
+          ],
+          "world_bbox_base": [
+            551.0,
+            -614.5,
+            617.1,
+            -551.9
+          ],
+          "world_bbox_filter": [
+            560.0,
+            -605.5,
+            608.1,
+            -560.9
           ]
         }
       ]
@@ -4455,6 +4002,259 @@
         }
       ]
     },
+    "rivington_interiors": {
+      "canvas": [
+        960,
+        640
+      ],
+      "zones": [
+        {
+          "canvas_rect": [
+            0,
+            32,
+            231,
+            282
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "BGO_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "rivington",
+          "title": "Open Hand Temple",
+          "world_bbox": [
+            -17.5,
+            -1041.9,
+            32.6,
+            -966.7
+          ],
+          "world_bbox_base": [
+            -17.5,
+            -1041.9,
+            32.6,
+            -966.7
+          ],
+          "world_bbox_filter": [
+            -8.5,
+            -1032.9,
+            23.6,
+            -975.7
+          ]
+        },
+        {
+          "canvas_rect": [
+            243,
+            32,
+            231,
+            282
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "BGO_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "rivington",
+          "title": "Smugglers Cave Basement",
+          "world_bbox": [
+            -1380.0,
+            -877.9,
+            -1312.9,
+            -805.4
+          ],
+          "world_bbox_base": [
+            -1380.0,
+            -877.9,
+            -1312.9,
+            -805.4
+          ],
+          "world_bbox_filter": [
+            -1371.0,
+            -868.9,
+            -1321.9,
+            -814.4
+          ]
+        },
+        {
+          "canvas_rect": [
+            486,
+            32,
+            231,
+            282
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "BGO_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "rivington",
+          "title": "Ironhand",
+          "world_bbox": [
+            -281.1,
+            -1100.7,
+            -224.3,
+            -1047.4
+          ],
+          "world_bbox_base": [
+            -281.1,
+            -1100.7,
+            -224.3,
+            -1047.4
+          ],
+          "world_bbox_filter": [
+            -272.1,
+            -1091.7,
+            -233.3,
+            -1056.4
+          ]
+        },
+        {
+          "canvas_rect": [
+            729,
+            32,
+            231,
+            282
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "BGO_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "rivington",
+          "title": "Merchant House Basement",
+          "world_bbox": [
+            320.4,
+            -1015.1,
+            383.2,
+            -959.7
+          ],
+          "world_bbox_base": [
+            320.4,
+            -1015.1,
+            383.2,
+            -959.7
+          ],
+          "world_bbox_filter": [
+            329.4,
+            -1006.1,
+            374.2,
+            -968.7
+          ]
+        },
+        {
+          "canvas_rect": [
+            0,
+            358,
+            231,
+            282
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "BGO_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "rivington",
+          "title": "Windmill Cellar",
+          "world_bbox": [
+            -255.8,
+            -825.9,
+            -211.3,
+            -780.0
+          ],
+          "world_bbox_base": [
+            -255.8,
+            -825.9,
+            -211.3,
+            -780.0
+          ],
+          "world_bbox_filter": [
+            -246.8,
+            -816.9,
+            -220.3,
+            -789.0
+          ]
+        },
+        {
+          "canvas_rect": [
+            243,
+            358,
+            231,
+            282
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "BGO_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "rivington",
+          "title": "Rivington",
+          "world_bbox": [
+            -185.9,
+            66.0,
+            -98.8,
+            122.9
+          ],
+          "world_bbox_base": [
+            -185.9,
+            66.0,
+            -98.8,
+            122.9
+          ],
+          "world_bbox_filter": [
+            -176.9,
+            75.0,
+            -107.8,
+            113.9
+          ]
+        },
+        {
+          "canvas_rect": [
+            486,
+            358,
+            231,
+            282
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "BGO_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "rivington",
+          "title": "Rivington Well",
+          "world_bbox": [
+            -8.4,
+            -892.6,
+            57.1,
+            -831.8
+          ],
+          "world_bbox_base": [
+            -8.4,
+            -892.6,
+            57.1,
+            -831.8
+          ],
+          "world_bbox_filter": [
+            0.6,
+            -883.6,
+            48.1,
+            -840.8
+          ]
+        }
+      ]
+    },
     "shar_gauntlet": {
       "canvas": [
         960,
@@ -4566,6 +4366,84 @@
             686.1,
             4979.9,
             724.3
+          ]
+        }
+      ]
+    },
+    "sorcerous_sundries_interiors": {
+      "canvas": [
+        960,
+        640
+      ],
+      "zones": [
+        {
+          "canvas_rect": [
+            0,
+            32,
+            474,
+            608
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "CTY_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "sorcerous_sundries",
+          "title": "Sorcerous Sundries",
+          "world_bbox": [
+            303.3,
+            976.8,
+            429.9,
+            1069.8
+          ],
+          "world_bbox_base": [
+            303.3,
+            976.8,
+            429.9,
+            1069.8
+          ],
+          "world_bbox_filter": [
+            312.3,
+            985.8,
+            420.9,
+            1060.8
+          ]
+        },
+        {
+          "canvas_rect": [
+            486,
+            32,
+            474,
+            608
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "CTY_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "sorcerous_sundries",
+          "title": "Sorcerous Sundries 2",
+          "world_bbox": [
+            -1628.0,
+            91.1,
+            -1587.3,
+            129.0
+          ],
+          "world_bbox_base": [
+            -1628.0,
+            91.1,
+            -1587.3,
+            129.0
+          ],
+          "world_bbox_filter": [
+            -1619.0,
+            100.1,
+            -1596.3,
+            120.0
           ]
         }
       ]
@@ -4764,6 +4642,49 @@
             -330.7,
             302.0,
             -69.2
+          ]
+        }
+      ]
+    },
+    "underdark_interiors": {
+      "canvas": [
+        960,
+        640
+      ],
+      "zones": [
+        {
+          "canvas_rect": [
+            0,
+            32,
+            960,
+            608
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "WLD_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "underdark",
+          "title": "Underdark",
+          "world_bbox": [
+            -450.0,
+            217.9,
+            -381.4,
+            344.9
+          ],
+          "world_bbox_base": [
+            -450.0,
+            217.9,
+            -381.4,
+            344.9
+          ],
+          "world_bbox_filter": [
+            -441.0,
+            226.9,
+            -390.4,
+            335.9
           ]
         }
       ]
@@ -4995,6 +4916,154 @@
         }
       ]
     },
+    "west_act2_interiors": {
+      "canvas": [
+        960,
+        640
+      ],
+      "zones": [
+        {
+          "canvas_rect": [
+            0,
+            32,
+            312,
+            282
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "SCL_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "west_act2",
+          "title": "Reithwin Tollhouse Secret Cave",
+          "world_bbox": [
+            280.1,
+            -741.6,
+            337.9,
+            -686.3
+          ],
+          "world_bbox_base": [
+            280.1,
+            -741.6,
+            337.9,
+            -686.3
+          ],
+          "world_bbox_filter": [
+            289.1,
+            -732.6,
+            328.9,
+            -695.3
+          ]
+        },
+        {
+          "canvas_rect": [
+            324,
+            32,
+            312,
+            282
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "SCL_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "west_act2",
+          "title": "House of Healing Morgue",
+          "world_bbox": [
+            28.5,
+            -1027.0,
+            107.2,
+            -985.6
+          ],
+          "world_bbox_base": [
+            28.5,
+            -1027.0,
+            107.2,
+            -985.6
+          ],
+          "world_bbox_filter": [
+            37.5,
+            -1018.0,
+            98.2,
+            -994.6
+          ]
+        },
+        {
+          "canvas_rect": [
+            648,
+            32,
+            312,
+            282
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "SCL_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "west_act2",
+          "title": "Mason's Guild Basement",
+          "world_bbox": [
+            87.8,
+            -714.3,
+            162.2,
+            -664.7
+          ],
+          "world_bbox_base": [
+            87.8,
+            -714.3,
+            162.2,
+            -664.7
+          ],
+          "world_bbox_filter": [
+            96.8,
+            -705.3,
+            153.2,
+            -673.7
+          ]
+        },
+        {
+          "canvas_rect": [
+            0,
+            358,
+            312,
+            282
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "SCL_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "west_act2",
+          "title": "Reithwin Town Shrine",
+          "world_bbox": [
+            204.3,
+            -865.7,
+            263.8,
+            -821.2
+          ],
+          "world_bbox_base": [
+            204.3,
+            -865.7,
+            263.8,
+            -821.2
+          ],
+          "world_bbox_filter": [
+            213.3,
+            -856.7,
+            254.8,
+            -830.2
+          ]
+        }
+      ]
+    },
     "wyrms_crossing": {
       "canvas": [
         960,
@@ -5101,6 +5170,49 @@
             -999.9,
             679.2,
             -979.0
+          ]
+        }
+      ]
+    },
+    "wyrms_crossing_interiors": {
+      "canvas": [
+        960,
+        640
+      ],
+      "zones": [
+        {
+          "canvas_rect": [
+            0,
+            32,
+            960,
+            608
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "BGO_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "wyrms_crossing",
+          "title": "Wyrmsway",
+          "world_bbox": [
+            -961.4,
+            -1000.1,
+            -895.0,
+            -939.5
+          ],
+          "world_bbox_base": [
+            -961.4,
+            -1000.1,
+            -895.0,
+            -939.5
+          ],
+          "world_bbox_filter": [
+            -952.4,
+            -991.1,
+            -904.0,
+            -948.5
           ]
         }
       ]

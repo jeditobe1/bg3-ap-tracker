@@ -90,9 +90,9 @@ Pin shapes tell the check types apart: kills are squares, quests trapezoids, con
 
 Container checks come straight from the apworld's own container table, with its positions and logic regions. Most containers sit within a pin's width of another, so each container pin is a **cluster**: one pin per group of nearby containers (at most 25), one popup entry per container, named with its AP location name. A pin never mixes containers with different logic, so its colour is accurate.
 
-Lower City spans two tabs: **Lower City** is the main district, and **Lower City Areas** holds its outlying zones (the Counting House vault, the Murder Tribunal and two small islands); both show the Lower City checks. The **Zhentarim Hideout** has its own tab.
+Lower City has two maps: **Lower City** is the main district, and the **Lower City Areas** sub-tab holds its outlying zones (the Counting House vault, the Murder Tribunal and two small islands); both show the Lower City checks. The **Zhentarim Hideout** has its own tab.
 
-Cellars, basements and other sub-levels sit far from their area on the game's maps, so they get their own zones. Large ones join their area's tab; small ones go on four **Interiors** tabs (Act 1, Act 2, Act 3 and Lower City), one labelled cell per interior. An Interiors pin keeps the gating and goal visibility of the area it belongs to.
+Cellars, basements and other sub-levels sit far from their area on the game's maps, so they get their own zones. Large ones join their area's map; small ones go on that area's **Interiors** sub-tab (e.g. Druid Grove → Interiors), one labelled cell per interior. Interiors pins belong to their area's checks, with its gating and goal visibility.
 
 ## Useful PopTracker shortcuts
 
@@ -113,7 +113,7 @@ Cellars, basements and other sub-levels sit far from their area on the game's ma
 - **Containersanity is untested against a live seed.** The pack's container data matches the apworld's, but nobody has played a containersanity slot with it yet.
 - **9 containers have no map position** — islands of one or two that sit away from every zone. They are in their tab's bottom panel.
 - **Dense spots stay crowded**, Lower City's main zone most of all. In PopTracker, zooming in spreads pins apart and the Display toggles hide whole layers; in Universal Tracker neither helps.
-- **Interiors tabs show even with Containersanity off** (empty). Zone names on them are working names taken from the game's level names.
+- **Interiors sub-tabs show even with Containersanity off** (empty). Zone names on them are working names taken from the game's level names.
 - **Overview pins don't count containers.** A Lower City overview listing ~2,700 containers would be unusable, so an overview pin's colour reflects kills and quests only.
 - **`characters_in_logic` is not applied** — apworld v0.7.0 can drop 55 character-specific locations when a companion is excluded. The pack still displays them; on a slot that excludes a tagged companion those checks are unobtainable.
 - **Halsin rescue toggle on killsanity-only slots** — `udf_rescue_halsin` auto-fires via AP location id 114 (a quest location). On slots without questsanity the apworld never sends a location check for the rescue (the `Victory_Halsin` event has no AP id of its own), so the toggle stays off until manually clicked. A sanity-independent AP location id for the rescue would need an apworld change.

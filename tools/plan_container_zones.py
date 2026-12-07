@@ -24,9 +24,10 @@ its REGION_DEFINITIONS:
                its own tab, in a new right-hand column.
   annex        {annex slug: region definition}
                Smaller far islands (at least ANNEX_MIN containers) become zones on
-               an Interiors tab: one per act, plus one just for Lower City.
-               Each zone records its "source_tab", which container_pins.py uses
-               so a container only routes into an interior of its own tab.
+               their tab's Interiors map, "<tab>_interiors", which the layout shows
+               as a sub-tab of that tab (generate_pack.INTERIOR_MAPS). Each zone
+               records its "source_tab", which container_pins.py uses so a
+               container only routes into an interior of its own tab.
 
 Islands below ANNEX_MIN stay in the map's bottom panel.
 
@@ -64,12 +65,8 @@ PAD = 15.0             # world units of padding around an island's containers
 MIN_SIDE = 24.0        # smallest zone frame side, so a cupboard isn't zoomed to fill a cell
 FILTER_PAD = 6.0       # routing box = island extent +- this
 
-ANNEX_TABS = {
-    "Act 1": "act1_interiors",
-    "Act 2": "act2_interiors",
-    "Act 3": "act3_interiors",
-}
-LOWER_CITY_ANNEX = "lower_city_interiors"
+# Tabs whose far islands always go on the Interiors map, however big: the
+# Lower City map is already full, so a new right-hand column would shrink it.
 LOWER_CITY_TABS = {"lower_city_east"}
 
 # Titles for zones whose level name doesn't read well. Keyed by (tab, level).
@@ -163,13 +160,6 @@ def best_root(rows, patches_by_level, fallback, prefer=()):
         if n > best_n:
             best, best_n = lv, n
     return best, best_n
-
-
-def act_of(tab):
-    for act, slugs in G.ACT_GROUPS.items():
-        if tab in slugs:
-            return act
-    raise KeyError(tab)
 
 
 def main(argv=None) -> int:
@@ -273,7 +263,7 @@ def main(argv=None) -> int:
                 extra.append(zone)
                 report["own"] += len(isl)
             else:
-                annex = LOWER_CITY_ANNEX if tab in LOWER_CITY_TABS else ANNEX_TABS[act_of(tab)]
+                annex = f"{tab}_interiors"
                 plan["annex"].setdefault(annex, {"level": lv, "auto_grid": True, "zones": []})["zones"].append(zone)
                 report["annex"] += len(isl)
 

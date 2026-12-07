@@ -111,36 +111,59 @@ ACT_GROUPS: dict[str, list[str]] = {
     ],
 }
 
-# Interiors tabs: map-only tabs with no apworld region of their own. They hold
-# the cellars, basements and sub-levels whose containers sit far from every
-# zone of their own tab (tools/plan_container_zones.py decides which; its zones
-# land in tools/container_zones.json). Only container pins go on them, each
-# routed from its own tab and keeping that tab's rule. Each sits last in its act.
-CONTAINER_ONLY_TABS: dict[str, tuple[str, str]] = {
-    "act1_interiors": ("Act 1", "Act 1 Interiors"),
-    "act2_interiors": ("Act 2", "Act 2 Interiors"),
-    "lower_city_interiors": ("Act 3", "Lower City Interiors"),
-    "act3_interiors": ("Act 3", "Act 3 Interiors"),
-}
-for _slug, (_act, _name) in CONTAINER_ONLY_TABS.items():
-    ACT_GROUPS[_act].append(_slug)
-    REGION_DISPLAY_NAMES[_slug] = _name
-# Tabs drawn over two maps. The tab's own map keeps its main area at full
-# size; the secondary map, shown as the next tab, holds the outlying zones.
+# Tabs drawn over more than one map. The tab's own map keeps its main area at
+# full size; each secondary map is a sub-tab beside it (emit_regions_layout).
 # Every check stays in the parent tab's location group (same rules, same
 # visibility); only its pin moves to whichever map its zone is on.
+#
+# MAP_SPLITS: outlying zones framed by hand in render_multi_zone_map.py; kills
+# and containers both go on them.
 MAP_SPLITS: dict[str, tuple[str, str]] = {
     "lower_city_east": ("lower_city_areas", "Lower City Areas"),
 }
+# INTERIOR_MAPS: the cellars, basements and sub-levels whose containers sit far
+# from every zone of their own tab. tools/plan_container_zones.py frames them
+# as "<tab>_interiors" in tools/container_zones.json; only container pins go on
+# them, each keeping its own tab's rule.
+INTERIORS_TITLE = "Interiors"
+
+
+def _load_interior_maps() -> dict[str, tuple[str, str]]:
+    plan = Path(__file__).resolve().parent / "container_zones.json"
+    if not plan.is_file():
+        return {}
+    out = {}
+    for slug, ad in json.loads(plan.read_text(encoding="utf-8")).get("annex", {}).items():
+        parents = {z["source_tab"] for z in ad["zones"]}
+        parent = parents.pop() if len(parents) == 1 else None
+        if slug != f"{parent}_interiors":
+            # A plan from before per-tab Interiors maps; the planner itself
+            # imports this module, so skip it rather than fail.
+            print(f"[warn] {slug}: not a per-tab Interiors map; re-run "
+                  f"tools/plan_container_zones.py", file=sys.stderr)
+            continue
+        out[parent] = (slug, f"{REGION_DISPLAY_NAMES[parent]} {INTERIORS_TITLE}")
+    return out
+
+
+INTERIOR_MAPS: dict[str, tuple[str, str]] = _load_interior_maps()
+# Every secondary map, per parent tab: (map slug, display name, sub-tab title).
+SUB_MAPS: dict[str, list[tuple[str, str, str]]] = {}
 for _parent, (_slug, _name) in MAP_SPLITS.items():
+    SUB_MAPS.setdefault(_parent, []).append((_slug, _name, _name))
+for _parent, (_slug, _name) in INTERIOR_MAPS.items():
+    SUB_MAPS.setdefault(_parent, []).append((_slug, _name, INTERIORS_TITLE))
+for _parent, _subs in SUB_MAPS.items():
     _group = next(v for v in ACT_GROUPS.values() if _parent in v)
-    _group.insert(_group.index(_parent) + 1, _slug)
-    REGION_DISPLAY_NAMES[_slug] = _name
+    for _i, (_slug, _name, _title) in enumerate(_subs):
+        _group.insert(_group.index(_parent) + 1 + _i, _slug)
+        REGION_DISPLAY_NAMES[_slug] = _name
+SUB_MAP_PARENT: dict[str, str] = {s: p for p, subs in SUB_MAPS.items() for s, _n, _t in subs}
 # Tabs with no apworld region of their own.
-MAP_ONLY_TABS: set[str] = set(CONTAINER_ONLY_TABS) | {s for s, _ in MAP_SPLITS.values()}
+MAP_ONLY_TABS: set[str] = set(SUB_MAP_PARENT)
 # Interiors maps grow past 960px to fit their zones; their pins keep the
 # standard multi-zone size rather than scaling up with the canvas.
-PIN_SIZE_OVERRIDES: dict[str, int] = {slug: 16 for slug in CONTAINER_ONLY_TABS}
+PIN_SIZE_OVERRIDES: dict[str, int] = {slug: 16 for slug, _n in INTERIOR_MAPS.values()}
 
 # apworld v0.7.0 split three Act 1 regions so the checks reachable before a
 # lockout separate from the ones behind it. Geographically each child is part
@@ -1084,11 +1107,10 @@ def _container_children(slug, display, rows, used_xy, quest_slots, out):
     import container_pins as CP  # local import: tools/container_pins.py
     import project as P
     proj = P.load_projections(PACK_ROOT)
-    split = MAP_SPLITS.get(slug)
     extra = {}
-    if split:
-        extra[slug] = [{**z, "_map": split[0]}
-                       for z in proj["regions"].get(split[0], {}).get("zones", [])]
+    for sub, _name, _title in SUB_MAPS.get(slug, []):
+        extra.setdefault(slug, []).extend(
+            {**z, "_map": sub} for z in proj["regions"].get(sub, {}).get("zones", []))
     kids, id_map, stats = CP.build_container_children(
         {slug: rows}, proj, map_dims_for, map_size_for,
         lambda logic, tab: _container_rule(logic, tab, slug),
@@ -1101,15 +1123,6 @@ def _container_children(slug, display, rows, used_xy, quest_slots, out):
         for k, v in stats.items():
             agg[k] = max(agg.get(k, 0), v) if k == "max" else agg.get(k, 0) + v
         agg.setdefault("per_tab", {})[slug] = stats
-    if slug in CONTAINER_ONLY_TABS:
-        # An Interiors tab has no goal visibility of its own, so each pin
-        # carries its source tab's: e.g. a monastery cellar stays hidden on a
-        # Halsin-goal slot, as the Monastery tab is.
-        by_name = {sanitize_for_code_path(r["name"]): r["rule_tab"] for r in rows}
-        for kid in kids[slug]:
-            goals = REGION_GOAL_VISIBILITY.get(by_name[kid["sections"][0]["name"]])
-            if goals:
-                kid["visibility_rules"] = [f"{v},{g}" for v in kid["visibility_rules"] for g in goals]
     return kids[slug]
 
 
@@ -1398,10 +1411,24 @@ def emit_regions_layout() -> dict:
             # quest panel section (quest pins on a labeled grid) baked
             # into one image -- single map keeps it compatible with UT
             # (which only renders one map per tab).
+            #
+            # A tab with secondary maps (SUB_MAPS) nests them as sub-tabs:
+            # Druid Grove -> [Druid Grove | Interiors]. The first sub-tab
+            # repeats the area's title so the follow-tab option's
+            # ActivateTab(<area>) also brings its main map forward.
             for slug in slugs:
+                if slug in SUB_MAP_PARENT:
+                    continue
+                content = {"type": "map", "maps": [slug]}
+                if slug in SUB_MAPS:
+                    content = {"type": "tabbed", "tabs": [
+                        {"title": REGION_DISPLAY_NAMES[slug], "content": content},
+                        *({"title": title, "content": {"type": "map", "maps": [sub]}}
+                          for sub, _name, title in SUB_MAPS[slug]),
+                    ]}
                 inner_tabs.append({
                     "title": REGION_DISPLAY_NAMES[slug],
-                    "content": {"type": "map", "maps": [slug]},
+                    "content": content,
                 })
             content = {"type": "tabbed", "tabs": inner_tabs}
         else:
@@ -1582,23 +1609,20 @@ def main(argv: list[str] | None = None) -> int:
             return 1
         import project as P
         proj_regions = P.load_projections(args.pack_root)["regions"]
-        moved = 0
+        inside = 0
         for r in rows:
             tab = MERGED_INTO.get(r["region"], r["region"])
             r["rule_tab"] = tab
-            own = proj_regions.get(tab, {}).get("zones", [])
-            if tab in MAP_SPLITS:
-                own = own + proj_regions.get(MAP_SPLITS[tab][0], {}).get("zones", [])
-            if CP.zone_for_row(own, r) is None:
-                # Off every zone of its own tab: an Interiors tab may hold it.
-                for annex in CONTAINER_ONLY_TABS:
-                    if CP.zone_for_row(proj_regions.get(annex, {}).get("zones", []), r) is not None:
-                        tab = annex
-                        moved += 1
-                        break
+            if tab in INTERIOR_MAPS:
+                zones = proj_regions.get(INTERIOR_MAPS[tab][0], {}).get("zones", [])
+                inside += CP.zone_for_row(zones, r) is not None
             container_by_tab.setdefault(tab, []).append(r)
         print(f"[OK] Containers: {len(rows)} selected rows across {len(container_by_tab)} tabs "
-              f"({moved} on Interiors tabs).")
+              f"({inside} on Interiors maps, {len(INTERIOR_MAPS)} of them).")
+        missing = [s for s, _n in INTERIOR_MAPS.values() if s not in proj_regions]
+        if missing:
+            print(f"[FAIL] Interiors maps not rendered yet (render_multi_zone_map.py): {missing}")
+            return 1
 
     # Lock pins (tools/gate_pins.py): the objects BlockEntrances gates lock.
     import gate_pins as GP
@@ -1614,7 +1638,7 @@ def main(argv: list[str] | None = None) -> int:
                 codes.update(x.strip() for x in c.split(",") if x.strip())
         world_xz = CP.load_container_module(args.apworld).world_xz
         placed, unplaced = GP.route(gate_objs, P.load_projections(args.pack_root), world_xz,
-                                    MAP_SPLITS, set(REGION_ORDER))
+                                    SUB_MAP_PARENT, set(REGION_ORDER))
         locks = {"placed": placed, "names": GP.gate_item_names(args.apworld), "codes": codes}
         print(f"[OK] Locks: {len(placed)} of {len(gate_objs)} gate objects placed on a map.")
         for u in unplaced:

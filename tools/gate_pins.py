@@ -32,11 +32,11 @@ MOONLIGHT_HOSTED = {1: MOONLIGHT, 2: "gate_moonlight_tier2", 3: "gate_moonlight_
 # (the pin is then clamped to the nearest of that tab's zones).
 GATE_TABS = {
     "Gate-ExitNautiloid": ("tutorial",),
-    "Gate-WithersCrypt": ("beach", "crypt", "act1_interiors"),
+    "Gate-WithersCrypt": ("beach", "crypt"),
     "Gate-RuinedVillageWell": ("blighted_village",),
     "Gate-GoblinCamp": ("goblin_camp",),
     "Gate-Underdark": ("blighted_village", "goblin_camp"),
-    "Gate-HagsFireplace": ("hag", "act1_interiors"),
+    "Gate-HagsFireplace": ("hag",),
     "Gate-ZhentarimBasement": ("waukeen",),
     "Gate-Grymforge": ("underdark",),
     "Gate-MountainPass": ("goblin_camp", "monastery", "waukeen"),
@@ -105,13 +105,13 @@ def _gate_rule(gate: str, base_code: str) -> tuple[str, str]:
     return base_code, base_code
 
 
-def route(objects: list[dict], projections: dict, world_xz, map_splits: dict[str, tuple[str, str]],
+def route(objects: list[dict], projections: dict, world_xz, secondary: dict[str, str],
           known_tabs: set[str]) -> tuple[list[dict], list[str]]:
     """Place each object in one zone. Returns (placed, unplaced descriptions).
 
     placed: {"obj", "x", "z", "tab", "zone"}, tab being the location tab that
-    owns the pin (a split's secondary map belongs to its parent tab)."""
-    secondary = {sec: parent for parent, (sec, _n) in map_splits.items()}
+    owns the pin. `secondary` maps a sub-tab's map (Interiors, Lower City
+    Areas) to the tab that owns its pins (generate_pack.SUB_MAP_PARENT)."""
     regions = projections.get("regions", {})
     placed, unplaced = [], []
     for o in objects:
@@ -125,7 +125,7 @@ def route(objects: list[dict], projections: dict, world_xz, map_splits: dict[str
         else:
             cands = []
             for tab, rd in regions.items():
-                if tab in EXCLUDED_TABS and o["gate"] != "Gate-Endgame":
+                if secondary.get(tab, tab) in EXCLUDED_TABS and o["gate"] != "Gate-Endgame":
                     continue
                 for zn in rd.get("zones", []):
                     if zn.get("level", rd.get("level")) != root:

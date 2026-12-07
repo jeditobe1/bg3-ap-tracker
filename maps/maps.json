@@ -18,16 +18,34 @@
         "img": "images/maps/crypt.png"
     },
     {
+        "name": "crypt_interiors",
+        "location_size": 16,
+        "location_border_thickness": 2,
+        "img": "images/maps/crypt_interiors.png"
+    },
+    {
         "name": "grove",
         "location_size": 16,
         "location_border_thickness": 2,
         "img": "images/maps/grove.png"
     },
     {
+        "name": "grove_interiors",
+        "location_size": 16,
+        "location_border_thickness": 2,
+        "img": "images/maps/grove_interiors.png"
+    },
+    {
         "name": "blighted_village",
         "location_size": 16,
         "location_border_thickness": 2,
         "img": "images/maps/blighted_village.png"
+    },
+    {
+        "name": "blighted_village_interiors",
+        "location_size": 16,
+        "location_border_thickness": 2,
+        "img": "images/maps/blighted_village_interiors.png"
     },
     {
         "name": "waukeen",
@@ -48,10 +66,22 @@
         "img": "images/maps/goblin_camp.png"
     },
     {
+        "name": "goblin_camp_interiors",
+        "location_size": 16,
+        "location_border_thickness": 2,
+        "img": "images/maps/goblin_camp_interiors.png"
+    },
+    {
         "name": "hag",
         "location_size": 16,
         "location_border_thickness": 2,
         "img": "images/maps/hag.png"
+    },
+    {
+        "name": "hag_interiors",
+        "location_size": 16,
+        "location_border_thickness": 2,
+        "img": "images/maps/hag_interiors.png"
     },
     {
         "name": "underdark",
@@ -60,10 +90,22 @@
         "img": "images/maps/underdark.png"
     },
     {
+        "name": "underdark_interiors",
+        "location_size": 16,
+        "location_border_thickness": 2,
+        "img": "images/maps/underdark_interiors.png"
+    },
+    {
         "name": "grymforge",
         "location_size": 16,
         "location_border_thickness": 2,
         "img": "images/maps/grymforge.png"
+    },
+    {
+        "name": "grymforge_interiors",
+        "location_size": 16,
+        "location_border_thickness": 2,
+        "img": "images/maps/grymforge_interiors.png"
     },
     {
         "name": "monastery",
@@ -72,16 +114,16 @@
         "img": "images/maps/monastery.png"
     },
     {
+        "name": "monastery_interiors",
+        "location_size": 16,
+        "location_border_thickness": 2,
+        "img": "images/maps/monastery_interiors.png"
+    },
+    {
         "name": "creche",
         "location_size": 16,
         "location_border_thickness": 2,
         "img": "images/maps/creche.png"
-    },
-    {
-        "name": "act1_interiors",
-        "location_size": 16,
-        "location_border_thickness": 2,
-        "img": "images/maps/act1_interiors.png"
     },
     {
         "name": "east_act2",
@@ -90,10 +132,22 @@
         "img": "images/maps/east_act2.png"
     },
     {
+        "name": "east_act2_interiors",
+        "location_size": 16,
+        "location_border_thickness": 2,
+        "img": "images/maps/east_act2_interiors.png"
+    },
+    {
         "name": "west_act2",
         "location_size": 16,
         "location_border_thickness": 2,
         "img": "images/maps/west_act2.png"
+    },
+    {
+        "name": "west_act2_interiors",
+        "location_size": 16,
+        "location_border_thickness": 2,
+        "img": "images/maps/west_act2_interiors.png"
     },
     {
         "name": "last_light",
@@ -108,6 +162,12 @@
         "img": "images/maps/moonrise.png"
     },
     {
+        "name": "moonrise_interiors",
+        "location_size": 16,
+        "location_border_thickness": 2,
+        "img": "images/maps/moonrise_interiors.png"
+    },
+    {
         "name": "shar_gauntlet",
         "location_size": 16,
         "location_border_thickness": 2,
@@ -118,12 +178,6 @@
         "location_size": 16,
         "location_border_thickness": 2,
         "img": "images/maps/mindflayer.png"
-    },
-    {
-        "name": "act2_interiors",
-        "location_size": 16,
-        "location_border_thickness": 2,
-        "img": "images/maps/act2_interiors.png"
     },
     {
         "name": "astral",
@@ -138,10 +192,22 @@
         "img": "images/maps/rivington.png"
     },
     {
+        "name": "rivington_interiors",
+        "location_size": 16,
+        "location_border_thickness": 2,
+        "img": "images/maps/rivington_interiors.png"
+    },
+    {
         "name": "wyrms_crossing",
         "location_size": 16,
         "location_border_thickness": 2,
         "img": "images/maps/wyrms_crossing.png"
+    },
+    {
+        "name": "wyrms_crossing_interiors",
+        "location_size": 16,
+        "location_border_thickness": 2,
+        "img": "images/maps/wyrms_crossing_interiors.png"
     },
     {
         "name": "lower_city_east",
@@ -154,6 +220,12 @@
         "location_size": 16,
         "location_border_thickness": 2,
         "img": "images/maps/lower_city_areas.png"
+    },
+    {
+        "name": "lower_city_east_interiors",
+        "location_size": 16,
+        "location_border_thickness": 2,
+        "img": "images/maps/lower_city_east_interiors.png"
     },
     {
         "name": "lower_city_sewers",
@@ -180,10 +252,22 @@
         "img": "images/maps/sorcerous_sundries.png"
     },
     {
+        "name": "sorcerous_sundries_interiors",
+        "location_size": 16,
+        "location_border_thickness": 2,
+        "img": "images/maps/sorcerous_sundries_interiors.png"
+    },
+    {
         "name": "cazador",
         "location_size": 16,
         "location_border_thickness": 2,
         "img": "images/maps/cazador.png"
+    },
+    {
+        "name": "cazador_interiors",
+        "location_size": 16,
+        "location_border_thickness": 2,
+        "img": "images/maps/cazador_interiors.png"
     },
     {
         "name": "steel_watch_foundry",
@@ -198,6 +282,12 @@
         "img": "images/maps/house_of_grief.png"
     },
     {
+        "name": "house_of_grief_interiors",
+        "location_size": 16,
+        "location_border_thickness": 2,
+        "img": "images/maps/house_of_grief_interiors.png"
+    },
+    {
         "name": "iron_throne",
         "location_size": 16,
         "location_border_thickness": 2,
@@ -210,16 +300,10 @@
         "img": "images/maps/endgame.png"
     },
     {
-        "name": "lower_city_interiors",
+        "name": "endgame_interiors",
         "location_size": 16,
         "location_border_thickness": 2,
-        "img": "images/maps/lower_city_interiors.png"
-    },
-    {
-        "name": "act3_interiors",
-        "location_size": 16,
-        "location_border_thickness": 2,
-        "img": "images/maps/act3_interiors.png"
+        "img": "images/maps/endgame_interiors.png"
     },
     {
         "name": "act1_overworld",

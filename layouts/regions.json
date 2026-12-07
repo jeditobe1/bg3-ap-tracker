@@ -45,27 +45,78 @@
                         {
                             "title": "Dank Crypt",
                             "content": {
-                                "type": "map",
-                                "maps": [
-                                    "crypt"
+                                "type": "tabbed",
+                                "tabs": [
+                                    {
+                                        "title": "Dank Crypt",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "crypt"
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "title": "Interiors",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "crypt_interiors"
+                                            ]
+                                        }
+                                    }
                                 ]
                             }
                         },
                         {
                             "title": "Druid Grove",
                             "content": {
-                                "type": "map",
-                                "maps": [
-                                    "grove"
+                                "type": "tabbed",
+                                "tabs": [
+                                    {
+                                        "title": "Druid Grove",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "grove"
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "title": "Interiors",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "grove_interiors"
+                                            ]
+                                        }
+                                    }
                                 ]
                             }
                         },
                         {
                             "title": "Blighted Village",
                             "content": {
-                                "type": "map",
-                                "maps": [
-                                    "blighted_village"
+                                "type": "tabbed",
+                                "tabs": [
+                                    {
+                                        "title": "Blighted Village",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "blighted_village"
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "title": "Interiors",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "blighted_village_interiors"
+                                            ]
+                                        }
+                                    }
                                 ]
                             }
                         },
@@ -90,45 +141,130 @@
                         {
                             "title": "Goblin Camp",
                             "content": {
-                                "type": "map",
-                                "maps": [
-                                    "goblin_camp"
+                                "type": "tabbed",
+                                "tabs": [
+                                    {
+                                        "title": "Goblin Camp",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "goblin_camp"
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "title": "Interiors",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "goblin_camp_interiors"
+                                            ]
+                                        }
+                                    }
                                 ]
                             }
                         },
                         {
                             "title": "Riverside",
                             "content": {
-                                "type": "map",
-                                "maps": [
-                                    "hag"
+                                "type": "tabbed",
+                                "tabs": [
+                                    {
+                                        "title": "Riverside",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "hag"
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "title": "Interiors",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "hag_interiors"
+                                            ]
+                                        }
+                                    }
                                 ]
                             }
                         },
                         {
                             "title": "Underdark",
                             "content": {
-                                "type": "map",
-                                "maps": [
-                                    "underdark"
+                                "type": "tabbed",
+                                "tabs": [
+                                    {
+                                        "title": "Underdark",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "underdark"
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "title": "Interiors",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "underdark_interiors"
+                                            ]
+                                        }
+                                    }
                                 ]
                             }
                         },
                         {
                             "title": "Grymforge",
                             "content": {
-                                "type": "map",
-                                "maps": [
-                                    "grymforge"
+                                "type": "tabbed",
+                                "tabs": [
+                                    {
+                                        "title": "Grymforge",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "grymforge"
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "title": "Interiors",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "grymforge_interiors"
+                                            ]
+                                        }
+                                    }
                                 ]
                             }
                         },
                         {
                             "title": "Rosymorn Monastery",
                             "content": {
-                                "type": "map",
-                                "maps": [
-                                    "monastery"
+                                "type": "tabbed",
+                                "tabs": [
+                                    {
+                                        "title": "Rosymorn Monastery",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "monastery"
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "title": "Interiors",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "monastery_interiors"
+                                            ]
+                                        }
+                                    }
                                 ]
                             }
                         },
@@ -138,15 +274,6 @@
                                 "type": "map",
                                 "maps": [
                                     "creche"
-                                ]
-                            }
-                        },
-                        {
-                            "title": "Act 1 Interiors",
-                            "content": {
-                                "type": "map",
-                                "maps": [
-                                    "act1_interiors"
                                 ]
                             }
                         }
@@ -170,18 +297,52 @@
                         {
                             "title": "Shadow-Cursed Lands (East)",
                             "content": {
-                                "type": "map",
-                                "maps": [
-                                    "east_act2"
+                                "type": "tabbed",
+                                "tabs": [
+                                    {
+                                        "title": "Shadow-Cursed Lands (East)",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "east_act2"
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "title": "Interiors",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "east_act2_interiors"
+                                            ]
+                                        }
+                                    }
                                 ]
                             }
                         },
                         {
                             "title": "Shadow-Cursed Lands (West)",
                             "content": {
-                                "type": "map",
-                                "maps": [
-                                    "west_act2"
+                                "type": "tabbed",
+                                "tabs": [
+                                    {
+                                        "title": "Shadow-Cursed Lands (West)",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "west_act2"
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "title": "Interiors",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "west_act2_interiors"
+                                            ]
+                                        }
+                                    }
                                 ]
                             }
                         },
@@ -197,9 +358,26 @@
                         {
                             "title": "Moonrise Towers",
                             "content": {
-                                "type": "map",
-                                "maps": [
-                                    "moonrise"
+                                "type": "tabbed",
+                                "tabs": [
+                                    {
+                                        "title": "Moonrise Towers",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "moonrise"
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "title": "Interiors",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "moonrise_interiors"
+                                            ]
+                                        }
+                                    }
                                 ]
                             }
                         },
@@ -218,15 +396,6 @@
                                 "type": "map",
                                 "maps": [
                                     "mindflayer"
-                                ]
-                            }
-                        },
-                        {
-                            "title": "Act 2 Interiors",
-                            "content": {
-                                "type": "map",
-                                "maps": [
-                                    "act2_interiors"
                                 ]
                             }
                         }
@@ -259,36 +428,87 @@
                         {
                             "title": "Rivington",
                             "content": {
-                                "type": "map",
-                                "maps": [
-                                    "rivington"
+                                "type": "tabbed",
+                                "tabs": [
+                                    {
+                                        "title": "Rivington",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "rivington"
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "title": "Interiors",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "rivington_interiors"
+                                            ]
+                                        }
+                                    }
                                 ]
                             }
                         },
                         {
                             "title": "Wyrm's Crossing",
                             "content": {
-                                "type": "map",
-                                "maps": [
-                                    "wyrms_crossing"
+                                "type": "tabbed",
+                                "tabs": [
+                                    {
+                                        "title": "Wyrm's Crossing",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "wyrms_crossing"
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "title": "Interiors",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "wyrms_crossing_interiors"
+                                            ]
+                                        }
+                                    }
                                 ]
                             }
                         },
                         {
                             "title": "Lower City",
                             "content": {
-                                "type": "map",
-                                "maps": [
-                                    "lower_city_east"
-                                ]
-                            }
-                        },
-                        {
-                            "title": "Lower City Areas",
-                            "content": {
-                                "type": "map",
-                                "maps": [
-                                    "lower_city_areas"
+                                "type": "tabbed",
+                                "tabs": [
+                                    {
+                                        "title": "Lower City",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "lower_city_east"
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "title": "Lower City Areas",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "lower_city_areas"
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "title": "Interiors",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "lower_city_east_interiors"
+                                            ]
+                                        }
+                                    }
                                 ]
                             }
                         },
@@ -322,18 +542,52 @@
                         {
                             "title": "Sorcerous Sundries",
                             "content": {
-                                "type": "map",
-                                "maps": [
-                                    "sorcerous_sundries"
+                                "type": "tabbed",
+                                "tabs": [
+                                    {
+                                        "title": "Sorcerous Sundries",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "sorcerous_sundries"
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "title": "Interiors",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "sorcerous_sundries_interiors"
+                                            ]
+                                        }
+                                    }
                                 ]
                             }
                         },
                         {
                             "title": "Cazador's Palace",
                             "content": {
-                                "type": "map",
-                                "maps": [
-                                    "cazador"
+                                "type": "tabbed",
+                                "tabs": [
+                                    {
+                                        "title": "Cazador's Palace",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "cazador"
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "title": "Interiors",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "cazador_interiors"
+                                            ]
+                                        }
+                                    }
                                 ]
                             }
                         },
@@ -349,9 +603,26 @@
                         {
                             "title": "House of Grief",
                             "content": {
-                                "type": "map",
-                                "maps": [
-                                    "house_of_grief"
+                                "type": "tabbed",
+                                "tabs": [
+                                    {
+                                        "title": "House of Grief",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "house_of_grief"
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "title": "Interiors",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "house_of_grief_interiors"
+                                            ]
+                                        }
+                                    }
                                 ]
                             }
                         },
@@ -367,27 +638,26 @@
                         {
                             "title": "Endgame",
                             "content": {
-                                "type": "map",
-                                "maps": [
-                                    "endgame"
-                                ]
-                            }
-                        },
-                        {
-                            "title": "Lower City Interiors",
-                            "content": {
-                                "type": "map",
-                                "maps": [
-                                    "lower_city_interiors"
-                                ]
-                            }
-                        },
-                        {
-                            "title": "Act 3 Interiors",
-                            "content": {
-                                "type": "map",
-                                "maps": [
-                                    "act3_interiors"
+                                "type": "tabbed",
+                                "tabs": [
+                                    {
+                                        "title": "Endgame",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "endgame"
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "title": "Interiors",
+                                        "content": {
+                                            "type": "map",
+                                            "maps": [
+                                                "endgame_interiors"
+                                            ]
+                                        }
+                                    }
                                 ]
                             }
                         }

@@ -530,7 +530,7 @@
   ]
  },
  "annex": {
-  "act1_interiors": {
+  "crypt_interiors": {
    "level": "WLD_Main_A",
    "auto_grid": true,
    "zones": [
@@ -558,7 +558,13 @@
      "source_tab": "crypt",
      "_containers": 7,
      "_covered": 7
-    },
+    }
+   ]
+  },
+  "grove_interiors": {
+   "level": "WLD_Main_A",
+   "auto_grid": true,
+   "zones": [
     {
      "title": "Emerald Grove",
      "level": "WLD_Main_A",
@@ -683,7 +689,13 @@
      "source_tab": "grove",
      "_containers": 5,
      "_covered": 5
-    },
+    }
+   ]
+  },
+  "blighted_village_interiors": {
+   "level": "WLD_Main_A",
+   "auto_grid": true,
+   "zones": [
     {
      "title": "Village Cellars",
      "level": "WLD_Main_A",
@@ -733,7 +745,13 @@
      "source_tab": "blighted_village",
      "_containers": 3,
      "_covered": 3
-    },
+    }
+   ]
+  },
+  "goblin_camp_interiors": {
+   "level": "WLD_Main_A",
+   "auto_grid": true,
+   "zones": [
     {
      "title": "Goblin Camp",
      "level": "WLD_Main_A",
@@ -758,7 +776,13 @@
      "source_tab": "goblin_camp",
      "_containers": 3,
      "_covered": 3
-    },
+    }
+   ]
+  },
+  "hag_interiors": {
+   "level": "WLD_Main_A",
+   "auto_grid": true,
+   "zones": [
     {
      "title": "Sunlit Wetlands",
      "level": "WLD_Main_A",
@@ -833,7 +857,13 @@
      "source_tab": "hag",
      "_containers": 3,
      "_covered": 3
-    },
+    }
+   ]
+  },
+  "underdark_interiors": {
+   "level": "WLD_Main_A",
+   "auto_grid": true,
+   "zones": [
     {
      "title": "Underdark",
      "level": "WLD_Main_A",
@@ -858,7 +888,13 @@
      "source_tab": "underdark",
      "_containers": 9,
      "_covered": 9
-    },
+    }
+   ]
+  },
+  "grymforge_interiors": {
+   "level": "WLD_Main_A",
+   "auto_grid": true,
+   "zones": [
     {
      "title": "Grymforge",
      "level": "WLD_Main_A",
@@ -883,7 +919,13 @@
      "source_tab": "grymforge",
      "_containers": 12,
      "_covered": 12
-    },
+    }
+   ]
+  },
+  "monastery_interiors": {
+   "level": "WLD_Main_A",
+   "auto_grid": true,
+   "zones": [
     {
      "title": "Gith Creche",
      "level": "WLD_Main_A",
@@ -911,7 +953,7 @@
     }
    ]
   },
-  "act2_interiors": {
+  "east_act2_interiors": {
    "level": "SCL_Main_A",
    "auto_grid": true,
    "zones": [
@@ -1014,7 +1056,13 @@
      "source_tab": "east_act2",
      "_containers": 7,
      "_covered": 7
-    },
+    }
+   ]
+  },
+  "west_act2_interiors": {
+   "level": "SCL_Main_A",
+   "auto_grid": true,
+   "zones": [
     {
      "title": "Reithwin Tollhouse Secret Cave",
      "level": "SCL_Main_A",
@@ -1114,7 +1162,13 @@
      "source_tab": "west_act2",
      "_containers": 9,
      "_covered": 9
-    },
+    }
+   ]
+  },
+  "moonrise_interiors": {
+   "level": "SCL_Main_A",
+   "auto_grid": true,
+   "zones": [
     {
      "title": "Moonrise Towers Prison",
      "level": "SCL_Main_A",
@@ -1142,7 +1196,7 @@
     }
    ]
   },
-  "act3_interiors": {
+  "rivington_interiors": {
    "level": "BGO_Main_A",
    "auto_grid": true,
    "zones": [
@@ -1320,7 +1374,13 @@
      "source_tab": "rivington",
      "_containers": 5,
      "_covered": 5
-    },
+    }
+   ]
+  },
+  "wyrms_crossing_interiors": {
+   "level": "BGO_Main_A",
+   "auto_grid": true,
+   "zones": [
     {
      "title": "Wyrmsway",
      "level": "BGO_Main_A",
@@ -1345,235 +1405,10 @@
      "source_tab": "wyrms_crossing",
      "_containers": 14,
      "_covered": 14
-    },
-    {
-     "title": "Sorcerous Sundries",
-     "level": "CTY_Main_A",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
-      303.3,
-      976.8,
-      429.9,
-      1069.8
-     ],
-     "world_bbox_filter": [
-      312.3,
-      985.8,
-      420.9,
-      1060.8
-     ],
-     "source_tab": "sorcerous_sundries",
-     "_containers": 29,
-     "_covered": 29
-    },
-    {
-     "title": "Sorcerous Sundries 2",
-     "level": "CTY_Main_A",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
-      -1628.0,
-      91.1,
-      -1587.3,
-      129.0
-     ],
-     "world_bbox_filter": [
-      -1619.0,
-      100.1,
-      -1596.3,
-      120.0
-     ],
-     "source_tab": "sorcerous_sundries",
-     "_containers": 3,
-     "_covered": 3
-    },
-    {
-     "title": "UC Cazador Chapel",
-     "level": "CTY_Main_A",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
-      -2002.9,
-      822.1,
-      -1908.7,
-      902.0
-     ],
-     "world_bbox_filter": [
-      -1993.9,
-      831.1,
-      -1917.7,
-      893.0
-     ],
-     "source_tab": "cazador",
-     "_containers": 28,
-     "_covered": 28
-    },
-    {
-     "title": "Sharran Grotto",
-     "level": "CTY_Main_A",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
-      -350.7,
-      -1625.5,
-      -279.7,
-      -1576.2
-     ],
-     "world_bbox_filter": [
-      -341.7,
-      -1616.5,
-      -288.7,
-      -1585.2
-     ],
-     "source_tab": "house_of_grief",
-     "_containers": 19,
-     "_covered": 19
-    },
-    {
-     "title": "Sharran Grotto 2",
-     "level": "CTY_Main_A",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
-      -484.0,
-      -1689.5,
-      -433.2,
-      -1623.1
-     ],
-     "world_bbox_filter": [
-      -475.0,
-      -1680.5,
-      -442.2,
-      -1632.1
-     ],
-     "source_tab": "house_of_grief",
-     "_containers": 17,
-     "_covered": 17
-    },
-    {
-     "title": "Sharran Grotto 3",
-     "level": "CTY_Main_A",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
-      -422.1,
-      -1619.7,
-      -381.2,
-      -1574.4
-     ],
-     "world_bbox_filter": [
-      -413.1,
-      -1610.7,
-      -390.2,
-      -1583.4
-     ],
-     "source_tab": "house_of_grief",
-     "_containers": 13,
-     "_covered": 13
-    },
-    {
-     "title": "House of Grief",
-     "level": "CTY_Main_A",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
-      -290.1,
-      -19.0,
-      -243.4,
-      27.0
-     ],
-     "world_bbox_filter": [
-      -281.1,
-      -10.0,
-      -252.4,
-      18.0
-     ],
-     "source_tab": "house_of_grief",
-     "_containers": 4,
-     "_covered": 4
-    },
-    {
-     "title": "Netherbrain",
-     "level": "END_Main",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
-      -979.3,
-      3666.3,
-      -875.0,
-      3731.3
-     ],
-     "world_bbox_filter": [
-      -970.3,
-      3675.3,
-      -884.0,
-      3722.3
-     ],
-     "source_tab": "endgame",
-     "_containers": 20,
-     "_covered": 20
-    },
-    {
-     "title": "Netherbrain 2",
-     "level": "END_Main",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
-      -925.0,
-      3797.8,
-      -880.5,
-      3841.6
-     ],
-     "world_bbox_filter": [
-      -916.0,
-      3806.8,
-      -889.5,
-      3832.6
-     ],
-     "source_tab": "endgame",
-     "_containers": 16,
-     "_covered": 16
     }
    ]
   },
-  "lower_city_interiors": {
+  "lower_city_east_interiors": {
    "level": "CTY_Main_A",
    "auto_grid": true,
    "zones": [
@@ -2276,6 +2111,255 @@
      "source_tab": "lower_city_east",
      "_containers": 6,
      "_covered": 6
+    }
+   ]
+  },
+  "sorcerous_sundries_interiors": {
+   "level": "CTY_Main_A",
+   "auto_grid": true,
+   "zones": [
+    {
+     "title": "Sorcerous Sundries",
+     "level": "CTY_Main_A",
+     "char_building": [
+      "*"
+     ],
+     "patch_building": [
+      "*"
+     ],
+     "world_bbox_override": [
+      303.3,
+      976.8,
+      429.9,
+      1069.8
+     ],
+     "world_bbox_filter": [
+      312.3,
+      985.8,
+      420.9,
+      1060.8
+     ],
+     "source_tab": "sorcerous_sundries",
+     "_containers": 29,
+     "_covered": 29
+    },
+    {
+     "title": "Sorcerous Sundries 2",
+     "level": "CTY_Main_A",
+     "char_building": [
+      "*"
+     ],
+     "patch_building": [
+      "*"
+     ],
+     "world_bbox_override": [
+      -1628.0,
+      91.1,
+      -1587.3,
+      129.0
+     ],
+     "world_bbox_filter": [
+      -1619.0,
+      100.1,
+      -1596.3,
+      120.0
+     ],
+     "source_tab": "sorcerous_sundries",
+     "_containers": 3,
+     "_covered": 3
+    }
+   ]
+  },
+  "cazador_interiors": {
+   "level": "CTY_Main_A",
+   "auto_grid": true,
+   "zones": [
+    {
+     "title": "UC Cazador Chapel",
+     "level": "CTY_Main_A",
+     "char_building": [
+      "*"
+     ],
+     "patch_building": [
+      "*"
+     ],
+     "world_bbox_override": [
+      -2002.9,
+      822.1,
+      -1908.7,
+      902.0
+     ],
+     "world_bbox_filter": [
+      -1993.9,
+      831.1,
+      -1917.7,
+      893.0
+     ],
+     "source_tab": "cazador",
+     "_containers": 28,
+     "_covered": 28
+    }
+   ]
+  },
+  "house_of_grief_interiors": {
+   "level": "CTY_Main_A",
+   "auto_grid": true,
+   "zones": [
+    {
+     "title": "Sharran Grotto",
+     "level": "CTY_Main_A",
+     "char_building": [
+      "*"
+     ],
+     "patch_building": [
+      "*"
+     ],
+     "world_bbox_override": [
+      -350.7,
+      -1625.5,
+      -279.7,
+      -1576.2
+     ],
+     "world_bbox_filter": [
+      -341.7,
+      -1616.5,
+      -288.7,
+      -1585.2
+     ],
+     "source_tab": "house_of_grief",
+     "_containers": 19,
+     "_covered": 19
+    },
+    {
+     "title": "Sharran Grotto 2",
+     "level": "CTY_Main_A",
+     "char_building": [
+      "*"
+     ],
+     "patch_building": [
+      "*"
+     ],
+     "world_bbox_override": [
+      -484.0,
+      -1689.5,
+      -433.2,
+      -1623.1
+     ],
+     "world_bbox_filter": [
+      -475.0,
+      -1680.5,
+      -442.2,
+      -1632.1
+     ],
+     "source_tab": "house_of_grief",
+     "_containers": 17,
+     "_covered": 17
+    },
+    {
+     "title": "Sharran Grotto 3",
+     "level": "CTY_Main_A",
+     "char_building": [
+      "*"
+     ],
+     "patch_building": [
+      "*"
+     ],
+     "world_bbox_override": [
+      -422.1,
+      -1619.7,
+      -381.2,
+      -1574.4
+     ],
+     "world_bbox_filter": [
+      -413.1,
+      -1610.7,
+      -390.2,
+      -1583.4
+     ],
+     "source_tab": "house_of_grief",
+     "_containers": 13,
+     "_covered": 13
+    },
+    {
+     "title": "House of Grief",
+     "level": "CTY_Main_A",
+     "char_building": [
+      "*"
+     ],
+     "patch_building": [
+      "*"
+     ],
+     "world_bbox_override": [
+      -290.1,
+      -19.0,
+      -243.4,
+      27.0
+     ],
+     "world_bbox_filter": [
+      -281.1,
+      -10.0,
+      -252.4,
+      18.0
+     ],
+     "source_tab": "house_of_grief",
+     "_containers": 4,
+     "_covered": 4
+    }
+   ]
+  },
+  "endgame_interiors": {
+   "level": "END_Main",
+   "auto_grid": true,
+   "zones": [
+    {
+     "title": "Netherbrain",
+     "level": "END_Main",
+     "char_building": [
+      "*"
+     ],
+     "patch_building": [
+      "*"
+     ],
+     "world_bbox_override": [
+      -979.3,
+      3666.3,
+      -875.0,
+      3731.3
+     ],
+     "world_bbox_filter": [
+      -970.3,
+      3675.3,
+      -884.0,
+      3722.3
+     ],
+     "source_tab": "endgame",
+     "_containers": 20,
+     "_covered": 20
+    },
+    {
+     "title": "Netherbrain 2",
+     "level": "END_Main",
+     "char_building": [
+      "*"
+     ],
+     "patch_building": [
+      "*"
+     ],
+     "world_bbox_override": [
+      -925.0,
+      3797.8,
+      -880.5,
+      3841.6
+     ],
+     "world_bbox_filter": [
+      -916.0,
+      3806.8,
+      -889.5,
+      3832.6
+     ],
+     "source_tab": "endgame",
+     "_containers": 16,
+     "_covered": 16
     }
    ]
   }
