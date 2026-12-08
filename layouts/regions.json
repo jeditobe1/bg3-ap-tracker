@@ -57,7 +57,7 @@
                                         }
                                     },
                                     {
-                                        "title": "Interiors",
+                                        "title": "Dank Crypt Interiors",
                                         "content": {
                                             "type": "map",
                                             "maps": [
@@ -83,7 +83,7 @@
                                         }
                                     },
                                     {
-                                        "title": "Interiors",
+                                        "title": "Druid Grove Interiors",
                                         "content": {
                                             "type": "map",
                                             "maps": [
@@ -109,7 +109,7 @@
                                         }
                                     },
                                     {
-                                        "title": "Interiors",
+                                        "title": "Blighted Village Interiors",
                                         "content": {
                                             "type": "map",
                                             "maps": [
@@ -153,7 +153,7 @@
                                         }
                                     },
                                     {
-                                        "title": "Interiors",
+                                        "title": "Goblin Camp Interiors",
                                         "content": {
                                             "type": "map",
                                             "maps": [
@@ -179,7 +179,7 @@
                                         }
                                     },
                                     {
-                                        "title": "Interiors",
+                                        "title": "Riverside Interiors",
                                         "content": {
                                             "type": "map",
                                             "maps": [
@@ -205,7 +205,7 @@
                                         }
                                     },
                                     {
-                                        "title": "Interiors",
+                                        "title": "Underdark Interiors",
                                         "content": {
                                             "type": "map",
                                             "maps": [
@@ -231,7 +231,7 @@
                                         }
                                     },
                                     {
-                                        "title": "Interiors",
+                                        "title": "Grymforge Interiors",
                                         "content": {
                                             "type": "map",
                                             "maps": [
@@ -257,7 +257,7 @@
                                         }
                                     },
                                     {
-                                        "title": "Interiors",
+                                        "title": "Rosymorn Monastery Interiors",
                                         "content": {
                                             "type": "map",
                                             "maps": [
@@ -309,7 +309,7 @@
                                         }
                                     },
                                     {
-                                        "title": "Interiors",
+                                        "title": "Shadow-Cursed Lands (East) Interiors",
                                         "content": {
                                             "type": "map",
                                             "maps": [
@@ -335,7 +335,7 @@
                                         }
                                     },
                                     {
-                                        "title": "Interiors",
+                                        "title": "Shadow-Cursed Lands (West) Interiors",
                                         "content": {
                                             "type": "map",
                                             "maps": [
@@ -370,7 +370,7 @@
                                         }
                                     },
                                     {
-                                        "title": "Interiors",
+                                        "title": "Moonrise Towers Interiors",
                                         "content": {
                                             "type": "map",
                                             "maps": [
@@ -440,7 +440,7 @@
                                         }
                                     },
                                     {
-                                        "title": "Interiors",
+                                        "title": "Rivington Interiors",
                                         "content": {
                                             "type": "map",
                                             "maps": [
@@ -466,7 +466,7 @@
                                         }
                                     },
                                     {
-                                        "title": "Interiors",
+                                        "title": "Wyrm's Crossing Interiors",
                                         "content": {
                                             "type": "map",
                                             "maps": [
@@ -501,7 +501,7 @@
                                         }
                                     },
                                     {
-                                        "title": "Interiors",
+                                        "title": "Lower City Interiors",
                                         "content": {
                                             "type": "map",
                                             "maps": [
@@ -554,7 +554,7 @@
                                         }
                                     },
                                     {
-                                        "title": "Interiors",
+                                        "title": "Sorcerous Sundries Interiors",
                                         "content": {
                                             "type": "map",
                                             "maps": [
@@ -580,7 +580,7 @@
                                         }
                                     },
                                     {
-                                        "title": "Interiors",
+                                        "title": "Cazador's Palace Interiors",
                                         "content": {
                                             "type": "map",
                                             "maps": [
@@ -615,7 +615,7 @@
                                         }
                                     },
                                     {
-                                        "title": "Interiors",
+                                        "title": "House of Grief Interiors",
                                         "content": {
                                             "type": "map",
                                             "maps": [
@@ -650,7 +650,7 @@
                                         }
                                     },
                                     {
-                                        "title": "Interiors",
+                                        "title": "Endgame Interiors",
                                         "content": {
                                             "type": "map",
                                             "maps": [

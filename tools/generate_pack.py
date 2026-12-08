@@ -125,6 +125,10 @@ MAP_SPLITS: dict[str, tuple[str, str]] = {
 # from every zone of their own tab. tools/plan_container_zones.py frames them
 # as "<tab>_interiors" in tools/container_zones.json; only container pins go on
 # them, each keeping its own tab's rule.
+#
+# Sub-tab titles must be unique across the layout: PopTracker's ActivateTab
+# switches every tab widget that has a tab of that title, so 18 tabs all named
+# "Interiors" would all flip at once when follow-tab opens one of them.
 INTERIORS_TITLE = "Interiors"
 
 
@@ -152,13 +156,14 @@ SUB_MAPS: dict[str, list[tuple[str, str, str]]] = {}
 for _parent, (_slug, _name) in MAP_SPLITS.items():
     SUB_MAPS.setdefault(_parent, []).append((_slug, _name, _name))
 for _parent, (_slug, _name) in INTERIOR_MAPS.items():
-    SUB_MAPS.setdefault(_parent, []).append((_slug, _name, INTERIORS_TITLE))
+    SUB_MAPS.setdefault(_parent, []).append((_slug, _name, _name))
 for _parent, _subs in SUB_MAPS.items():
     _group = next(v for v in ACT_GROUPS.values() if _parent in v)
     for _i, (_slug, _name, _title) in enumerate(_subs):
         _group.insert(_group.index(_parent) + 1 + _i, _slug)
         REGION_DISPLAY_NAMES[_slug] = _name
 SUB_MAP_PARENT: dict[str, str] = {s: p for p, subs in SUB_MAPS.items() for s, _n, _t in subs}
+SUB_MAP_TITLE: dict[str, str] = {s: t for subs in SUB_MAPS.values() for s, _n, t in subs}
 # Tabs with no apworld region of their own.
 MAP_ONLY_TABS: set[str] = set(SUB_MAP_PARENT)
 # Interiors maps grow past 960px to fit their zones; their pins keep the
@@ -1117,8 +1122,11 @@ def _container_children(slug, display, rows, used_xy, quest_slots, out):
         quest_grid_pin_position, {slug: quest_slots}, used_xy,
         sanitize_for_code_path, extra)
     if out is not None:
+        kid_map = {k["name"]: k["map_locations"][0]["map"] for k in kids[slug]}
         for lid, _tab, child_name, sname in id_map:
             out.setdefault("pairs", []).append((lid, f"@{display}/{child_name}/{sname}"))
+            if kid_map[child_name] in SUB_MAP_TITLE:
+                out.setdefault("subtab", {})[lid] = SUB_MAP_TITLE[kid_map[child_name]]
         agg = out.setdefault("stats", {})
         for k, v in stats.items():
             agg[k] = max(agg.get(k, 0), v) if k == "max" else agg.get(k, 0) + v
@@ -1246,6 +1254,8 @@ def emit_locations_json(
                 # tools/container_pins.py). PopTracker has no circle.
                 child["map_locations"][0]["shape"] = "trapezoid"
             used_xy.setdefault(child["map_locations"][0]["map"], set()).add((x, y))
+            if container_out is not None and child["map_locations"][0]["map"] in SUB_MAP_TITLE:
+                container_out.setdefault("subtab", {})[lid] = SUB_MAP_TITLE[child["map_locations"][0]["map"]]
             children.append(child)
         region_entry: dict = {
             "name": display,
@@ -1413,7 +1423,7 @@ def emit_regions_layout() -> dict:
             # (which only renders one map per tab).
             #
             # A tab with secondary maps (SUB_MAPS) nests them as sub-tabs:
-            # Druid Grove -> [Druid Grove | Interiors]. The first sub-tab
+            # Druid Grove -> [Druid Grove | Druid Grove Interiors]. The first sub-tab
             # repeats the area's title so the follow-tab option's
             # ActivateTab(<area>) also brings its main map forward.
             for slug in slugs:
@@ -1458,6 +1468,7 @@ def emit_autotracking_generated(
     udf_resolved: list[tuple[str, str, int, str]],
     equipment_act_gates: dict[int, int],
     container_pairs: list[tuple[int, str]] | None = None,
+    subtabs: dict[int, str] | None = None,
 ) -> str:
     """Return the contents of scripts/autotracking_generated.lua as a string."""
     lines: list[str] = [
@@ -1490,6 +1501,13 @@ def emit_autotracking_generated(
     pairs.extend(container_pairs or [])
     for lid, code in sorted(pairs):
         lines.append(f"    [{lid}] = {code!r},")
+    lines.append("}")
+    lines.append("")
+    # Checks whose pin is on a sub-tab's map (an area's Interiors, Lower City
+    # Areas): the follow-tab option opens that sub-tab after the area.
+    lines.append("AP_LOCATION_ID_TO_SUBTAB = {")
+    for lid, title in sorted((subtabs or {}).items()):
+        lines.append(f"    [{lid}] = {title!r},")
     lines.append("}")
     lines.append("")
     # UDF kill-location id -> toggle item code. The Lua autotracker flips the
@@ -1695,7 +1713,7 @@ def main(argv: list[str] | None = None) -> int:
 
     # 4. scripts/autotracking_generated.lua
     lua = emit_autotracking_generated(by_region, udf_resolved, equipment_act_gates,
-                                      container_out.get("pairs"))
+                                      container_out.get("pairs"), container_out.get("subtab"))
     out_lua = pack_root / "scripts" / "autotracking_generated.lua"
     out_lua.parent.mkdir(parents=True, exist_ok=True)
     out_lua.write_text(lua, encoding="utf-8", newline="\n")

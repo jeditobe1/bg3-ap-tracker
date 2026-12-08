@@ -247,7 +247,13 @@ local function follow_tab_to_location(location_id)
     -- widget ignores names it doesn't own, so sending both is safe.
     local act = AP_REGION_TO_ACT_TAB and AP_REGION_TO_ACT_TAB[region]
     if act then Tracker:UiHint("ActivateTab", act) end
+    -- The area's tab; when it has sub-tabs, its first one shares the area's
+    -- title, so this also brings the main map forward.
     Tracker:UiHint("ActivateTab", region)
+    -- A check pinned on a sub-tab's map (e.g. "Blighted Village Interiors")
+    -- opens that sub-tab instead. Sub-tab titles are unique in the layout.
+    local sub = AP_LOCATION_ID_TO_SUBTAB and AP_LOCATION_ID_TO_SUBTAB[location_id]
+    if sub then Tracker:UiHint("ActivateTab", sub) end
 end
 
 local function on_clear_inner(slot_data)

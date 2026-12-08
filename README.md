@@ -92,7 +92,7 @@ Container checks come straight from the apworld's own container table, with its 
 
 Lower City has two maps: **Lower City** is the main district, and the **Lower City Areas** sub-tab holds its outlying zones (the Counting House vault, the Murder Tribunal and two small islands); both show the Lower City checks. The **Zhentarim Hideout** has its own tab.
 
-Cellars, basements and other sub-levels sit far from their area on the game's maps, so they get their own zones. Large ones join their area's map; small ones go on that area's **Interiors** sub-tab (e.g. Druid Grove → Interiors), one labelled cell per interior. Interiors pins belong to their area's checks, with its gating and goal visibility.
+Cellars, basements and other sub-levels sit far from their area on the game's maps, so they get their own zones. Large ones join their area's map; small ones go on that area's **Interiors** sub-tab (e.g. Druid Grove → Druid Grove Interiors), one labelled cell per interior. Interiors pins belong to their area's checks, with its gating and goal visibility.
 
 ## Useful PopTracker shortcuts
 
