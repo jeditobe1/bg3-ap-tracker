@@ -68,6 +68,15 @@ FILTER_PAD = 6.0       # routing box = island extent +- this
 # Tabs whose far islands always go on the Interiors map, however big: the
 # Lower City map is already full, so a new right-hand column would shrink it.
 LOWER_CITY_TABS = {"lower_city_east"}
+# World boxes whose containers always go on the tab's Interiors map, whatever
+# level they are stored on: they never widen a main-map zone and stay on
+# Interiors however many there are. For rooms whose coordinates land beside a
+# main-map zone, which would otherwise be split between the two maps (the
+# village cellars sit beside The Well: the apothecary's cellar was half on
+# each). The well cave itself is east of the box.
+INTERIOR_AREAS = {
+    "blighted_village": [(-740.0, -440.0, -625.0, -290.0)],   # village cellars
+}
 
 # Titles for zones whose level name doesn't read well. Keyed by (tab, level).
 TITLE_OVERRIDES = {
@@ -216,8 +225,14 @@ def main(argv=None) -> int:
                     zones_now.append(zn)
 
         include: dict[str, tuple] = {}
+        def is_interior(r):
+            return any(b[0] <= r["x"] <= b[2] and b[1] <= r["z"] <= b[3]
+                       for b in INTERIOR_AREAS.get(tab, ()))
         off = []
         for r in trows:
+            if is_interior(r):
+                off.append(r)
+                continue
             zn = CP._zone_for(zones_now, r["x"], r["z"])
             if zn is None:
                 off.append(r)
@@ -229,7 +244,10 @@ def main(argv=None) -> int:
                 report["clamped"] += 1
 
         extra, col = [], []
-        for isl in islands(off):
+        forced = [r for r in off if is_interior(r)]
+        rest = [r for r in off if not is_interior(r)]
+        for isl, interior in ([(i, False) for i in islands(rest)]
+                              + [(i, True) for i in islands(forced)]):
             lv, covered = best_root(isl, patches_by_level, rd["level"],
                                     prefer=list(dict.fromkeys(z["level"] for z in zones_now)))
             ib = extent(isl, PAD)
@@ -240,7 +258,7 @@ def main(argv=None) -> int:
             cands = [(area(union(z["world_bbox"], ib)) / area(z["world_bbox"]), z)
                      for z in zones_now if z["level"] == lv and reach_ok(z)]
             growth, zbest = min(cands, key=lambda c: c[0]) if cands else (math.inf, None)
-            if growth <= NEAR_GROWTH:
+            if growth <= NEAR_GROWTH and not interior:
                 include[(zbest.get("_map", tab), zbest["title"])] = union(include.get((zbest.get("_map", tab), zbest["title"]), ib), ib)
                 report["near"] += len(isl)
                 continue
@@ -259,7 +277,7 @@ def main(argv=None) -> int:
                     "world_bbox_override": frame_for(isl),
                     "world_bbox_filter": [round(v, 1) for v in extent(isl, FILTER_PAD)],
                     "source_tab": tab, "_containers": len(isl), "_covered": covered}
-            if len(isl) >= OWN_MIN and tab not in LOWER_CITY_TABS:
+            if len(isl) >= OWN_MIN and tab not in LOWER_CITY_TABS and not interior:
                 extra.append(zone)
                 report["own"] += len(isl)
             else:

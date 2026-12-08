@@ -16,10 +16,10 @@
     499.8
    ],
    "The Well": [
-    -713.8,
+    -601.9,
     -425.6,
     -413.4,
-    -298.8
+    -329.2
    ]
   },
   "crypt": {
@@ -697,31 +697,6 @@
    "auto_grid": true,
    "zones": [
     {
-     "title": "Village Cellars",
-     "level": "WLD_Main_A",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
-      -730.8,
-      -428.8,
-      -686.8,
-      -337.4
-     ],
-     "world_bbox_filter": [
-      -721.8,
-      -419.8,
-      -695.8,
-      -346.4
-     ],
-     "source_tab": "blighted_village",
-     "_containers": 36,
-     "_covered": 36
-    },
-    {
      "title": "Owlbear Cave",
      "level": "WLD_Main_A",
      "char_building": [
@@ -745,6 +720,31 @@
      "source_tab": "blighted_village",
      "_containers": 3,
      "_covered": 3
+    },
+    {
+     "title": "Village Cellars",
+     "level": "WLD_Main_A",
+     "char_building": [
+      "*"
+     ],
+     "patch_building": [
+      "*"
+     ],
+     "world_bbox_override": [
+      -730.8,
+      -428.8,
+      -630.7,
+      -298.8
+     ],
+     "world_bbox_filter": [
+      -721.8,
+      -419.8,
+      -639.7,
+      -307.8
+     ],
+     "source_tab": "blighted_village",
+     "_containers": 105,
+     "_covered": 105
     }
    ]
   },

@@ -8754,8 +8754,8 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 798,
-                        "y": 300
+                        "x": 710,
+                        "y": 276
                     }
                 ]
             },
@@ -8775,8 +8775,8 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 818,
-                        "y": 249
+                        "x": 730,
+                        "y": 202
                     }
                 ]
             },
@@ -9030,8 +9030,8 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 800,
-                        "y": 271
+                        "x": 718,
+                        "y": 228
                     }
                 ]
             },
@@ -9051,8 +9051,8 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 768,
-                        "y": 275
+                        "x": 653,
+                        "y": 239
                     }
                 ]
             },
@@ -9072,8 +9072,8 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 719,
-                        "y": 291
+                        "x": 575,
+                        "y": 256
                     }
                 ]
             },
@@ -9093,8 +9093,8 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 827,
-                        "y": 284
+                        "x": 730,
+                        "y": 255
                     }
                 ]
             },
@@ -9114,8 +9114,8 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 713,
-                        "y": 262
+                        "x": 568,
+                        "y": 227
                     }
                 ]
             },
@@ -9157,123 +9157,6 @@
             },
             {
                 "name": "Blighted Village — Clutter #1",
-                "sections": [
-                    {
-                        "name": "Blighted Village: Bottle Rack 13 (-686, -358)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Bottle Rack 14 (-688, -365)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Bottle Rack 7 (-695, -359)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Bottle Rack 8 (-694, -359)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Burlap Sack 2 (-684, -359)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Burlap Sack 8 (-685, -358)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Burlap Sacks 1 (-685, -359)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Open Crate 2 (-693, -363)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Pile of Books 1 (-693, -355)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Stack of Books 1 (-693, -360)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Stack of Books 6 (-693, -360)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Vase 3 (-690, -365)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Vase 7 (-690, -364)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Wooden Barrel 10 (-693, -366)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Wooden Barrel 13 (-685, -365)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Wooden Barrel 14 (-684, -358)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Wooden Barrel 15 (-696, -371)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Wooden Barrel 16 (-692, -368)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Wooden Barrel 24 (-689, -359)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Wooden Trunk 6 (-690, -359)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "blighted_village",
-                        "x": 524,
-                        "y": 271,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Blighted Village — Clutter #2",
                 "sections": [
                     {
                         "name": "Blighted Village: Bottle Rack 1 (43, 385)",
@@ -9345,79 +9228,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #3",
-                "sections": [
-                    {
-                        "name": "Blighted Village: Bottle Rack 2 (-667, -354)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Wooden Barrel 11 (-661, -346)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Wooden Barrel 12 (-665, -353)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Wooden Barrel 17 (-653, -345)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Wooden Barrel 18 (-661, -344)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Wooden Barrel 20 (-660, -344)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Wooden Barrel 21 (-652, -343)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Wooden Barrel 22 (-653, -352)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Wooden Barrel 23 (-653, -353)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Wooden Crate 15 (-653, -341)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Wooden Trunk 4 (-663, -343)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "blighted_village",
-                        "x": 574,
-                        "y": 248,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Blighted Village — Clutter #4",
+                "name": "Blighted Village — Clutter #2",
                 "sections": [
                     {
                         "name": "Blighted Village: Bottle Rack 19 (32, 383)",
@@ -9479,7 +9290,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #5",
+                "name": "Blighted Village — Clutter #3",
                 "sections": [
                     {
                         "name": "Blighted Village: Wooden Barrel 51 (54, 428)",
@@ -9536,7 +9347,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #6",
+                "name": "Blighted Village — Clutter #4",
                 "sections": [
                     {
                         "name": "Blighted Village: Mouldering Bookcase (1, 361)",
@@ -9588,7 +9399,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #7",
+                "name": "Blighted Village — Clutter #5",
                 "sections": [
                     {
                         "name": "Blighted Village: Burlap Sack 10 (-7, 426)",
@@ -9635,7 +9446,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #8",
+                "name": "Blighted Village — Clutter #6",
                 "sections": [
                     {
                         "name": "Blighted Village: Damaged Vase (50, 391)",
@@ -9682,7 +9493,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #9",
+                "name": "Blighted Village — Clutter #7",
                 "sections": [
                     {
                         "name": "Blighted Village: Wooden Barrel 42 (37, 355)",
@@ -9724,49 +9535,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #10",
-                "sections": [
-                    {
-                        "name": "Blighted Village: Bottle Rack 15 (-671, -373)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Large Vase (-680, -372)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Stack of Books 4 (-670, -373)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Stack of Books 5 (-670, -372)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Vase 4 (-675, -373)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "blighted_village",
-                        "x": 550,
-                        "y": 288,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Blighted Village — Clutter #11",
+                "name": "Blighted Village — Clutter #8",
                 "sections": [
                     {
                         "name": "Blighted Village: Open Crate 8 (27, 412)",
@@ -9803,7 +9572,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #12",
+                "name": "Blighted Village — Clutter #9",
                 "sections": [
                     {
                         "name": "Blighted Village: Wooden Barrel 33 (40, 426)",
@@ -9840,7 +9609,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #13",
+                "name": "Blighted Village — Clutter #10",
                 "sections": [
                     {
                         "name": "Blighted Village: Wooden Barrel 3 (43, 469)",
@@ -9877,44 +9646,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #14",
-                "sections": [
-                    {
-                        "name": "Blighted Village: Pile of Books 3 (-658, -374)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Row of Books 2 (-654, -369)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Stack of Books 2 (-657, -375)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Stack of Books 8 (-655, -369)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "blighted_village",
-                        "x": 577,
-                        "y": 287,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Blighted Village — Clutter #15",
+                "name": "Blighted Village — Clutter #11",
                 "sections": [
                     {
                         "name": "Blighted Village: Pile of Books 4 (11, 373)",
@@ -9946,7 +9678,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #16",
+                "name": "Blighted Village — Clutter #12",
                 "sections": [
                     {
                         "name": "Blighted Village: Rotting Basket 2 (24, 485)",
@@ -9978,7 +9710,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #17",
+                "name": "Blighted Village — Clutter #13",
                 "sections": [
                     {
                         "name": "Blighted Village: Wooden Crate 11 (28, 472)",
@@ -10010,7 +9742,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #18",
+                "name": "Blighted Village — Clutter #14",
                 "sections": [
                     {
                         "name": "Blighted Village: Wooden Barrel 2 (34, 465)",
@@ -10042,7 +9774,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #19",
+                "name": "Blighted Village — Clutter #15",
                 "sections": [
                     {
                         "name": "Blighted Village: Wooden Barrel 32 (40, 436)",
@@ -10074,7 +9806,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #20",
+                "name": "Blighted Village — Clutter #16",
                 "sections": [
                     {
                         "name": "Blighted Village: Open Crate 4 (12, 398)",
@@ -10101,7 +9833,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #21",
+                "name": "Blighted Village — Clutter #17",
                 "sections": [
                     {
                         "name": "Blighted Village: Wooden Barrel 26 (12, 384)",
@@ -10128,7 +9860,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #22",
+                "name": "Blighted Village — Clutter #18",
                 "sections": [
                     {
                         "name": "Blighted Village: Wooden Barrel 50 (26, 424)",
@@ -10155,7 +9887,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #23",
+                "name": "Blighted Village — Clutter #19",
                 "sections": [
                     {
                         "name": "Blighted Village: Wooden Barrel 40 (32, 388)",
@@ -10182,7 +9914,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #24",
+                "name": "Blighted Village — Clutter #20",
                 "sections": [
                     {
                         "name": "Blighted Village: Wooden Crate 1 (56, 378)",
@@ -10209,7 +9941,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #25",
+                "name": "Blighted Village — Clutter #21",
                 "sections": [
                     {
                         "name": "Blighted Village: Wooden Barrel 47 (98, 411)",
@@ -10236,7 +9968,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #26",
+                "name": "Blighted Village — Clutter #22",
                 "sections": [
                     {
                         "name": "Blighted Village: Burlap Sack 13 (111, 408)",
@@ -10263,7 +9995,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #27",
+                "name": "Blighted Village — Clutter #23",
                 "sections": [
                     {
                         "name": "Blighted Village: Bucket of Fish (108, 465)",
@@ -10290,7 +10022,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #28",
+                "name": "Blighted Village — Clutter #24",
                 "sections": [
                     {
                         "name": "Blighted Village: Mysterious Hole (1, 446)",
@@ -10312,7 +10044,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #29",
+                "name": "Blighted Village — Clutter #25",
                 "sections": [
                     {
                         "name": "Blighted Village: Wooden Crate 10 (10, 414)",
@@ -10334,7 +10066,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #30",
+                "name": "Blighted Village — Clutter #26",
                 "sections": [
                     {
                         "name": "Blighted Village: Wooden Trunk 2 (22, 382)",
@@ -10356,7 +10088,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #31",
+                "name": "Blighted Village — Clutter #27",
                 "sections": [
                     {
                         "name": "Blighted Village: Wooden Barrel 30 (24, 459)",
@@ -10378,7 +10110,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #32",
+                "name": "Blighted Village — Clutter #28",
                 "sections": [
                     {
                         "name": "Blighted Village: Wicker Basket 3 (31, 401)",
@@ -10400,7 +10132,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #33",
+                "name": "Blighted Village — Clutter #29",
                 "sections": [
                     {
                         "name": "Blighted Village: Wooden Barrel 41 (35, 409)",
@@ -10422,7 +10154,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #34",
+                "name": "Blighted Village — Clutter #30",
                 "sections": [
                     {
                         "name": "Blighted Village: Rotting Basket 5 (44, 373)",
@@ -10444,7 +10176,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #35",
+                "name": "Blighted Village — Clutter #31",
                 "sections": [
                     {
                         "name": "Blighted Village: Wooden Trunk 7 (47, 448)",
@@ -10466,7 +10198,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #36",
+                "name": "Blighted Village — Clutter #32",
                 "sections": [
                     {
                         "name": "Blighted Village: Wooden Crate 20 (50, 415)",
@@ -10488,7 +10220,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #37",
+                "name": "Blighted Village — Clutter #33",
                 "sections": [
                     {
                         "name": "Blighted Village: Wooden Crate 29 (59, 393)",
@@ -10510,73 +10242,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #38",
-                "sections": [
-                    {
-                        "name": "Blighted Village: Bottle Rack 10 (-679, -349)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "blighted_village",
-                        "x": 541,
-                        "y": 251,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Blighted Village — Clutter #39",
-                "sections": [
-                    {
-                        "name": "Blighted Village: Bottle Rack 9 (-668, -354)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "blighted_village",
-                        "x": 558,
-                        "y": 260,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Blighted Village — Clutter #40",
-                "sections": [
-                    {
-                        "name": "Blighted Village: Wooden Crate 16 (-652, -342)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "blighted_village",
-                        "x": 584,
-                        "y": 240,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Blighted Village — Clutter #41",
+                "name": "Blighted Village — Clutter #34",
                 "sections": [
                     {
                         "name": "Blighted Village: Bottle Rack 3 (-716, -362)",
@@ -10604,6 +10270,11 @@
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
+                        "name": "Blighted Village: Vase 5 (-715, -359)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
                         "name": "Blighted Village: Vase 6 (-715, -364)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
@@ -10615,16 +10286,21 @@
                 "map_locations": [
                     {
                         "map": "blighted_village_interiors",
-                        "x": 192,
-                        "y": 199,
+                        "x": 560,
+                        "y": 328,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #42",
+                "name": "Blighted Village — Clutter #35",
                 "sections": [
+                    {
+                        "name": "Blighted Village: Bottle Rack 5 (-706, -408)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
                     {
                         "name": "Blighted Village: Burlap Sack 1 (-707, -409)",
                         "chest_unopened_img": "images/items/container_chest.png",
@@ -10641,6 +10317,11 @@
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
+                        "name": "Blighted Village: Wicker Basket 1 (-708, -412)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
                         "name": "Blighted Village: Wooden Trunk 5 (-707, -412)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
@@ -10652,15 +10333,225 @@
                 "map_locations": [
                     {
                         "map": "blighted_village_interiors",
-                        "x": 246,
-                        "y": 512,
+                        "x": 599,
+                        "y": 551,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #43",
+                "name": "Blighted Village — Clutter #36",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Bottle Rack 7 (-695, -359)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Bottle Rack 8 (-694, -359)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Row of Books 1 (-698, -359)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Stack of Books 1 (-693, -360)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Stack of Books 3 (-697, -359)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Stack of Books 6 (-693, -360)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 657,
+                        "y": 315,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Clutter #37",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Bottle Rack 13 (-686, -358)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Burlap Sack 2 (-684, -359)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Burlap Sack 8 (-685, -358)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Burlap Sacks 1 (-685, -359)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Wooden Barrel 14 (-684, -358)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Wooden Barrel 24 (-689, -359)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 701,
+                        "y": 312,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Clutter #38",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Open Crate 2 (-693, -363)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Vase 3 (-690, -365)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Vase 7 (-690, -364)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Wooden Barrel 10 (-693, -366)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Wooden Barrel 16 (-692, -368)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 673,
+                        "y": 343,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Clutter #39",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Wooden Barrel 11 (-661, -346)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Wooden Barrel 18 (-661, -344)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Wooden Barrel 20 (-660, -344)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Wooden Trunk 4 (-663, -343)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 816,
+                        "y": 244,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Clutter #40",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Wooden Barrel 17 (-653, -345)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Wooden Barrel 21 (-652, -343)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Wooden Crate 15 (-653, -341)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Wooden Crate 16 (-652, -342)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 857,
+                        "y": 237,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Clutter #41",
                 "sections": [
                     {
                         "name": "Blighted Village: Bottle Rack 11 (-715, -369)",
@@ -10684,15 +10575,15 @@
                 "map_locations": [
                     {
                         "map": "blighted_village_interiors",
-                        "x": 198,
-                        "y": 237,
+                        "x": 564,
+                        "y": 357,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #44",
+                "name": "Blighted Village — Clutter #42",
                 "sections": [
                     {
                         "name": "Blighted Village: Burlap Sack 4 (-714, -409)",
@@ -10716,15 +10607,15 @@
                 "map_locations": [
                     {
                         "map": "blighted_village_interiors",
-                        "x": 202,
-                        "y": 511,
+                        "x": 567,
+                        "y": 549,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #45",
+                "name": "Blighted Village — Clutter #43",
                 "sections": [
                     {
                         "name": "Blighted Village: Wooden Crate 6 (-705, -353)",
@@ -10748,15 +10639,15 @@
                 "map_locations": [
                     {
                         "map": "blighted_village_interiors",
-                        "x": 268,
-                        "y": 133,
+                        "x": 614,
+                        "y": 284,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #46",
+                "name": "Blighted Village — Clutter #44",
                 "sections": [
                     {
                         "name": "Blighted Village: Bottle Rack 16 (-703, -370)",
@@ -10780,28 +10671,28 @@
                 "map_locations": [
                     {
                         "map": "blighted_village_interiors",
-                        "x": 278,
-                        "y": 251,
+                        "x": 621,
+                        "y": 367,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #47",
+                "name": "Blighted Village — Clutter #45",
                 "sections": [
                     {
-                        "name": "Blighted Village: Row of Books 1 (-698, -359)",
+                        "name": "Blighted Village: Bottle Rack 15 (-671, -373)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Blighted Village: Stack of Books 3 (-697, -359)",
+                        "name": "Blighted Village: Stack of Books 4 (-670, -373)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Blighted Village: Stack of Books 7 (-699, -359)",
+                        "name": "Blighted Village: Stack of Books 5 (-670, -372)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     }
@@ -10812,15 +10703,47 @@
                 "map_locations": [
                     {
                         "map": "blighted_village_interiors",
-                        "x": 310,
-                        "y": 178,
+                        "x": 773,
+                        "y": 377,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #48",
+                "name": "Blighted Village — Clutter #46",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Bottle Rack 2 (-667, -354)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Bottle Rack 9 (-668, -354)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Wooden Barrel 12 (-665, -353)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 790,
+                        "y": 290,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Clutter #47",
                 "sections": [
                     {
                         "name": "Blighted Village: Vase 1 (-715, -355)",
@@ -10839,42 +10762,15 @@
                 "map_locations": [
                     {
                         "map": "blighted_village_interiors",
-                        "x": 198,
-                        "y": 152,
+                        "x": 564,
+                        "y": 297,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #49",
-                "sections": [
-                    {
-                        "name": "Blighted Village: Bottle Rack 6 (-709, -414)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Wicker Basket 1 (-708, -412)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "blighted_village_interiors",
-                        "x": 239,
-                        "y": 534,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Blighted Village — Clutter #50",
+                "name": "Blighted Village — Clutter #48",
                 "sections": [
                     {
                         "name": "Blighted Village: Burlap Sack 6 (-704, -406)",
@@ -10893,18 +10789,23 @@
                 "map_locations": [
                     {
                         "map": "blighted_village_interiors",
-                        "x": 270,
-                        "y": 480,
+                        "x": 615,
+                        "y": 528,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #51",
+                "name": "Blighted Village — Clutter #49",
                 "sections": [
                     {
-                        "name": "Blighted Village: Vase 5 (-715, -359)",
+                        "name": "Blighted Village: Wooden Barrel 1 (-697, -371)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Wooden Barrel 15 (-696, -371)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     }
@@ -10915,8 +10816,62 @@
                 "map_locations": [
                     {
                         "map": "blighted_village_interiors",
-                        "x": 195,
-                        "y": 178,
+                        "x": 650,
+                        "y": 370,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Clutter #50",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Bottle Rack 14 (-688, -365)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Wooden Barrel 13 (-685, -365)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 698,
+                        "y": 342,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Clutter #51",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Pile of Books 3 (-658, -374)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Stack of Books 2 (-657, -375)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 832,
+                        "y": 384,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -10924,6 +10879,60 @@
             },
             {
                 "name": "Blighted Village — Clutter #52",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Row of Books 2 (-654, -369)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Stack of Books 8 (-655, -369)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 844,
+                        "y": 360,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Clutter #53",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Wooden Barrel 22 (-653, -352)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Wooden Barrel 23 (-653, -353)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 851,
+                        "y": 284,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Clutter #54",
                 "sections": [
                     {
                         "name": "Blighted Village: Bottle Racks 6 (-710, -369)",
@@ -10937,15 +10946,37 @@
                 "map_locations": [
                     {
                         "map": "blighted_village_interiors",
-                        "x": 229,
-                        "y": 241,
+                        "x": 587,
+                        "y": 360,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #53",
+                "name": "Blighted Village — Clutter #55",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Bottle Rack 6 (-709, -414)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 592,
+                        "y": 570,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Clutter #56",
                 "sections": [
                     {
                         "name": "Blighted Village: Wooden Barrel 9 (-707, -360)",
@@ -10959,18 +10990,18 @@
                 "map_locations": [
                     {
                         "map": "blighted_village_interiors",
-                        "x": 251,
-                        "y": 184,
+                        "x": 601,
+                        "y": 319,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #54",
+                "name": "Blighted Village — Clutter #57",
                 "sections": [
                     {
-                        "name": "Blighted Village: Bottle Rack 5 (-706, -408)",
+                        "name": "Blighted Village: Stack of Books 7 (-699, -359)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     }
@@ -10981,18 +11012,18 @@
                 "map_locations": [
                     {
                         "map": "blighted_village_interiors",
-                        "x": 258,
-                        "y": 501,
+                        "x": 638,
+                        "y": 315,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Blighted Village — Clutter #55",
+                "name": "Blighted Village — Clutter #58",
                 "sections": [
                     {
-                        "name": "Blighted Village: Wooden Barrel 1 (-697, -371)",
+                        "name": "Blighted Village: Pile of Books 1 (-693, -355)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     }
@@ -11003,8 +11034,96 @@
                 "map_locations": [
                     {
                         "map": "blighted_village_interiors",
-                        "x": 314,
-                        "y": 256,
+                        "x": 667,
+                        "y": 297,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Clutter #59",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Wooden Trunk 6 (-690, -359)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 681,
+                        "y": 314,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Clutter #60",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Large Vase (-680, -372)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 727,
+                        "y": 374,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Clutter #61",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Bottle Rack 10 (-679, -349)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 733,
+                        "y": 267,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Clutter #62",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Vase 4 (-675, -373)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 752,
+                        "y": 381,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -11012,95 +11131,6 @@
             },
             {
                 "name": "Blighted Village — Chests & bags #1",
-                "sections": [
-                    {
-                        "name": "Blighted Village: Spider Silk Cocoon 1 (-648, -364)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Spider Silk Cocoon 2 (-647, -360)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Spider Silk Cocoon 3 (-647, -359)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Spider Silk Cocoon 4 (-646, -361)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Spider Silk Cocoon 5 (-647, -364)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Wooden Desk 2 (-655, -369)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "blighted_village",
-                        "x": 590,
-                        "y": 273,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Blighted Village — Chests & bags #2",
-                "sections": [
-                    {
-                        "name": "Blighted Village: Buried Chest 4 (-669, -317)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Mouldering Casket 2 (-674, -321)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Mouldering Casket 3 (-663, -315)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Mouldering Casket 7 (-668, -314)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Mouldering Casket 8 (-665, -325)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "blighted_village",
-                        "x": 558,
-                        "y": 203,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Blighted Village — Chests & bags #3",
                 "sections": [
                     {
                         "name": "Blighted Village: Berry Bush 3 (31, 307)",
@@ -11137,7 +11167,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #4",
+                "name": "Blighted Village — Chests & bags #2",
                 "sections": [
                     {
                         "name": "Blighted Village: Traveller's Chest 1 (108, 407)",
@@ -11174,44 +11204,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #5",
-                "sections": [
-                    {
-                        "name": "Blighted Village: Mouldering Casket 1 (-667, -332)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Mouldering Casket 4 (-657, -324)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Mouldering Casket 5 (-653, -335)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Mouldering Casket 6 (-659, -333)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "blighted_village",
-                        "x": 573,
-                        "y": 223,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Blighted Village — Chests & bags #6",
+                "name": "Blighted Village — Chests & bags #3",
                 "sections": [
                     {
                         "name": "Blighted Village: Shabby Wardrobe 1 (17, 364)",
@@ -11243,7 +11236,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #7",
+                "name": "Blighted Village — Chests & bags #4",
                 "sections": [
                     {
                         "name": "Blighted Village: Fish Barrel 1 (30, 406)",
@@ -11275,7 +11268,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #8",
+                "name": "Blighted Village — Chests & bags #5",
                 "sections": [
                     {
                         "name": "Blighted Village: Cupboard 4 (32, 383)",
@@ -11307,7 +11300,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #9",
+                "name": "Blighted Village — Chests & bags #6",
                 "sections": [
                     {
                         "name": "Blighted Village: Animal Carcass 2 (72, 349)",
@@ -11339,7 +11332,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #10",
+                "name": "Blighted Village — Chests & bags #7",
                 "sections": [
                     {
                         "name": "Blighted Village: Pile of Bones 1 (16, 372)",
@@ -11366,7 +11359,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #11",
+                "name": "Blighted Village — Chests & bags #8",
                 "sections": [
                     {
                         "name": "Blighted Village: Cupboard 2 (49, 379)",
@@ -11393,7 +11386,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #12",
+                "name": "Blighted Village — Chests & bags #9",
                 "sections": [
                     {
                         "name": "Blighted Village: Bird's Nest 7 (75, 426)",
@@ -11420,7 +11413,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #13",
+                "name": "Blighted Village — Chests & bags #10",
                 "sections": [
                     {
                         "name": "Blighted Village: Berry Bush 8 (103, 481)",
@@ -11447,61 +11440,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #14",
-                "sections": [
-                    {
-                        "name": "Blighted Village: Skeleton 1 (-678, -375)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Wooden Chest 1 (-679, -369)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "blighted_village",
-                        "x": 542,
-                        "y": 287,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Blighted Village — Chests & bags #15",
-                "sections": [
-                    {
-                        "name": "Blighted Village: Gilded Chest (-657, -370)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Blighted Village: Wooden Desk 1 (-656, -374)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "blighted_village",
-                        "x": 578,
-                        "y": 287,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Blighted Village — Chests & bags #16",
+                "name": "Blighted Village — Chests & bags #11",
                 "sections": [
                     {
                         "name": "Blighted Village: Buried Chest 2 (-46, 403)",
@@ -11523,7 +11462,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #17",
+                "name": "Blighted Village — Chests & bags #12",
                 "sections": [
                     {
                         "name": "Blighted Village: Skeleton 3 (-39, 441)",
@@ -11545,7 +11484,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #18",
+                "name": "Blighted Village — Chests & bags #13",
                 "sections": [
                     {
                         "name": "Blighted Village: Pile of Bones 3 (-37, 372)",
@@ -11567,7 +11506,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #19",
+                "name": "Blighted Village — Chests & bags #14",
                 "sections": [
                     {
                         "name": "Blighted Village: Beehive 2 (-17, 387)",
@@ -11589,7 +11528,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #20",
+                "name": "Blighted Village — Chests & bags #15",
                 "sections": [
                     {
                         "name": "Blighted Village: Backpack (-10, 341)",
@@ -11611,7 +11550,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #21",
+                "name": "Blighted Village — Chests & bags #16",
                 "sections": [
                     {
                         "name": "Blighted Village: Animal Carcass 1 (-8, 423)",
@@ -11633,7 +11572,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #22",
+                "name": "Blighted Village — Chests & bags #17",
                 "sections": [
                     {
                         "name": "Blighted Village: Buried Chest 1 (-3, 481)",
@@ -11655,7 +11594,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #23",
+                "name": "Blighted Village — Chests & bags #18",
                 "sections": [
                     {
                         "name": "Blighted Village: Buried Chest 5 (-3, 375)",
@@ -11677,7 +11616,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #24",
+                "name": "Blighted Village — Chests & bags #19",
                 "sections": [
                     {
                         "name": "Blighted Village: Pile of Bones 2 (18, 479)",
@@ -11699,7 +11638,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #25",
+                "name": "Blighted Village — Chests & bags #20",
                 "sections": [
                     {
                         "name": "Blighted Village: Berry Bush 2 (18, 321)",
@@ -11721,7 +11660,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #26",
+                "name": "Blighted Village — Chests & bags #21",
                 "sections": [
                     {
                         "name": "Blighted Village: Cupboard 1 (31, 475)",
@@ -11743,7 +11682,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #27",
+                "name": "Blighted Village — Chests & bags #22",
                 "sections": [
                     {
                         "name": "Blighted Village: Cupboard 3 (43, 387)",
@@ -11765,7 +11704,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #28",
+                "name": "Blighted Village — Chests & bags #23",
                 "sections": [
                     {
                         "name": "Blighted Village: Bird's Nest 1 (47, 479)",
@@ -11787,7 +11726,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #29",
+                "name": "Blighted Village — Chests & bags #24",
                 "sections": [
                     {
                         "name": "Blighted Village: Shabby Wardrobe 2 (50, 391)",
@@ -11809,7 +11748,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #30",
+                "name": "Blighted Village — Chests & bags #25",
                 "sections": [
                     {
                         "name": "Blighted Village: Beehive 4 (51, 461)",
@@ -11831,7 +11770,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #31",
+                "name": "Blighted Village — Chests & bags #26",
                 "sections": [
                     {
                         "name": "Blighted Village: Beehive 3 (56, 383)",
@@ -11853,7 +11792,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #32",
+                "name": "Blighted Village — Chests & bags #27",
                 "sections": [
                     {
                         "name": "Blighted Village: Bird's Nest 4 (65, 414)",
@@ -11875,7 +11814,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #33",
+                "name": "Blighted Village — Chests & bags #28",
                 "sections": [
                     {
                         "name": "Blighted Village: Bird's Nest 2 (72, 463)",
@@ -11897,7 +11836,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #34",
+                "name": "Blighted Village — Chests & bags #29",
                 "sections": [
                     {
                         "name": "Blighted Village: Bird's Nest 5 (73, 441)",
@@ -11919,7 +11858,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #35",
+                "name": "Blighted Village — Chests & bags #30",
                 "sections": [
                     {
                         "name": "Blighted Village: Berry Bush 6 (80, 383)",
@@ -11941,7 +11880,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #36",
+                "name": "Blighted Village — Chests & bags #31",
                 "sections": [
                     {
                         "name": "Blighted Village: Berry Bush 7 (83, 376)",
@@ -11963,7 +11902,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #37",
+                "name": "Blighted Village — Chests & bags #32",
                 "sections": [
                     {
                         "name": "Blighted Village: Bird's Nest 6 (85, 431)",
@@ -11985,7 +11924,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #38",
+                "name": "Blighted Village — Chests & bags #33",
                 "sections": [
                     {
                         "name": "Blighted Village: Hunter's Stash 1 (85, 481)",
@@ -12007,7 +11946,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #39",
+                "name": "Blighted Village — Chests & bags #34",
                 "sections": [
                     {
                         "name": "Blighted Village: Berry Bush 1 (90, 464)",
@@ -12029,7 +11968,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #40",
+                "name": "Blighted Village — Chests & bags #35",
                 "sections": [
                     {
                         "name": "Blighted Village: Beehive 1 (102, 459)",
@@ -12051,7 +11990,7 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #41",
+                "name": "Blighted Village — Chests & bags #36",
                 "sections": [
                     {
                         "name": "Blighted Village: Bird's Nest 3 (108, 372)",
@@ -12073,10 +12012,25 @@
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #42",
+                "name": "Blighted Village — Chests & bags #37",
                 "sections": [
                     {
-                        "name": "Blighted Village: Wooden Desk 4 (-694, -357)",
+                        "name": "Blighted Village: Spider Silk Cocoon 2 (-647, -360)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Spider Silk Cocoon 3 (-647, -359)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Spider Silk Cocoon 4 (-646, -361)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Spider Silk Cocoon 5 (-647, -364)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     }
@@ -12086,38 +12040,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "blighted_village",
-                        "x": 517,
-                        "y": 264,
+                        "map": "blighted_village_interiors",
+                        "x": 883,
+                        "y": 323,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #43",
-                "sections": [
-                    {
-                        "name": "Blighted Village: Skeleton 2 (-666, -362)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "blighted_village",
-                        "x": 561,
-                        "y": 272,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Blighted Village — Chests & bags #44",
+                "name": "Blighted Village — Chests & bags #38",
                 "sections": [
                     {
                         "name": "Blighted Village: Herb Hanger 1 (-714, -355)",
@@ -12136,18 +12068,23 @@
                 "map_locations": [
                     {
                         "map": "blighted_village_interiors",
-                        "x": 208,
-                        "y": 149,
+                        "x": 572,
+                        "y": 295,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Blighted Village — Chests & bags #45",
+                "name": "Blighted Village — Chests & bags #39",
                 "sections": [
                     {
-                        "name": "Blighted Village: Heavy Chest (-711, -413)",
+                        "name": "Blighted Village: Gilded Chest (-657, -370)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Blighted Village: Wooden Desk 2 (-655, -369)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     }
@@ -12158,52 +12095,8 @@
                 "map_locations": [
                     {
                         "map": "blighted_village_interiors",
-                        "x": 225,
-                        "y": 536,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Blighted Village — Chests & bags #46",
-                "sections": [
-                    {
-                        "name": "Blighted Village: Heavy Backpack (-707, -412)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "blighted_village_interiors",
-                        "x": 247,
-                        "y": 526,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Blighted Village — Chests & bags #47",
-                "sections": [
-                    {
-                        "name": "Blighted Village: Wooden Desk 3 (-698, -361)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "blighted_village_interiors",
-                        "x": 309,
-                        "y": 189,
+                        "x": 841,
+                        "y": 363,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -12224,7 +12117,7 @@
                 "map_locations": [
                     {
                         "map": "blighted_village_interiors",
-                        "x": 604,
+                        "x": 118,
                         "y": 207,
                         "size": 12,
                         "shape": "diamond"
@@ -12246,7 +12139,7 @@
                 "map_locations": [
                     {
                         "map": "blighted_village_interiors",
-                        "x": 664,
+                        "x": 178,
                         "y": 230,
                         "size": 12,
                         "shape": "diamond"
@@ -12268,8 +12161,404 @@
                 "map_locations": [
                     {
                         "map": "blighted_village_interiors",
-                        "x": 842,
+                        "x": 356,
                         "y": 465,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Chests & bags #40",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Heavy Chest (-711, -413)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 583,
+                        "y": 567,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Chests & bags #41",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Heavy Backpack (-707, -412)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 599,
+                        "y": 560,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Chests & bags #42",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Wooden Desk 3 (-698, -361)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 642,
+                        "y": 323,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Chests & bags #43",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Wooden Desk 4 (-694, -357)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 659,
+                        "y": 306,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Chests & bags #44",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Wooden Chest 1 (-679, -369)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 732,
+                        "y": 360,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Chests & bags #45",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Skeleton 1 (-678, -375)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 734,
+                        "y": 387,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Chests & bags #46",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Mouldering Casket 2 (-674, -321)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 752,
+                        "y": 137,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Chests & bags #47",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Buried Chest 4 (-669, -317)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 777,
+                        "y": 117,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Chests & bags #48",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Mouldering Casket 7 (-668, -314)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 785,
+                        "y": 102,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Chests & bags #49",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Mouldering Casket 1 (-667, -332)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 789,
+                        "y": 186,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Chests & bags #50",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Skeleton 2 (-666, -362)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 792,
+                        "y": 330,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Chests & bags #51",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Mouldering Casket 8 (-665, -325)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 795,
+                        "y": 155,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Chests & bags #52",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Mouldering Casket 3 (-663, -315)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 804,
+                        "y": 106,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Chests & bags #53",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Mouldering Casket 6 (-659, -333)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 826,
+                        "y": 193,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Chests & bags #54",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Mouldering Casket 4 (-657, -324)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 835,
+                        "y": 151,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Chests & bags #55",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Wooden Desk 1 (-656, -374)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 840,
+                        "y": 382,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Chests & bags #56",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Mouldering Casket 5 (-653, -335)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 853,
+                        "y": 203,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Blighted Village — Chests & bags #57",
+                "sections": [
+                    {
+                        "name": "Blighted Village: Spider Silk Cocoon 1 (-648, -364)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village_interiors",
+                        "x": 877,
+                        "y": 337,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -12279,7 +12568,22 @@
                 "name": "Underwell — Clutter #1",
                 "sections": [
                     {
+                        "name": "Underwell: Bottle Rack 1 (-437, -398)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Bottle Rack 2 (-438, -398)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
                         "name": "Underwell: Bottle Rack 3 (-439, -398)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Bottle Rack 4 (-437, -398)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
@@ -12290,11 +12594,6 @@
                     },
                     {
                         "name": "Underwell: Burlap Sack 1 (-440, -393)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Burlap Sack 10 (-440, -404)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
@@ -12314,7 +12613,12 @@
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Underwell: Burlap Sack 15 (-439, -405)",
+                        "name": "Underwell: Burlap Sack 2 (-438, -397)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Burlap Sack 4 (-438, -396)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
@@ -12339,22 +12643,22 @@
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
+                        "name": "Underwell: Open Crate 1 (-436, -399)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Wooden Barrel 2 (-436, -396)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
                         "name": "Underwell: Wooden Barrel 5 (-440, -397)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Underwell: Wooden Crate 16 (-439, -406)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Wooden Crate 17 (-440, -405)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Wooden Crate 3 (-440, -405)",
+                        "name": "Underwell: Wooden Crate 4 (-437, -396)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     }
@@ -12365,8 +12669,8 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 943,
-                        "y": 332,
+                        "x": 896,
+                        "y": 323,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -12379,206 +12683,6 @@
                 "name": "Underwell — Clutter #2",
                 "sections": [
                     {
-                        "name": "Underwell: Bottle Rack 1 (-437, -398)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Bottle Rack 2 (-438, -398)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Bottle Rack 4 (-437, -398)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Bottle Rack 6 (-431, -407)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Bottle Rack 7 (-431, -407)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Burlap Sack 14 (-431, -405)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Burlap Sack 2 (-438, -397)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Burlap Sack 4 (-438, -396)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Open Crate 1 (-436, -399)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Wooden Barrel 2 (-436, -396)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Wooden Barrel 6 (-430, -402)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Wooden Barrel 7 (-430, -401)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Wooden Crate 4 (-437, -396)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Wooden Trunk 5 (-430, -404)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Wooden Trunk 6 (-430, -406)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "blighted_village",
-                        "x": 903,
-                        "y": 332,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ],
-                "access_rules": [
-                    "level_fragment:6,gate_blighted_village_well,gate_underdark"
-                ]
-            },
-            {
-                "name": "Underwell — Clutter #3",
-                "sections": [
-                    {
-                        "name": "Underwell: Bottle Rack 12 (-438, -382)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Bottle Rack 5 (-444, -385)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Bottle Rack 9 (-431, -385)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Burlap Sack 3 (-440, -381)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Burlap Sack 7 (-440, -381)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Open Crate 2 (-431, -377)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Stack of Books 1 (-430, -383)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Wooden Barrel 3 (-442, -380)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Wooden Barrel 4 (-448, -382)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Wooden Crate 1 (-440, -389)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Wooden Crate 2 (-434, -374)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Wooden Crate 20 (-440, -389)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Wooden Crate 5 (-438, -383)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Wooden Crate 6 (-441, -380)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Wooden Crate 7 (-432, -377)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Wooden Trunk 2 (-432, -376)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Wooden Trunk 7 (-432, -375)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "blighted_village",
-                        "x": 923,
-                        "y": 302,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ],
-                "access_rules": [
-                    "level_fragment:6,gate_blighted_village_well,gate_underdark"
-                ]
-            },
-            {
-                "name": "Underwell — Clutter #4",
-                "sections": [
-                    {
                         "name": "Underwell: Bottle Rack 10 (-506, -406)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
@@ -12589,17 +12693,7 @@
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Underwell: Stack of Books 2 (-516, -408)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
                         "name": "Underwell: Wooden Barrel 8 (-506, -408)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Wooden Crate 10 (-504, -399)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
@@ -12640,8 +12734,123 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 812,
-                        "y": 342,
+                        "x": 725,
+                        "y": 347,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ],
+                "access_rules": [
+                    "level_fragment:6,gate_blighted_village_well,gate_underdark"
+                ]
+            },
+            {
+                "name": "Underwell — Clutter #3",
+                "sections": [
+                    {
+                        "name": "Underwell: Bottle Rack 5 (-444, -385)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Burlap Sack 3 (-440, -381)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Burlap Sack 7 (-440, -381)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Wooden Barrel 3 (-442, -380)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Wooden Barrel 4 (-448, -382)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Wooden Crate 1 (-440, -389)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Wooden Crate 20 (-440, -389)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Wooden Crate 6 (-441, -380)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village",
+                        "x": 889,
+                        "y": 287,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ],
+                "access_rules": [
+                    "level_fragment:6,gate_blighted_village_well,gate_underdark"
+                ]
+            },
+            {
+                "name": "Underwell — Clutter #4",
+                "sections": [
+                    {
+                        "name": "Underwell: Open Crate 2 (-431, -377)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Stack of Books 1 (-430, -383)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Wooden Crate 2 (-434, -374)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Wooden Crate 7 (-432, -377)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Wooden Trunk 1 (-428, -374)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Wooden Trunk 2 (-432, -376)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Wooden Trunk 7 (-432, -375)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village",
+                        "x": 915,
+                        "y": 270,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -12652,6 +12861,106 @@
             },
             {
                 "name": "Underwell — Clutter #5",
+                "sections": [
+                    {
+                        "name": "Underwell: Bottle Rack 6 (-431, -407)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Bottle Rack 7 (-431, -407)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Burlap Sack 14 (-431, -405)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Wooden Barrel 6 (-430, -402)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Wooden Barrel 7 (-430, -401)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Wooden Trunk 5 (-430, -404)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Wooden Trunk 6 (-430, -406)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village",
+                        "x": 918,
+                        "y": 340,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ],
+                "access_rules": [
+                    "level_fragment:6,gate_blighted_village_well,gate_underdark"
+                ]
+            },
+            {
+                "name": "Underwell — Clutter #6",
+                "sections": [
+                    {
+                        "name": "Underwell: Burlap Sack 10 (-440, -404)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Burlap Sack 15 (-439, -405)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Wooden Crate 16 (-439, -406)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Wooden Crate 17 (-440, -405)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Wooden Crate 3 (-440, -405)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village",
+                        "x": 894,
+                        "y": 342,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ],
+                "access_rules": [
+                    "level_fragment:6,gate_blighted_village_well,gate_underdark"
+                ]
+            },
+            {
+                "name": "Underwell — Clutter #7",
                 "sections": [
                     {
                         "name": "Underwell: Wooden Crate 18 (-452, -382)",
@@ -12675,8 +12984,8 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 899,
-                        "y": 303,
+                        "x": 863,
+                        "y": 283,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -12686,7 +12995,67 @@
                 ]
             },
             {
-                "name": "Underwell — Clutter #6",
+                "name": "Underwell — Clutter #8",
+                "sections": [
+                    {
+                        "name": "Underwell: Bottle Rack 12 (-438, -382)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Wooden Crate 5 (-438, -383)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village",
+                        "x": 899,
+                        "y": 286,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ],
+                "access_rules": [
+                    "level_fragment:6,gate_blighted_village_well,gate_underdark"
+                ]
+            },
+            {
+                "name": "Underwell — Clutter #9",
+                "sections": [
+                    {
+                        "name": "Underwell: Bottle Rack 9 (-431, -385)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Wooden Trunk 4 (-430, -390)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village",
+                        "x": 916,
+                        "y": 296,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ],
+                "access_rules": [
+                    "level_fragment:6,gate_blighted_village_well,gate_underdark"
+                ]
+            },
+            {
+                "name": "Underwell — Clutter #10",
                 "sections": [
                     {
                         "name": "Underwell: Wooden Crate 14 (-519, -401)",
@@ -12700,8 +13069,8 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 793,
-                        "y": 333,
+                        "x": 694,
+                        "y": 331,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -12711,7 +13080,32 @@
                 ]
             },
             {
-                "name": "Underwell — Clutter #7",
+                "name": "Underwell — Clutter #11",
+                "sections": [
+                    {
+                        "name": "Underwell: Stack of Books 2 (-516, -408)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village",
+                        "x": 702,
+                        "y": 350,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ],
+                "access_rules": [
+                    "level_fragment:6,gate_blighted_village_well,gate_underdark"
+                ]
+            },
+            {
+                "name": "Underwell — Clutter #12",
                 "sections": [
                     {
                         "name": "Underwell: Wooden Barrel 1 (-507, -376)",
@@ -12725,8 +13119,8 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 812,
-                        "y": 293,
+                        "x": 725,
+                        "y": 268,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -12736,7 +13130,32 @@
                 ]
             },
             {
-                "name": "Underwell — Clutter #8",
+                "name": "Underwell — Clutter #13",
+                "sections": [
+                    {
+                        "name": "Underwell: Wooden Crate 10 (-504, -399)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village",
+                        "x": 733,
+                        "y": 327,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ],
+                "access_rules": [
+                    "level_fragment:6,gate_blighted_village_well,gate_underdark"
+                ]
+            },
+            {
+                "name": "Underwell — Clutter #14",
                 "sections": [
                     {
                         "name": "Underwell: Wooden Crate 8 (-449, -370)",
@@ -12750,58 +13169,8 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 904,
-                        "y": 285,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ],
-                "access_rules": [
-                    "level_fragment:6,gate_blighted_village_well,gate_underdark"
-                ]
-            },
-            {
-                "name": "Underwell — Clutter #9",
-                "sections": [
-                    {
-                        "name": "Underwell: Wooden Trunk 4 (-430, -390)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "blighted_village",
-                        "x": 933,
-                        "y": 315,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ],
-                "access_rules": [
-                    "level_fragment:6,gate_blighted_village_well,gate_underdark"
-                ]
-            },
-            {
-                "name": "Underwell — Clutter #10",
-                "sections": [
-                    {
-                        "name": "Underwell: Wooden Trunk 1 (-428, -374)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "blighted_village",
-                        "x": 936,
-                        "y": 290,
+                        "x": 870,
+                        "y": 255,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -12812,61 +13181,6 @@
             },
             {
                 "name": "Underwell — Chests & bags #1",
-                "sections": [
-                    {
-                        "name": "Underwell: Old Backpack 1 (-491, -388)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Skeleton 2 (-501, -384)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Spider Silk Cocoon 10 (-492, -379)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Spider Silk Cocoon 3 (-494, -383)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Spider Silk Cocoon 4 (-491, -377)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Spider Silk Cocoon 5 (-492, -382)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Underwell: Spider Silk Cocoon 7 (-492, -382)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "blighted_village",
-                        "x": 834,
-                        "y": 304,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ],
-                "access_rules": [
-                    "level_fragment:6,gate_blighted_village_well,gate_underdark"
-                ]
-            },
-            {
-                "name": "Underwell — Chests & bags #2",
                 "sections": [
                     {
                         "name": "Underwell: Apprentice's Pack (-494, -363)",
@@ -12905,8 +13219,8 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 838,
-                        "y": 274,
+                        "x": 766,
+                        "y": 238,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -12916,20 +13230,35 @@
                 ]
             },
             {
-                "name": "Underwell — Chests & bags #3",
+                "name": "Underwell — Chests & bags #2",
                 "sections": [
                     {
-                        "name": "Underwell: Cupboard 1 (-431, -379)",
+                        "name": "Underwell: Old Backpack 1 (-491, -388)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Underwell: Wooden Chest 1 (-435, -373)",
+                        "name": "Underwell: Spider Silk Cocoon 10 (-492, -379)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Underwell: Wooden Chest 2 (-434, -369)",
+                        "name": "Underwell: Spider Silk Cocoon 3 (-494, -383)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Spider Silk Cocoon 4 (-491, -377)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Spider Silk Cocoon 5 (-492, -382)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Spider Silk Cocoon 7 (-492, -382)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     }
@@ -12940,8 +13269,8 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 929,
-                        "y": 290,
+                        "x": 763,
+                        "y": 283,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -12951,7 +13280,7 @@
                 ]
             },
             {
-                "name": "Underwell — Chests & bags #4",
+                "name": "Underwell — Chests & bags #3",
                 "sections": [
                     {
                         "name": "Underwell: Animal Carcass 2 (-574, -370)",
@@ -12970,8 +13299,8 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 705,
-                        "y": 287,
+                        "x": 553,
+                        "y": 257,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -12981,7 +13310,7 @@
                 ]
             },
             {
-                "name": "Underwell — Chests & bags #5",
+                "name": "Underwell — Chests & bags #4",
                 "sections": [
                     {
                         "name": "Underwell: Pile of Bones 4 (-539, -364)",
@@ -13000,8 +13329,8 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 764,
-                        "y": 276,
+                        "x": 647,
+                        "y": 240,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -13011,7 +13340,7 @@
                 ]
             },
             {
-                "name": "Underwell — Chests & bags #6",
+                "name": "Underwell — Chests & bags #5",
                 "sections": [
                     {
                         "name": "Underwell: Heavy Chest (-514, -411)",
@@ -13030,8 +13359,8 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 799,
-                        "y": 346,
+                        "x": 703,
+                        "y": 352,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -13041,7 +13370,7 @@
                 ]
             },
             {
-                "name": "Underwell — Chests & bags #7",
+                "name": "Underwell — Chests & bags #6",
                 "sections": [
                     {
                         "name": "Underwell: Backpack 1 (-511, -364)",
@@ -13060,8 +13389,8 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 806,
-                        "y": 272,
+                        "x": 715,
+                        "y": 233,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -13071,7 +13400,7 @@
                 ]
             },
             {
-                "name": "Underwell — Chests & bags #8",
+                "name": "Underwell — Chests & bags #7",
                 "sections": [
                     {
                         "name": "Underwell: Cupboard 2 (-441, -401)",
@@ -13090,8 +13419,38 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 919,
-                        "y": 331,
+                        "x": 895,
+                        "y": 327,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ],
+                "access_rules": [
+                    "level_fragment:6,gate_blighted_village_well,gate_underdark"
+                ]
+            },
+            {
+                "name": "Underwell — Chests & bags #8",
+                "sections": [
+                    {
+                        "name": "Underwell: Wooden Chest 1 (-435, -373)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Underwell: Wooden Chest 2 (-434, -369)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village",
+                        "x": 907,
+                        "y": 256,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -13115,8 +13474,8 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 686,
-                        "y": 294,
+                        "x": 524,
+                        "y": 269,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -13140,8 +13499,8 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 743,
-                        "y": 285,
+                        "x": 614,
+                        "y": 255,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -13165,8 +13524,8 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 759,
-                        "y": 249,
+                        "x": 640,
+                        "y": 198,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -13190,8 +13549,8 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 814,
-                        "y": 299,
+                        "x": 728,
+                        "y": 276,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -13202,6 +13561,31 @@
             },
             {
                 "name": "Underwell — Chests & bags #13",
+                "sections": [
+                    {
+                        "name": "Underwell: Skeleton 2 (-501, -384)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village",
+                        "x": 739,
+                        "y": 289,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ],
+                "access_rules": [
+                    "level_fragment:6,gate_blighted_village_well,gate_underdark"
+                ]
+            },
+            {
+                "name": "Underwell — Chests & bags #14",
                 "sections": [
                     {
                         "name": "Underwell: Spider Silk Cocoon 9 (-496, -344)",
@@ -13215,8 +13599,8 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 830,
-                        "y": 244,
+                        "x": 752,
+                        "y": 189,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -13226,7 +13610,7 @@
                 ]
             },
             {
-                "name": "Underwell — Chests & bags #14",
+                "name": "Underwell — Chests & bags #15",
                 "sections": [
                     {
                         "name": "Underwell: Old Backpack 2 (-480, -382)",
@@ -13240,8 +13624,8 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 855,
-                        "y": 304,
+                        "x": 793,
+                        "y": 285,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -13251,7 +13635,7 @@
                 ]
             },
             {
-                "name": "Underwell — Chests & bags #15",
+                "name": "Underwell — Chests & bags #16",
                 "sections": [
                     {
                         "name": "Underwell: Animal Carcass 1 (-473, -394)",
@@ -13265,8 +13649,8 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 866,
-                        "y": 321,
+                        "x": 810,
+                        "y": 313,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -13276,7 +13660,7 @@
                 ]
             },
             {
-                "name": "Underwell — Chests & bags #16",
+                "name": "Underwell — Chests & bags #17",
                 "sections": [
                     {
                         "name": "Underwell: Skeleton 1 (-449, -391)",
@@ -13290,8 +13674,8 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 904,
-                        "y": 317,
+                        "x": 871,
+                        "y": 306,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -13301,7 +13685,7 @@
                 ]
             },
             {
-                "name": "Underwell — Chests & bags #17",
+                "name": "Underwell — Chests & bags #18",
                 "sections": [
                     {
                         "name": "Underwell: Cupboard 3 (-431, -407)",
@@ -13315,8 +13699,33 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 933,
-                        "y": 342,
+                        "x": 917,
+                        "y": 345,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ],
+                "access_rules": [
+                    "level_fragment:6,gate_blighted_village_well,gate_underdark"
+                ]
+            },
+            {
+                "name": "Underwell — Chests & bags #19",
+                "sections": [
+                    {
+                        "name": "Underwell: Cupboard 1 (-431, -379)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village",
+                        "x": 917,
+                        "y": 275,
                         "size": 12,
                         "shape": "diamond"
                     }

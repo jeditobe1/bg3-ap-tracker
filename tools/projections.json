@@ -175,10 +175,10 @@
           ],
           "title": "The Well",
           "world_bbox": [
-            -713.8,
+            -601.9,
             -425.6,
             -413.4,
-            -298.8
+            -329.2
           ],
           "world_bbox_base": [
             -582.407,
@@ -216,41 +216,6 @@
             "*"
           ],
           "source_tab": "blighted_village",
-          "title": "Village Cellars",
-          "world_bbox": [
-            -730.8,
-            -428.8,
-            -686.8,
-            -337.4
-          ],
-          "world_bbox_base": [
-            -730.8,
-            -428.8,
-            -686.8,
-            -337.4
-          ],
-          "world_bbox_filter": [
-            -721.8,
-            -419.8,
-            -695.8,
-            -346.4
-          ]
-        },
-        {
-          "canvas_rect": [
-            486,
-            32,
-            474,
-            608
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "WLD_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "blighted_village",
           "title": "Owlbear Cave",
           "world_bbox": [
             -373.7,
@@ -269,6 +234,41 @@
             -141.6,
             -322.3,
             -96.6
+          ]
+        },
+        {
+          "canvas_rect": [
+            486,
+            32,
+            474,
+            608
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "WLD_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "blighted_village",
+          "title": "Village Cellars",
+          "world_bbox": [
+            -730.8,
+            -428.8,
+            -630.7,
+            -298.8
+          ],
+          "world_bbox_base": [
+            -730.8,
+            -428.8,
+            -630.7,
+            -298.8
+          ],
+          "world_bbox_filter": [
+            -721.8,
+            -419.8,
+            -639.7,
+            -307.8
           ]
         }
       ]
