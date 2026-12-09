@@ -207,6 +207,18 @@ MERGED_INTO: dict[str, str] = {
     "ancient_lair": "lower_city_sewers",
 }
 
+# Containers pinned on another tab's map than their own region's, keyed by
+# location name. The apworld region still decides the rules; the pin goes on
+# the map that draws the spot, and follow-tab goes there too. For a lone
+# container whose region's map doesn't reach it.
+CONTAINER_HOSTS: dict[str, str] = {
+    # Beach region, but up the path to the grove beside the Druid Grove panel,
+    # 77 units north of the beach map.
+    "Beach: Buried Chest (202, 387)": "grove",
+    # Grove region in the apworld, but it lies in the blighted village.
+    "Emerald Grove: Backpack 8 (65, 399)": "blighted_village",
+}
+
 # Region slugs present in the apworld's location table that this pack
 # deliberately does not display. Locations in these regions are dropped
 # before validation, so `validate()` won't flag them as unmapped. Empty since
@@ -1627,14 +1639,19 @@ def main(argv: list[str] | None = None) -> int:
             return 1
         import project as P
         proj_regions = P.load_projections(args.pack_root)["regions"]
+        stale = sorted(set(CONTAINER_HOSTS) - {r["name"] for r in rows})
+        if stale:
+            print(f"[FAIL] CONTAINER_HOSTS names not in the container table: {stale}")
+            return 1
         inside = 0
         for r in rows:
             tab = MERGED_INTO.get(r["region"], r["region"])
             r["rule_tab"] = tab
-            if tab in INTERIOR_MAPS:
-                zones = proj_regions.get(INTERIOR_MAPS[tab][0], {}).get("zones", [])
-                inside += CP.zone_for_row(zones, r) is not None
-            container_by_tab.setdefault(tab, []).append(r)
+            host = CONTAINER_HOSTS.get(r["name"], tab)
+            if host in INTERIOR_MAPS:
+                zones = proj_regions.get(INTERIOR_MAPS[host][0], {}).get("zones", [])
+                inside += CP.zone_for_row(zones, r, host) is not None
+            container_by_tab.setdefault(host, []).append(r)
         print(f"[OK] Containers: {len(rows)} selected rows across {len(container_by_tab)} tabs "
               f"({inside} on Interiors maps, {len(INTERIOR_MAPS)} of them).")
         missing = [s for s, _n in INTERIOR_MAPS.values() if s not in proj_regions]

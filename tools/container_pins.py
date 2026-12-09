@@ -90,10 +90,11 @@ def _zone_for(zones: list[dict], x: float, z: float) -> dict | None:
     return min(pick, key=area) if pick else None
 
 
-def zone_for_row(zones: list[dict], row: dict) -> dict | None:
+def zone_for_row(zones: list[dict], row: dict, tab: str) -> dict | None:
     """_zone_for, limited to the zones this row may use: a zone that names a
-    `source_tab` (an Interiors zone) only takes containers from that tab."""
-    tab = row.get("rule_tab")
+    `source_tab` (an Interiors zone) only takes containers pinned on that tab.
+    `tab` is the tab the row is pinned on, which differs from its rule_tab for
+    a generate_pack.CONTAINER_HOSTS entry."""
     usable = [zn for zn in zones if zn.get("source_tab") in (None, tab)]
     return _zone_for(usable, row["x"], row["z"])
 
@@ -220,7 +221,7 @@ def build_container_children(
         panel: dict[tuple, list] = {}      # (logic, rule_tab, kind, level) -> [row]
         for r in rows:
             rt = r.get("rule_tab", tab)
-            zn = zone_for_row(zones, {**r, "rule_tab": rt})
+            zn = zone_for_row(zones, r, tab)
             if zn is None:
                 panel.setdefault((r["logic"], rt, r["kind"], r["level"]), []).append(r)
                 continue

@@ -873,8 +873,8 @@
                 "map_locations": [
                     {
                         "map": "beach",
-                        "x": 515,
-                        "y": 207
+                        "x": 620,
+                        "y": 212
                     }
                 ]
             },
@@ -891,8 +891,8 @@
                 "map_locations": [
                     {
                         "map": "beach",
-                        "x": 511,
-                        "y": 236
+                        "x": 616,
+                        "y": 240
                     }
                 ]
             },
@@ -909,8 +909,8 @@
                 "map_locations": [
                     {
                         "map": "beach",
-                        "x": 343,
-                        "y": 233
+                        "x": 464,
+                        "y": 237
                     }
                 ]
             },
@@ -934,8 +934,8 @@
                 "map_locations": [
                     {
                         "map": "beach",
-                        "x": 227,
-                        "y": 352,
+                        "x": 359,
+                        "y": 345,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -961,8 +961,8 @@
                 "map_locations": [
                     {
                         "map": "beach",
-                        "x": 744,
-                        "y": 181,
+                        "x": 828,
+                        "y": 190,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -983,8 +983,8 @@
                 "map_locations": [
                     {
                         "map": "beach",
-                        "x": 199,
-                        "y": 344,
+                        "x": 333,
+                        "y": 337,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -1005,8 +1005,8 @@
                 "map_locations": [
                     {
                         "map": "beach",
-                        "x": 655,
-                        "y": 300,
+                        "x": 747,
+                        "y": 297,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -1027,8 +1027,8 @@
                 "map_locations": [
                     {
                         "map": "beach",
-                        "x": 671,
-                        "y": 430,
+                        "x": 762,
+                        "y": 415,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -1049,8 +1049,8 @@
                 "map_locations": [
                     {
                         "map": "beach",
-                        "x": 717,
-                        "y": 151,
+                        "x": 803,
+                        "y": 162,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -1058,6 +1058,28 @@
             },
             {
                 "name": "Beach — Chests & bags #1",
+                "sections": [
+                    {
+                        "name": "Beach: Ornate Chest (141, 282)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "beach",
+                        "x": 74,
+                        "y": 195,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Beach — Chests & bags #2",
                 "sections": [
                     {
                         "name": "Beach: Cartilaginous Chest (272, 275)",
@@ -1071,15 +1093,15 @@
                 "map_locations": [
                     {
                         "map": "beach",
-                        "x": 632,
-                        "y": 221,
+                        "x": 726,
+                        "y": 226,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Beach — Chests & bags #2",
+                "name": "Beach — Chests & bags #3",
                 "sections": [
                     {
                         "name": "Beach: Backpack 2 (278, 246)",
@@ -1093,15 +1115,15 @@
                 "map_locations": [
                     {
                         "map": "beach",
-                        "x": 660,
-                        "y": 384,
+                        "x": 752,
+                        "y": 373,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Beach — Chests & bags #3",
+                "name": "Beach — Chests & bags #4",
                 "sections": [
                     {
                         "name": "Beach: Backpack 1 (305, 270)",
@@ -1115,35 +1137,8 @@
                 "map_locations": [
                     {
                         "map": "beach",
-                        "x": 808,
-                        "y": 253,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Beach — Chests & bags (unmapped: WLD_Main_A) #1",
-                "sections": [
-                    {
-                        "name": "Beach: Buried Chest (202, 387)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Beach: Ornate Chest (141, 282)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "beach",
-                        "x": 32,
-                        "y": 568,
+                        "x": 886,
+                        "y": 254,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -1167,7 +1162,7 @@
                 "map_locations": [
                     {
                         "map": "beach",
-                        "x": 882,
+                        "x": 952,
                         "y": 32,
                         "size": 14,
                         "shape": "triangle",
@@ -4362,6 +4357,31 @@
                 ]
             },
             {
+                "name": "Beach — Chests & bags #1",
+                "sections": [
+                    {
+                        "name": "Beach: Buried Chest (202, 387)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "grove_interiors",
+                        "x": 580,
+                        "y": 443,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ],
+                "access_rules": [
+                    "level_fragment:1,gate_nautiloid_control_panel"
+                ]
+            },
+            {
                 "name": "Emerald Grove — Clutter #1",
                 "sections": [
                     {
@@ -4376,8 +4396,8 @@
                 "map_locations": [
                     {
                         "map": "grove_interiors",
-                        "x": 423,
-                        "y": 459,
+                        "x": 380,
+                        "y": 509,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -4398,8 +4418,8 @@
                 "map_locations": [
                     {
                         "map": "grove_interiors",
-                        "x": 477,
-                        "y": 510,
+                        "x": 411,
+                        "y": 538,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -4420,8 +4440,8 @@
                 "map_locations": [
                     {
                         "map": "grove_interiors",
-                        "x": 492,
-                        "y": 463,
+                        "x": 419,
+                        "y": 512,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -4574,8 +4594,8 @@
                 "map_locations": [
                     {
                         "map": "grove_interiors",
-                        "x": 537,
-                        "y": 539,
+                        "x": 445,
+                        "y": 555,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -7926,8 +7946,8 @@
                 "map_locations": [
                     {
                         "map": "grove_interiors",
-                        "x": 446,
-                        "y": 481,
+                        "x": 393,
+                        "y": 522,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -8009,28 +8029,6 @@
                 ],
                 "access_rules": [
                     "level_fragment:8,gate_goblin_camp"
-                ]
-            },
-            {
-                "name": "Emerald Grove — Chests & bags (unmapped: WLD_Main_A) #1",
-                "sections": [
-                    {
-                        "name": "Emerald Grove: Backpack 8 (65, 399)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "grove",
-                        "x": 32,
-                        "y": 600,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
                 ]
             }
         ],
@@ -12562,6 +12560,31 @@
                         "size": 12,
                         "shape": "diamond"
                     }
+                ]
+            },
+            {
+                "name": "Emerald Grove — Chests & bags #1",
+                "sections": [
+                    {
+                        "name": "Emerald Grove: Backpack 8 (65, 399)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village",
+                        "x": 261,
+                        "y": 265,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ],
+                "access_rules": [
+                    "level_fragment:3"
                 ]
             },
             {

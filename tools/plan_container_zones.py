@@ -77,6 +77,12 @@ LOWER_CITY_TABS = {"lower_city_east"}
 INTERIOR_AREAS = {
     "blighted_village": [(-740.0, -440.0, -625.0, -290.0)],   # village cellars
 }
+# Lone containers folded into a zone of their tab's map however far the frame
+# has to stretch, keyed by location name -> zone title.
+FOLD_INTO = {
+    # 29 units west of the beach frame; widening west suits its 2:1 canvas.
+    "Beach: Ornate Chest (141, 282)": "Ravaged Beach",
+}
 
 # Titles for zones whose level name doesn't read well. Keyed by (tab, level).
 TITLE_OVERRIDES = {
@@ -177,11 +183,15 @@ def main(argv=None) -> int:
     args = p.parse_args(argv)
 
     rows = CP.container_rows(args.apworld)
+    stale = sorted(set(FOLD_INTO) - {r["name"] for r in rows})
+    if stale:
+        raise SystemExit(f"FOLD_INTO names not in the container table: {stale}")
     proj = json.loads((TOOLS / "projections.json").read_text(encoding="utf-8"))["regions"]
     patches_by_level = json.loads((TOOLS / "bg3_npc_data.json").read_text(encoding="utf-8"))["patches"]
     by_tab: dict[str, list] = {}
     for r in rows:
-        by_tab.setdefault(G.MERGED_INTO.get(r["region"], r["region"]), []).append(r)
+        by_tab.setdefault(G.CONTAINER_HOSTS.get(r["name"], G.MERGED_INTO.get(r["region"], r["region"])),
+                          []).append(r)
 
     plan = {"include": {}, "define": {}, "extra_zones": {}, "annex": {}}
     report = Counter()
@@ -251,6 +261,14 @@ def main(argv=None) -> int:
             lv, covered = best_root(isl, patches_by_level, rd["level"],
                                     prefer=list(dict.fromkeys(z["level"] for z in zones_now)))
             ib = extent(isl, PAD)
+            fold = next((FOLD_INTO[r["name"]] for r in isl if r["name"] in FOLD_INTO), None)
+            zf = next((z for z in zones_now if z["title"] == fold), None)
+            if fold and zf is None:
+                raise SystemExit(f"FOLD_INTO: no zone {fold!r} on {tab}")
+            if zf and not interior:
+                include[(zf.get("_map", tab), zf["title"])] = union(include.get((zf.get("_map", tab), zf["title"]), ib), ib)
+                report["near"] += len(isl)
+                continue
             def reach_ok(z):
                 b = z["world_bbox"]
                 reach = max(b[0] - ib[0], ib[2] - b[2], b[1] - ib[1], ib[3] - b[3], 0.0)

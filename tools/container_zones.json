@@ -2,10 +2,10 @@
  "include": {
   "beach": {
    "Ravaged Beach": [
-    264.6,
+    126.1,
     222.3,
     319.6,
-    284.7
+    296.7
    ]
   },
   "blighted_village": {
@@ -677,18 +677,18 @@
      "world_bbox_override": [
       134.2,
       342.0,
-      181.4,
-      384.1
+      217.5,
+      401.7
      ],
      "world_bbox_filter": [
       143.2,
       351.0,
-      172.4,
-      375.1
+      208.5,
+      392.7
      ],
      "source_tab": "grove",
-     "_containers": 5,
-     "_covered": 5
+     "_containers": 6,
+     "_covered": 6
     }
    ]
   },
