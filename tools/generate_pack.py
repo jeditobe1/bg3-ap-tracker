@@ -1133,17 +1133,38 @@ def _container_children(slug, display, rows, used_xy, quest_slots, out):
         lambda logic, tab: _container_rule(logic, tab, slug),
         quest_grid_pin_position, {slug: quest_slots}, used_xy,
         sanitize_for_code_path, extra)
+    # A CONTAINER_HOSTS pin is placed on this tab's map but listed under its
+    # own region's entry: PopTracker ANDs a parent's access_rules into its
+    # children, so under this tab it would also need this tab's rule. Its
+    # name gains the host, as its own region may have a pin of that name.
+    rule_of = {r["id"]: r.get("rule_tab", slug) for r in rows}
+    owner = {name: rule_of[lid] for lid, _t, name, _s in id_map}
+    hosted = {n for n, t in owner.items() if t != slug}
+    renamed = {n: f"{n} (on {display})" for n in hosted}
+    mine = []
+    for k in kids[slug]:
+        if k["name"] in hosted:
+            tab = owner[k["name"]]
+            k["name"] = renamed[k["name"]]
+            if out is not None:
+                out.setdefault("foreign", {}).setdefault(tab, []).append(k)
+        else:
+            mine.append(k)
     if out is not None:
         kid_map = {k["name"]: k["map_locations"][0]["map"] for k in kids[slug]}
         for lid, _tab, child_name, sname in id_map:
-            out.setdefault("pairs", []).append((lid, f"@{display}/{child_name}/{sname}"))
-            if kid_map[child_name] in SUB_MAP_TITLE:
-                out.setdefault("subtab", {})[lid] = SUB_MAP_TITLE[kid_map[child_name]]
+            code_name = renamed.get(child_name, child_name)
+            code_region = REGION_DISPLAY_NAMES[owner[child_name]]
+            out.setdefault("pairs", []).append((lid, f"@{code_region}/{code_name}/{sname}"))
+            if child_name in hosted:
+                out.setdefault("host", {})[lid] = display
+            if kid_map[code_name] in SUB_MAP_TITLE:
+                out.setdefault("subtab", {})[lid] = SUB_MAP_TITLE[kid_map[code_name]]
         agg = out.setdefault("stats", {})
         for k, v in stats.items():
             agg[k] = max(agg.get(k, 0), v) if k == "max" else agg.get(k, 0) + v
         agg.setdefault("per_tab", {})[slug] = stats
-    return kids[slug]
+    return mine
 
 
 def emit_locations_json(
@@ -1346,6 +1367,10 @@ def emit_locations_json(
             # provided (i.e. the Goal item is at one of those stages).
             region_entry["visibility_rules"] = list(goals)
         payload.append(region_entry)
+    # Hosted container pins (CONTAINER_HOSTS) join their own region's entry.
+    by_name = {e["name"]: e for e in payload}
+    for tab, kids in ((container_out or {}).get("foreign") or {}).items():
+        by_name[REGION_DISPLAY_NAMES[tab]].setdefault("children", []).extend(kids)
     return payload
 
 
@@ -1481,6 +1506,7 @@ def emit_autotracking_generated(
     equipment_act_gates: dict[int, int],
     container_pairs: list[tuple[int, str]] | None = None,
     subtabs: dict[int, str] | None = None,
+    hosts: dict[int, str] | None = None,
 ) -> str:
     """Return the contents of scripts/autotracking_generated.lua as a string."""
     lines: list[str] = [
@@ -1519,6 +1545,13 @@ def emit_autotracking_generated(
     # Areas): the follow-tab option opens that sub-tab after the area.
     lines.append("AP_LOCATION_ID_TO_SUBTAB = {")
     for lid, title in sorted((subtabs or {}).items()):
+        lines.append(f"    [{lid}] = {title!r},")
+    lines.append("}")
+    lines.append("")
+    # Containers listed under their own region but pinned on another area's
+    # map (CONTAINER_HOSTS): follow-tab opens that area.
+    lines.append("AP_LOCATION_ID_TO_HOST_TAB = {")
+    for lid, title in sorted((hosts or {}).items()):
         lines.append(f"    [{lid}] = {title!r},")
     lines.append("}")
     lines.append("")
@@ -1730,7 +1763,8 @@ def main(argv: list[str] | None = None) -> int:
 
     # 4. scripts/autotracking_generated.lua
     lua = emit_autotracking_generated(by_region, udf_resolved, equipment_act_gates,
-                                      container_out.get("pairs"), container_out.get("subtab"))
+                                      container_out.get("pairs"), container_out.get("subtab"),
+                                      container_out.get("host"))
     out_lua = pack_root / "scripts" / "autotracking_generated.lua"
     out_lua.parent.mkdir(parents=True, exist_ok=True)
     out_lua.write_text(lua, encoding="utf-8", newline="\n")

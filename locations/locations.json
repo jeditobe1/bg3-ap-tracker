@@ -1171,6 +1171,31 @@
                         ]
                     }
                 ]
+            },
+            {
+                "name": "Beach — Chests & bags #1 (on Druid Grove)",
+                "sections": [
+                    {
+                        "name": "Beach: Buried Chest (202, 387)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "grove_interiors",
+                        "x": 580,
+                        "y": 443,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ],
+                "access_rules": [
+                    "level_fragment:1,gate_nautiloid_control_panel"
+                ]
             }
         ],
         "access_rules": [
@@ -4354,31 +4379,6 @@
                         "x": 278,
                         "y": 266
                     }
-                ]
-            },
-            {
-                "name": "Beach — Chests & bags #1",
-                "sections": [
-                    {
-                        "name": "Beach: Buried Chest (202, 387)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "grove_interiors",
-                        "x": 580,
-                        "y": 443,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ],
-                "access_rules": [
-                    "level_fragment:1,gate_nautiloid_control_panel"
                 ]
             },
             {
@@ -8029,6 +8029,31 @@
                 ],
                 "access_rules": [
                     "level_fragment:8,gate_goblin_camp"
+                ]
+            },
+            {
+                "name": "Emerald Grove — Chests & bags #1 (on Blighted Village)",
+                "sections": [
+                    {
+                        "name": "Emerald Grove: Backpack 8 (65, 399)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "blighted_village",
+                        "x": 261,
+                        "y": 265,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ],
+                "access_rules": [
+                    "level_fragment:3"
                 ]
             }
         ],
@@ -12560,31 +12585,6 @@
                         "size": 12,
                         "shape": "diamond"
                     }
-                ]
-            },
-            {
-                "name": "Emerald Grove — Chests & bags #1",
-                "sections": [
-                    {
-                        "name": "Emerald Grove: Backpack 8 (65, 399)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "blighted_village",
-                        "x": 261,
-                        "y": 265,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ],
-                "access_rules": [
-                    "level_fragment:3"
                 ]
             },
             {

@@ -1578,7 +1578,7 @@ AP_LOCATION_ID_TO_SECTION = {
     [100013] = '@Ravaged Beach/Beach — Clutter #1/Beach: Wooden Trunk 2 (197, 252)',
     [100014] = '@Ravaged Beach/Beach — Chests & bags #4/Beach: Backpack 1 (305, 270)',
     [100015] = '@Ravaged Beach/Beach — Chests & bags #3/Beach: Backpack 2 (278, 246)',
-    [100016] = '@Druid Grove/Beach — Chests & bags #1/Beach: Buried Chest (202, 387)',
+    [100016] = '@Ravaged Beach/Beach — Chests & bags #1 (on Druid Grove)/Beach: Buried Chest (202, 387)',
     [100017] = '@Ravaged Beach/Beach — Chests & bags #2/Beach: Cartilaginous Chest (272, 275)',
     [100020] = '@Blighted Village/Blighted Village — Clutter #11/Blighted Village: Pile of Books 4 (11, 373)',
     [100021] = '@Blighted Village/Blighted Village — Clutter #4/Blighted Village: Pile of Books 5 (2, 365)',
@@ -2730,7 +2730,7 @@ AP_LOCATION_ID_TO_SECTION = {
     [101380] = '@Druid Grove/Emerald Grove — Chests & bags #21/Emerald Grove: Backpack 5 (170, 510)',
     [101381] = '@Druid Grove/Emerald Grove — Chests & bags #40/Emerald Grove: Backpack 6 (86, 72)',
     [101382] = '@Druid Grove/Emerald Grove — Chests & bags #1/Emerald Grove: Backpack 7 (167, 420)',
-    [101383] = '@Blighted Village/Emerald Grove — Chests & bags #1/Emerald Grove: Backpack 8 (65, 399)',
+    [101383] = '@Druid Grove/Emerald Grove — Chests & bags #1 (on Blighted Village)/Emerald Grove: Backpack 8 (65, 399)',
     [101384] = '@Druid Grove/Emerald Grove — Chests & bags #39/Emerald Grove: Wicker Chest 8 (41, 65)',
     [101385] = '@Druid Grove/Emerald Grove — Chests & bags #6/Emerald Grove: Wooden Chest 4 (356, 530)',
     [101389] = "@Druid Grove/Emerald Grove — Chests & bags #13/Emerald Grove: Adventurer's Chest (161, 542)",
@@ -14236,6 +14236,11 @@ AP_LOCATION_ID_TO_SUBTAB = {
     [113654] = 'Lower City Interiors',
     [113660] = 'House of Grief Interiors',
     [113661] = 'House of Grief Interiors',
+}
+
+AP_LOCATION_ID_TO_HOST_TAB = {
+    [100016] = 'Druid Grove',
+    [101383] = 'Blighted Village',
 }
 
 AP_UDF_LOCATION_ID_TO_TOGGLE = {

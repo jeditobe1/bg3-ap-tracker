@@ -250,6 +250,14 @@ local function follow_tab_to_location(location_id)
     -- The area's tab; when it has sub-tabs, its first one shares the area's
     -- title, so this also brings the main map forward.
     Tracker:UiHint("ActivateTab", region)
+    -- A container pinned on another area's map (it keeps its own region's
+    -- rules, so it is listed under that region): open that area.
+    local host = AP_LOCATION_ID_TO_HOST_TAB and AP_LOCATION_ID_TO_HOST_TAB[location_id]
+    if host then
+        local host_act = AP_REGION_TO_ACT_TAB and AP_REGION_TO_ACT_TAB[host]
+        if host_act then Tracker:UiHint("ActivateTab", host_act) end
+        Tracker:UiHint("ActivateTab", host)
+    end
     -- A check pinned on a sub-tab's map (e.g. "Blighted Village Interiors")
     -- opens that sub-tab instead. Sub-tab titles are unique in the layout.
     local sub = AP_LOCATION_ID_TO_SUBTAB and AP_LOCATION_ID_TO_SUBTAB[location_id]
