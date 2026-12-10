@@ -535,7 +535,7 @@
    "auto_grid": true,
    "zones": [
     {
-     "title": "Dank Crypt",
+     "title": "Crypt Entrance",
      "level": "WLD_Main_A",
      "char_building": [
       "*"

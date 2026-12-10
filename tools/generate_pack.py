@@ -130,6 +130,10 @@ MAP_SPLITS: dict[str, tuple[str, str]] = {
 # switches every tab widget that has a tab of that title, so 18 tabs all named
 # "Interiors" would all flip at once when follow-tab opens one of them.
 INTERIORS_TITLE = "Interiors"
+# Areas whose Interiors map holds no interior: its sub-tab is named for what
+# it does hold. The Dank Crypt map is the crypt itself; its far island is the
+# surface around the entrance.
+INTERIOR_TAB_TITLES: dict[str, str] = {"crypt": "Entrance"}
 
 
 def _load_interior_maps() -> dict[str, tuple[str, str]]:
@@ -146,7 +150,8 @@ def _load_interior_maps() -> dict[str, tuple[str, str]]:
             print(f"[warn] {slug}: not a per-tab Interiors map; re-run "
                   f"tools/plan_container_zones.py", file=sys.stderr)
             continue
-        out[parent] = (slug, f"{REGION_DISPLAY_NAMES[parent]} {INTERIORS_TITLE}")
+        out[parent] = (slug, f"{REGION_DISPLAY_NAMES[parent]} "
+                             f"{INTERIOR_TAB_TITLES.get(parent, INTERIORS_TITLE)}")
     return out
 
 

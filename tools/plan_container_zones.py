@@ -93,6 +93,7 @@ TITLE_OVERRIDES = {
     ("cazador", "CTY_CazSideRooms_A"): "Side Rooms",
     ("last_light", "SCL_VillageSubs_E"): "Inn Cellar",
     ("blighted_village", "WLD_VillageSubs_C"): "Village Cellars",
+    ("crypt", "WLD_Main_A"): "Crypt Entrance",       # the surface outside the crypt
 }
 
 
