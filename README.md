@@ -6,7 +6,7 @@ Items received from the multiworld auto-track. Locations the slot has checked au
 
 ## Status
 
-**0.9.2.** Wired to BG3 apworld v0.8.0 (titled a beta upstream). 0.9.0 added Act 3; 0.9.1 added Containersanity; 0.9.2 puts the Nautiloid chests on the map. For the stable apworld v0.7.2, use tracker 0.8.1; for v0.6.3, tracker 0.7.1. Tracks all items, all 1530 locations across 31 regions plus the 10,575 Containersanity checks, with reachability colored by Level Fragment count plus per-region BlockEntrances gate items, and visibility filtered by the slot's goal + sanity options. The items grid includes a 30-toggle goal-progress row (Halsin rescue + 29 UDF fights) and a region-locking row for the 29 entrance gates + 1 Progressive Moonlight Towers counter.
+**0.9.9.** Wired to BG3 apworld v0.8.0 (titled a beta upstream). 0.9.0 added Act 3; 0.9.1 added Containersanity; 0.9.9 adds lock pins for BlockEntrances gates, moves each area's interiors onto a sub-tab, and fixes container placement found in play. For the stable apworld v0.7.2, use tracker 0.8.1; for v0.6.3, tracker 0.7.1. Tracks all items, all 1530 locations across 31 regions plus the 10,575 Containersanity checks, with reachability colored by Level Fragment count plus per-region BlockEntrances gate items, and visibility filtered by the slot's goal + sanity options. The items grid includes a 30-toggle goal-progress row (Halsin rescue + 29 UDF fights) and a region-locking row for the 29 entrance gates + 1 Progressive Moonlight Towers counter.
 
 Containersanity's 10,575 container checks are tracked as clustered map pins — see [Containersanity](#containersanity) and [Known limitations](#known-limitations).
 
@@ -72,7 +72,7 @@ These drive what locations are visible. When AP is connected, the values are set
 
 **Locations** are organized into 37 tabs grouped by act (Nautiloid → Endgame), one per physical area. Each location is a clickable pin on a per-region map rendered from BG3's own minimap textures. Pins color by reachability: green = the region is reachable with the player's current Level Fragment count AND any required BlockEntrances gate items have been received; red = not yet. The access rules per region mirror the apworld's `regions.py` gates. Clicking a pin opens a popup with the section name verbatim from the apworld; left-click marks cleared, right-click reverts.
 
-**Region-locking row** (apworld v0.6.0+ BlockEntrances) is two rows of the items grid: 29 entrance gate toggles (Nautiloid Control Panel through Endgame) plus one progressive counter for Moonlight Towers (1 unlocks Moonrise Towers, 2 the rooftop, 3 the Mindflayer Colony). When the slot has BlockEntrances off, the autotracker auto-enables every gate on connect so per-region access_rules referencing them pass trivially -- only the Level Fragment threshold gates pins for those slots. When BlockEntrances is on, gates outside the player's goal-pool (e.g. all Act 2 gates on a Rescue-Halsin slot) get the same treatment, and the in-pool gates flip on as the items arrive.
+**Region-locking row** (apworld v0.6.0+ BlockEntrances) is two rows of the items grid: 29 entrance gate toggles (Nautiloid Control Panel through Endgame) plus one progressive counter for Moonlight Towers (1 unlocks Moonrise Towers, 2 the rooftop, 3 the Mindflayer Colony). When the slot has BlockEntrances off, the autotracker auto-enables every gate on connect so per-region access_rules referencing them pass trivially -- only the Level Fragment threshold gates pins for those slots. When BlockEntrances is on, gates outside the player's goal-pool (e.g. all Act 2 gates on a Rescue-Halsin slot) get the same treatment, and the in-pool gates flip on as the items arrive. Gates not yet received are drawn dark; auto-enabled ones look received.
 
 **Goal-progress row** lives in the items grid as a third row of 30 toggle items: the Halsin rescue (`udf_rescue_halsin`, fires on AP location id 114 which the apworld pairs with `Victory_Halsin`) plus one toggle per fight in the apworld's `UserDefinedFights.valid_keys`. Each toggle flips on when the corresponding AP location is checked (driven by the same AP event that updates the kill / quest section on the region tab). The full row matches `bg3_client.act1bosses + act2bosses` — the set of bosses/objectives the client tracks for any of the primary goals plus User Defined Fights. Toggles light up as you complete fights regardless of your goal — on non-applicable goals they sit greyed in the row as a passive "haven't done this yet" indicator. PopTracker doesn't support hiding layout widgets at runtime, so the row is always visible; the visual style follows the existing progression-item convention (greyed = off, bright = on).
 
@@ -82,9 +82,11 @@ These drive what locations are visible. When AP is connected, the values are set
 - Questsanity ON shows quest locations (IDs < 10000); OFF hides them.
 - Containersanity ON shows container locations (IDs ≥ 100000); OFF hides them. Show Clutter OFF hides the clutter ones.
 
-**Display** (main display, top left) holds the display-only toggles: **Show Kills**, **Show Quests** and **Show Containers** hide a whole check type from the maps, so a dense area can be read one layer at a time, and **Show Clutter** hides just the crates, barrels, vases, sacks and other clutter containers (about 7,500 of the 10,575). They never change logic, and Universal Tracker ignores them (it shows every check the slot has). Container pins appear only with Containersanity on. **Follow Player Location** is there too: it switches to a region's tab when a check there is found.
+**Display** (main display, top left) holds the display-only toggles: **Show Kills**, **Show Quests** and **Show Containers** hide a whole check type from the maps, so a dense area can be read one layer at a time, and **Show Clutter** hides just the crates, barrels, vases, sacks and other clutter containers (about 7,500 of the 10,575). They never change logic, and Universal Tracker ignores them (it shows every check the slot has). Container pins appear only with Containersanity on. **Show Locks** hides the lock pins. **Follow Player Location** is there too: when a check is found it switches to the tab, and sub-tab, whose map shows it.
 
 Pin shapes tell the check types apart: kills are squares, quests trapezoids, containers diamonds. (Universal Tracker draws every pin as a square.)
+
+**Lock pins** (BlockEntrances slots only): each door, hatch, teleporter or panel that a gate item locks has a triangle pin on its map. It is red while the gate is missing and disappears once the gate arrives; clicking it toggles that gate.
 
 ### Containersanity
 
@@ -92,7 +94,7 @@ Container checks come straight from the apworld's own container table, with its 
 
 Lower City has two maps: **Lower City** is the main district, and the **Lower City Areas** sub-tab holds its outlying zones (the Counting House vault, the Murder Tribunal and two small islands); both show the Lower City checks. The **Zhentarim Hideout** has its own tab.
 
-Cellars, basements and other sub-levels sit far from their area on the game's maps, so they get their own zones. Large ones join their area's map; small ones go on that area's **Interiors** sub-tab (e.g. Druid Grove → Druid Grove Interiors), one labelled cell per interior. Interiors pins belong to their area's checks, with its gating and goal visibility.
+Cellars, basements and other sub-levels sit far from their area on the game's maps, so they get their own zones. Large ones join their area's map; small ones go on that area's **Interiors** sub-tab (e.g. Druid Grove → Druid Grove Interiors), one labelled cell per interior. Interiors pins belong to their area's checks, with its gating and goal visibility. The Dank Crypt's map is the crypt itself, so its sub-tab is **Dank Crypt Entrance**: the ruined chapel above it. A few lone containers that the apworld files under one area but that lie on another area's map are pinned on that map and keep their own area's rules (e.g. a Ravaged Beach chest on the grove path).
 
 ## Useful PopTracker shortcuts
 
@@ -111,7 +113,7 @@ Cellars, basements and other sub-levels sit far from their area on the game's ma
 - **Act 3 overview:** areas that map doesn't show (the Astral Plane, Rivington, Wyrm's Crossing, the Iron Throne and three far-flung interiors) sit in a column in its right-hand margin rather than at a location.
 - **Act 3 questsanity and BlockEntrances are untested upstream** — the apworld author notes both may not be playable yet in v0.8.0.
 - **Containersanity is untested against a live seed.** The pack's container data matches the apworld's, but nobody has played a containersanity slot with it yet.
-- **9 containers have no map position** — islands of one or two that sit away from every zone. They are in their tab's bottom panel.
+- **6 containers have no map position**, all in Act 3: islands of one or two that sit away from every zone. They are in their tab's bottom panel.
 - **Dense spots stay crowded**, Lower City's main zone most of all. In PopTracker, zooming in spreads pins apart and the Display toggles hide whole layers; in Universal Tracker neither helps.
 - **Interiors sub-tabs show even with Containersanity off** (empty). Zone names on them are working names taken from the game's level names.
 - **Overview pins don't count containers.** A Lower City overview listing ~2,700 containers would be unusable, so an overview pin's colour reflects kills and quests only.
