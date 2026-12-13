@@ -1323,49 +1323,11 @@ def emit_locations_json(
             "name": display,
             "children": children,
         }
-        # If this region has a centroid on its act's overworld map, add a
-        # synthetic "Overview" child that carries the overworld pin and
-        # refs all sibling checks. We deliberately do NOT put map_locations
-        # + sections directly on the parent grouping node: Universal
-        # Tracker's location walker uses an if/elif at TrackerClient.py
-        # load_pack (a node with both map_locations and children gets
-        # appended to map_locs and its children are silently skipped), so
-        # the per-region map (beach/crypt/etc.) loses all its kill+quest
-        # pins. Nautiloid is the only region currently rendering correctly
-        # in UT because it has no overworld centroid and therefore no
-        # parent-level map_locations to trigger the bug. The synthetic
-        # child sidesteps it -- parent stays a pure grouping node and the
-        # overworld pin lives on a node that has map_locations but no
-        # children of its own, which both PopTracker and UT walk
-        # correctly.
-        ov_slug = region_to_overworld.get(slug)
-        if ov_slug and ov_slug in overworld_pins:
-            ov_data = overworld_pins[ov_slug]
-            reg_coords = ov_data.get("regions", {}).get(slug)
-            if reg_coords:
-                overview_child = {
-                    "name": f"{display} (Overview)",
-                    # Refs to each sibling check so clicking the overview
-                    # pin still pops up the full check list. Each ref
-                    # needs an explicit `name` so PopTracker can
-                    # distinguish them -- without it every ref registers
-                    # under the parent's path with an empty name,
-                    # producing "duplicate location section" warnings at
-                    # load (one per ref beyond the first). BT/ALttP
-                    # reference packs follow the same `{ref, name}`
-                    # pattern.
-                    "sections": [
-                        {"ref": f"{display}/{child['name']}/{child['name']}",
-                         "name": child["name"]}
-                        for child in children
-                    ],
-                    "map_locations": [{
-                        "map": ov_slug,
-                        "x": reg_coords["x"],
-                        "y": reg_coords["y"],
-                    }],
-                }
-                children.insert(0, overview_child)
+        # Overworld pins are added after every region is built, one per area
+        # (tools/overworld_areas.py). Each is a synthetic "<area> (Overview)"
+        # child, never map_locations on this grouping node: Universal Tracker's
+        # location walker (TrackerClient.py load_pack) skips the children of a
+        # node that has both, so the region map would lose every pin.
         if container_rows and container_rows.get(slug):
             children.extend(_container_children(
                 slug, display, container_rows[slug], used_xy, quest_grid_idx, container_out))
@@ -1400,7 +1362,44 @@ def emit_locations_json(
     by_name = {e["name"]: e for e in payload}
     for tab, kids in ((container_out or {}).get("foreign") or {}).items():
         by_name[REGION_DISPLAY_NAMES[tab]].setdefault("children", []).extend(kids)
+    # Overworld pins, one per area. Each lists its kills and quests by name, or
+    # as count lines when there are many, and its containers as count lines.
+    import overworld_areas as OA
+    import project as P
+    pack_root = Path(__file__).resolve().parent.parent
+    code_to_lid = {code: lid for lid, code in (container_out or {}).get("pairs", [])}
+    for slug in REGION_ORDER:
+        for name, lid in by_region.get(slug, []):
+            safe = sanitize_for_code_path(name)
+            code_to_lid[f"@{REGION_DISPLAY_NAMES[slug]}/{safe}/{safe}"] = lid
+    aggregate = OA.build(
+        payload, P.load_projections(pack_root), overworld_pins, pack_root,
+        display_names=REGION_DISPLAY_NAMES, region_order=REGION_ORDER,
+        sub_map_parent=SUB_MAP_PARENT, region_to_overworld=region_to_overworld,
+        code_to_lid=code_to_lid, gate_names=_gate_display_names(pack_root),
+        pin_size_for=_overworld_pin_size, sanitize=sanitize_for_code_path,
+        sub_map_title=SUB_MAP_TITLE)
+    if container_out is not None:
+        container_out["aggregate"] = aggregate
     return payload
+
+
+def _gate_display_names(pack_root: Path) -> dict[str, str]:
+    """Tracker code -> item name, without the 'Entrance: ' prefix."""
+    items = json.loads((pack_root / "items" / "items.json").read_text(encoding="utf-8"))
+    out = {}
+    for it in items:
+        for code in str(it.get("codes", "")).split(","):
+            if code.strip() and it.get("name"):
+                out[code.strip()] = re.sub(r"^Entrance:\s*", "", it["name"])
+    return out
+
+
+def _overworld_pin_size(slug: str) -> int:
+    """The location_size emit_maps_json gives an overworld map (1/40 of its height)."""
+    png = Path(__file__).resolve().parent.parent / "images" / "maps" / f"{slug}.png"
+    with Image.open(png) as im:
+        return max(8, int(round(im.height / 40.0)))
 
 
 def emit_maps_json(pack_root: Path) -> list:
@@ -1536,6 +1535,7 @@ def emit_autotracking_generated(
     container_pairs: list[tuple[int, str]] | None = None,
     subtabs: dict[int, str] | None = None,
     hosts: dict[int, str] | None = None,
+    aggregates: dict[int, str] | None = None,
 ) -> str:
     """Return the contents of scripts/autotracking_generated.lua as a string."""
     lines: list[str] = [
@@ -1582,6 +1582,13 @@ def emit_autotracking_generated(
     lines.append("AP_LOCATION_ID_TO_HOST_TAB = {")
     for lid, title in sorted((hosts or {}).items()):
         lines.append(f"    [{lid}] = {title!r},")
+    lines.append("}")
+    lines.append("")
+    # Checks folded into an overworld pin's count line (tools/overworld_areas.py):
+    # the autotracker counts that line down as each one is cleared.
+    lines.append("AP_LOCATION_ID_TO_AGGREGATE = {")
+    for lid, code in sorted((aggregates or {}).items()):
+        lines.append(f"    [{lid}] = {code!r},")
     lines.append("}")
     lines.append("")
     # UDF kill-location id -> toggle item code. The Lua autotracker flips the
@@ -1793,7 +1800,7 @@ def main(argv: list[str] | None = None) -> int:
     # 4. scripts/autotracking_generated.lua
     lua = emit_autotracking_generated(by_region, udf_resolved, equipment_act_gates,
                                       container_out.get("pairs"), container_out.get("subtab"),
-                                      container_out.get("host"))
+                                      container_out.get("host"), container_out.get("aggregate"))
     out_lua = pack_root / "scripts" / "autotracking_generated.lua"
     out_lua.parent.mkdir(parents=True, exist_ok=True)
     out_lua.write_text(lua, encoding="utf-8", newline="\n")

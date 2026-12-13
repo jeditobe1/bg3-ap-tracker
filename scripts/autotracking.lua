@@ -174,10 +174,39 @@ local function apply_status_badges()
     apply_gate_auto_enable()
 end
 
+-- Overworld count lines ("Chests & bags 120"): each folds several checks, so
+-- it is counted down once per check. AGGREGATE_COUNTED makes that idempotent,
+-- since PopTracker replays every checked location after connecting.
+local AGGREGATE_COUNTED = {}
+
+local function reset_aggregates()
+    AGGREGATE_COUNTED = {}
+    if not AP_LOCATION_ID_TO_AGGREGATE then return end
+    local done = {}
+    for _, code in pairs(AP_LOCATION_ID_TO_AGGREGATE) do
+        if not done[code] then
+            done[code] = true
+            local s = Tracker:FindObjectForCode(code)
+            if s then s.AvailableChestCount = s.ChestCount end
+        end
+    end
+end
+
+local function count_aggregate(location_id)
+    local code = AP_LOCATION_ID_TO_AGGREGATE and AP_LOCATION_ID_TO_AGGREGATE[location_id]
+    if not code or AGGREGATE_COUNTED[location_id] then return end
+    AGGREGATE_COUNTED[location_id] = true
+    local s = Tracker:FindObjectForCode(code)
+    if s and s.AvailableChestCount > 0 then
+        s.AvailableChestCount = s.AvailableChestCount - 1
+    end
+end
+
 local function reconcile_sections()
     -- Reset every known section to uncleared, then mark checked ones cleared.
     -- Visibility filtering happens declaratively via visibility_rules
     -- referencing the goal/killsanity/questsanity items.
+    reset_aggregates()
     local checked = {}
     if Archipelago.CheckedLocations then
         for _, lid in ipairs(Archipelago.CheckedLocations) do checked[lid] = true end
@@ -188,6 +217,7 @@ local function reconcile_sections()
         if s then
             if checked[lid] then
                 s.AvailableChestCount = 0
+                count_aggregate(lid)
                 cleared_count = cleared_count + 1
             else
                 s.AvailableChestCount = s.ChestCount
@@ -210,6 +240,7 @@ local function mark_location_cleared(location_id)
         local s = Tracker:FindObjectForCode(section_code)
         if s then s.AvailableChestCount = 0 end
     end
+    count_aggregate(location_id)
     -- Goal-progress toggle: if this AP location corresponds to one of the
     -- 16 User Defined Fights (or the Halsin rescue), flip its toggle on so
     -- the items-grid row shows progression. AP_UDF_LOCATION_ID_TO_TOGGLE is
