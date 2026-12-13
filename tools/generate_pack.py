@@ -1140,7 +1140,7 @@ def _container_rule(logic: str, tab: str, shown_on: str) -> str | None:
     return access_rule_for(logic, also=(tab,))
 
 
-def _container_children(slug, display, rows, used_xy, quest_slots, out):
+def _container_children(slug, display, rows, used_xy, quest_slots, out, kill_xy=None):
     import container_pins as CP  # local import: tools/container_pins.py
     import project as P
     proj = P.load_projections(PACK_ROOT)
@@ -1152,7 +1152,7 @@ def _container_children(slug, display, rows, used_xy, quest_slots, out):
         {slug: rows}, proj, map_dims_for, map_size_for,
         lambda logic, tab: _container_rule(logic, tab, slug),
         quest_grid_pin_position, {slug: quest_slots}, used_xy,
-        sanitize_for_code_path, extra)
+        sanitize_for_code_path, extra, kill_xy)
     # A CONTAINER_HOSTS pin is placed on this tab's map but listed under its
     # own region's entry: PopTracker ANDs a parent's access_rules into its
     # children, so under this tab it would also need this tab's rule. Its
@@ -1237,6 +1237,11 @@ def emit_locations_json(
     # Kill pins another tab draws on a map (KILL_HOST_MAPS), so that map's own
     # container pins steer clear of them.
     hosted_xy: dict[str, set] = {}
+    # Every kill pin by map, so container pins keep out from under them.
+    kill_xy: dict[str, list] = {}
+    for tab, pins in npc_pins.items():
+        for pin in pins.values():
+            kill_xy.setdefault(pin.get("map", tab), []).append((pin["x"], pin["y"]))
     for tab, pins in npc_pins.items():
         for pin in pins.values():
             if pin.get("map", tab) == KILL_HOST_MAPS.get(tab):
@@ -1330,7 +1335,8 @@ def emit_locations_json(
         # node that has both, so the region map would lose every pin.
         if container_rows and container_rows.get(slug):
             children.extend(_container_children(
-                slug, display, container_rows[slug], used_xy, quest_grid_idx, container_out))
+                slug, display, container_rows[slug], used_xy, quest_grid_idx, container_out,
+                kill_xy))
         if locks:
             import container_pins as CP
             import gate_pins as GP

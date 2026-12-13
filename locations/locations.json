@@ -1584,7 +1584,7 @@
                 "map_locations": [
                     {
                         "map": "crypt",
-                        "x": 636,
+                        "x": 626,
                         "y": 422,
                         "size": 12,
                         "shape": "diamond"
@@ -1932,7 +1932,7 @@
                 "map_locations": [
                     {
                         "map": "crypt",
-                        "x": 687,
+                        "x": 694,
                         "y": 424,
                         "size": 12,
                         "shape": "diamond"
@@ -1987,7 +1987,7 @@
                     {
                         "map": "crypt",
                         "x": 303,
-                        "y": 162,
+                        "y": 161,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -2872,7 +2872,7 @@
                 "map_locations": [
                     {
                         "map": "crypt",
-                        "x": 665,
+                        "x": 670,
                         "y": 456,
                         "size": 12,
                         "shape": "diamond"
@@ -9690,7 +9690,7 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 125,
+                        "x": 132,
                         "y": 343,
                         "size": 12,
                         "shape": "diamond"
@@ -9785,7 +9785,7 @@
                     {
                         "map": "blighted_village",
                         "x": 233,
-                        "y": 287,
+                        "y": 286,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -9969,7 +9969,7 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 142,
+                        "x": 130,
                         "y": 317,
                         "size": 12,
                         "shape": "diamond"
@@ -10097,7 +10097,7 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 203,
+                        "x": 210,
                         "y": 179,
                         "size": 12,
                         "shape": "diamond"
@@ -10512,7 +10512,7 @@
                     {
                         "map": "blighted_village",
                         "x": 231,
-                        "y": 232,
+                        "y": 239,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -11527,7 +11527,7 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 154,
+                        "x": 161,
                         "y": 341,
                         "size": 12,
                         "shape": "diamond"
@@ -11678,7 +11678,7 @@
                     {
                         "map": "blighted_village",
                         "x": 224,
-                        "y": 308,
+                        "y": 314,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -11996,7 +11996,7 @@
                     {
                         "map": "blighted_village",
                         "x": 216,
-                        "y": 290,
+                        "y": 286,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -12040,7 +12040,7 @@
                     {
                         "map": "blighted_village",
                         "x": 231,
-                        "y": 282,
+                        "y": 284,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -13419,7 +13419,7 @@
                     {
                         "map": "blighted_village",
                         "x": 725,
-                        "y": 268,
+                        "y": 269,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -13628,7 +13628,7 @@
                 "map_locations": [
                     {
                         "map": "blighted_village",
-                        "x": 647,
+                        "x": 639,
                         "y": 240,
                         "size": 12,
                         "shape": "diamond"
@@ -13689,7 +13689,7 @@
                     {
                         "map": "blighted_village",
                         "x": 715,
-                        "y": 233,
+                        "y": 242,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -15274,7 +15274,7 @@
                     {
                         "map": "waukeen",
                         "x": 72,
-                        "y": 307,
+                        "y": 312,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -15378,7 +15378,7 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 57,
+                        "x": 64,
                         "y": 273,
                         "size": 12,
                         "shape": "diamond"
@@ -15404,7 +15404,7 @@
                     {
                         "map": "waukeen",
                         "x": 71,
-                        "y": 307,
+                        "y": 312,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -15807,7 +15807,7 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 404,
+                        "x": 397,
                         "y": 287,
                         "size": 12,
                         "shape": "diamond"
@@ -16235,7 +16235,7 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 286,
+                        "x": 297,
                         "y": 175,
                         "size": 12,
                         "shape": "diamond"
@@ -16977,7 +16977,7 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 327,
+                        "x": 337,
                         "y": 197,
                         "size": 12,
                         "shape": "diamond"
@@ -17076,7 +17076,7 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 230,
+                        "x": 227,
                         "y": 336,
                         "size": 12,
                         "shape": "diamond"
@@ -17578,7 +17578,7 @@
                     {
                         "map": "waukeen",
                         "x": 263,
-                        "y": 319,
+                        "y": 314,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -17610,7 +17610,7 @@
                     {
                         "map": "waukeen",
                         "x": 304,
-                        "y": 323,
+                        "y": 320,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -17915,7 +17915,7 @@
                     {
                         "map": "waukeen",
                         "x": 211,
-                        "y": 318,
+                        "y": 323,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -17968,7 +17968,7 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 317,
+                        "x": 308,
                         "y": 234,
                         "size": 12,
                         "shape": "diamond"
@@ -18049,7 +18049,7 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 395,
+                        "x": 396,
                         "y": 253,
                         "size": 12,
                         "shape": "diamond"
@@ -18348,7 +18348,7 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 284,
+                        "x": 279,
                         "y": 314,
                         "size": 12,
                         "shape": "diamond"
@@ -18371,7 +18371,7 @@
                     {
                         "map": "waukeen",
                         "x": 306,
-                        "y": 265,
+                        "y": 266,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -18758,7 +18758,7 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 243,
+                        "x": 246,
                         "y": 294,
                         "size": 12,
                         "shape": "diamond"
@@ -18832,7 +18832,7 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 394,
+                        "x": 396,
                         "y": 277,
                         "size": 12,
                         "shape": "diamond"
@@ -18897,7 +18897,7 @@
                     {
                         "map": "waukeen",
                         "x": 265,
-                        "y": 321,
+                        "y": 314,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -18929,7 +18929,7 @@
                     {
                         "map": "waukeen",
                         "x": 284,
-                        "y": 168,
+                        "y": 159,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -18956,7 +18956,7 @@
                     {
                         "map": "waukeen",
                         "x": 233,
-                        "y": 356,
+                        "y": 359,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -18982,7 +18982,7 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 311,
+                        "x": 308,
                         "y": 218,
                         "size": 12,
                         "shape": "diamond"
@@ -19009,7 +19009,7 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 374,
+                        "x": 368,
                         "y": 256,
                         "size": 12,
                         "shape": "diamond"
@@ -19163,7 +19163,7 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 373,
+                        "x": 368,
                         "y": 274,
                         "size": 12,
                         "shape": "diamond"
@@ -23268,7 +23268,7 @@
                 "map_locations": [
                     {
                         "map": "goblin_camp",
-                        "x": 265,
+                        "x": 262,
                         "y": 186,
                         "size": 12,
                         "shape": "diamond"
@@ -23300,7 +23300,7 @@
                 "map_locations": [
                     {
                         "map": "goblin_camp",
-                        "x": 180,
+                        "x": 174,
                         "y": 215,
                         "size": 12,
                         "shape": "diamond"
@@ -23333,7 +23333,7 @@
                     {
                         "map": "goblin_camp",
                         "x": 198,
-                        "y": 183,
+                        "y": 176,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -23413,7 +23413,7 @@
                 "map_locations": [
                     {
                         "map": "goblin_camp",
-                        "x": 187,
+                        "x": 182,
                         "y": 161,
                         "size": 12,
                         "shape": "diamond"
@@ -23468,7 +23468,7 @@
                     {
                         "map": "goblin_camp",
                         "x": 259,
-                        "y": 219,
+                        "y": 222,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -23521,7 +23521,7 @@
                 "map_locations": [
                     {
                         "map": "goblin_camp",
-                        "x": 306,
+                        "x": 319,
                         "y": 206,
                         "size": 12,
                         "shape": "diamond"
@@ -23680,7 +23680,7 @@
                 "map_locations": [
                     {
                         "map": "goblin_camp",
-                        "x": 196,
+                        "x": 202,
                         "y": 423,
                         "size": 12,
                         "shape": "diamond"
@@ -23724,7 +23724,7 @@
                 "map_locations": [
                     {
                         "map": "goblin_camp",
-                        "x": 246,
+                        "x": 234,
                         "y": 169,
                         "size": 12,
                         "shape": "diamond"
@@ -23790,7 +23790,7 @@
                 "map_locations": [
                     {
                         "map": "goblin_camp",
-                        "x": 287,
+                        "x": 296,
                         "y": 381,
                         "size": 12,
                         "shape": "diamond"
@@ -23834,7 +23834,7 @@
                 "map_locations": [
                     {
                         "map": "goblin_camp",
-                        "x": 318,
+                        "x": 305,
                         "y": 191,
                         "size": 12,
                         "shape": "diamond"
@@ -23884,7 +23884,7 @@
                     {
                         "map": "goblin_camp",
                         "x": 208,
-                        "y": 248,
+                        "y": 250,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -23910,7 +23910,7 @@
                 "map_locations": [
                     {
                         "map": "goblin_camp",
-                        "x": 205,
+                        "x": 206,
                         "y": 444,
                         "size": 12,
                         "shape": "diamond"
@@ -24141,7 +24141,7 @@
                     {
                         "map": "goblin_camp",
                         "x": 254,
-                        "y": 225,
+                        "y": 223,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -24184,7 +24184,7 @@
                 "map_locations": [
                     {
                         "map": "goblin_camp",
-                        "x": 286,
+                        "x": 292,
                         "y": 436,
                         "size": 12,
                         "shape": "diamond"
@@ -24229,7 +24229,7 @@
                     {
                         "map": "goblin_camp",
                         "x": 308,
-                        "y": 110,
+                        "y": 106,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -24294,7 +24294,7 @@
                 "map_locations": [
                     {
                         "map": "goblin_camp",
-                        "x": 315,
+                        "x": 319,
                         "y": 216,
                         "size": 12,
                         "shape": "diamond"
@@ -24316,7 +24316,7 @@
                 "map_locations": [
                     {
                         "map": "goblin_camp",
-                        "x": 324,
+                        "x": 320,
                         "y": 370,
                         "size": 12,
                         "shape": "diamond"
@@ -24639,7 +24639,7 @@
                 "map_locations": [
                     {
                         "map": "goblin_camp",
-                        "x": 548,
+                        "x": 552,
                         "y": 215,
                         "size": 12,
                         "shape": "diamond"
@@ -24910,7 +24910,7 @@
                     {
                         "map": "goblin_camp",
                         "x": 893,
-                        "y": 241,
+                        "y": 243,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -25125,7 +25125,7 @@
                     {
                         "map": "goblin_camp",
                         "x": 659,
-                        "y": 412,
+                        "y": 411,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -25160,7 +25160,7 @@
                     {
                         "map": "goblin_camp",
                         "x": 728,
-                        "y": 208,
+                        "y": 207,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -25284,7 +25284,7 @@
                 "map_locations": [
                     {
                         "map": "goblin_camp",
-                        "x": 623,
+                        "x": 617,
                         "y": 439,
                         "size": 12,
                         "shape": "diamond"
@@ -25314,7 +25314,7 @@
                 "map_locations": [
                     {
                         "map": "goblin_camp",
-                        "x": 651,
+                        "x": 657,
                         "y": 285,
                         "size": 12,
                         "shape": "diamond"
@@ -25375,7 +25375,7 @@
                     {
                         "map": "goblin_camp",
                         "x": 673,
-                        "y": 293,
+                        "y": 284,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -25605,7 +25605,7 @@
                     {
                         "map": "goblin_camp",
                         "x": 589,
-                        "y": 199,
+                        "y": 187,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -25679,7 +25679,7 @@
                 "map_locations": [
                     {
                         "map": "goblin_camp",
-                        "x": 692,
+                        "x": 686,
                         "y": 197,
                         "size": 12,
                         "shape": "diamond"
@@ -25729,7 +25729,7 @@
                 "map_locations": [
                     {
                         "map": "goblin_camp",
-                        "x": 709,
+                        "x": 708,
                         "y": 209,
                         "size": 12,
                         "shape": "diamond"
@@ -26520,7 +26520,7 @@
                     {
                         "map": "goblin_camp",
                         "x": 742,
-                        "y": 206,
+                        "y": 213,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -26570,7 +26570,7 @@
                     {
                         "map": "goblin_camp",
                         "x": 748,
-                        "y": 158,
+                        "y": 162,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -26619,7 +26619,7 @@
                 "map_locations": [
                     {
                         "map": "goblin_camp",
-                        "x": 774,
+                        "x": 785,
                         "y": 203,
                         "size": 12,
                         "shape": "diamond"
@@ -26645,7 +26645,7 @@
                     {
                         "map": "goblin_camp",
                         "x": 774,
-                        "y": 219,
+                        "y": 216,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -28191,7 +28191,7 @@
                     {
                         "map": "hag",
                         "x": 772,
-                        "y": 374,
+                        "y": 373,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -28213,7 +28213,7 @@
                     {
                         "map": "hag",
                         "x": 808,
-                        "y": 380,
+                        "y": 378,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -30365,7 +30365,7 @@
                 "map_locations": [
                     {
                         "map": "underdark",
-                        "x": 385,
+                        "x": 381,
                         "y": 322,
                         "size": 12,
                         "shape": "diamond"
@@ -30478,7 +30478,7 @@
                     {
                         "map": "underdark",
                         "x": 355,
-                        "y": 339,
+                        "y": 341,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -30580,7 +30580,7 @@
                     {
                         "map": "underdark",
                         "x": 355,
-                        "y": 305,
+                        "y": 312,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -30712,7 +30712,7 @@
                     {
                         "map": "underdark",
                         "x": 371,
-                        "y": 300,
+                        "y": 305,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -31095,7 +31095,7 @@
                     {
                         "map": "underdark",
                         "x": 346,
-                        "y": 320,
+                        "y": 313,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -31281,7 +31281,7 @@
                     {
                         "map": "underdark",
                         "x": 610,
-                        "y": 201,
+                        "y": 209,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -31338,7 +31338,7 @@
                     {
                         "map": "underdark",
                         "x": 425,
-                        "y": 203,
+                        "y": 199,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -31436,7 +31436,7 @@
                 "map_locations": [
                     {
                         "map": "underdark",
-                        "x": 341,
+                        "x": 352,
                         "y": 165,
                         "size": 12,
                         "shape": "diamond"
@@ -31521,7 +31521,7 @@
                     {
                         "map": "underdark",
                         "x": 381,
-                        "y": 323,
+                        "y": 321,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -31774,7 +31774,7 @@
                     {
                         "map": "underdark",
                         "x": 361,
-                        "y": 338,
+                        "y": 341,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -31905,7 +31905,7 @@
                 "map_locations": [
                     {
                         "map": "underdark",
-                        "x": 621,
+                        "x": 630,
                         "y": 124,
                         "size": 12,
                         "shape": "diamond"
@@ -32049,7 +32049,7 @@
                     {
                         "map": "underdark",
                         "x": 601,
-                        "y": 208,
+                        "y": 209,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -32111,7 +32111,7 @@
                     {
                         "map": "underdark",
                         "x": 353,
-                        "y": 151,
+                        "y": 162,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -32153,7 +32153,7 @@
                     {
                         "map": "underdark",
                         "x": 374,
-                        "y": 302,
+                        "y": 305,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -32374,7 +32374,7 @@
                 "map_locations": [
                     {
                         "map": "underdark",
-                        "x": 342,
+                        "x": 352,
                         "y": 167,
                         "size": 12,
                         "shape": "diamond"
@@ -32498,7 +32498,7 @@
                     {
                         "map": "underdark",
                         "x": 352,
-                        "y": 328,
+                        "y": 341,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -32524,7 +32524,7 @@
                 "map_locations": [
                     {
                         "map": "underdark",
-                        "x": 363,
+                        "x": 361,
                         "y": 217,
                         "size": 12,
                         "shape": "diamond"
@@ -32650,7 +32650,7 @@
                     {
                         "map": "underdark",
                         "x": 349,
-                        "y": 309,
+                        "y": 312,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -32891,7 +32891,7 @@
                 "map_locations": [
                     {
                         "map": "underdark",
-                        "x": 536,
+                        "x": 533,
                         "y": 266,
                         "size": 12,
                         "shape": "diamond"
@@ -33001,7 +33001,7 @@
                 "map_locations": [
                     {
                         "map": "underdark",
-                        "x": 620,
+                        "x": 622,
                         "y": 197,
                         "size": 12,
                         "shape": "diamond"
@@ -34920,7 +34920,7 @@
                 "map_locations": [
                     {
                         "map": "grymforge",
-                        "x": 206,
+                        "x": 215,
                         "y": 384,
                         "size": 12,
                         "shape": "diamond"
@@ -35614,7 +35614,7 @@
                     {
                         "map": "grymforge",
                         "x": 316,
-                        "y": 192,
+                        "y": 193,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -35773,7 +35773,7 @@
                 "map_locations": [
                     {
                         "map": "grymforge",
-                        "x": 172,
+                        "x": 167,
                         "y": 411,
                         "size": 12,
                         "shape": "diamond"
@@ -36163,7 +36163,7 @@
                     {
                         "map": "grymforge",
                         "x": 306,
-                        "y": 254,
+                        "y": 244,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -36564,7 +36564,7 @@
                 "map_locations": [
                     {
                         "map": "grymforge",
-                        "x": 212,
+                        "x": 187,
                         "y": 389,
                         "size": 12,
                         "shape": "diamond"
@@ -36656,7 +36656,7 @@
                     {
                         "map": "grymforge",
                         "x": 62,
-                        "y": 287,
+                        "y": 286,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -36737,7 +36737,7 @@
                     {
                         "map": "grymforge",
                         "x": 334,
-                        "y": 230,
+                        "y": 227,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -37177,7 +37177,7 @@
                     {
                         "map": "grymforge",
                         "x": 317,
-                        "y": 175,
+                        "y": 165,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -38757,7 +38757,7 @@
                     {
                         "map": "monastery",
                         "x": 210,
-                        "y": 265,
+                        "y": 268,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -38832,7 +38832,7 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 148,
+                        "x": 143,
                         "y": 237,
                         "size": 12,
                         "shape": "diamond"
@@ -38964,7 +38964,7 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 527,
+                        "x": 540,
                         "y": 255,
                         "size": 12,
                         "shape": "diamond"
@@ -39009,7 +39009,7 @@
                     {
                         "map": "monastery",
                         "x": 550,
-                        "y": 309,
+                        "y": 317,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -39791,7 +39791,7 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 146,
+                        "x": 120,
                         "y": 278,
                         "size": 12,
                         "shape": "diamond"
@@ -39858,7 +39858,7 @@
                     {
                         "map": "monastery",
                         "x": 184,
-                        "y": 279,
+                        "y": 287,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40078,7 +40078,7 @@
                     {
                         "map": "monastery",
                         "x": 531,
-                        "y": 271,
+                        "y": 273,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40099,7 +40099,7 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 549,
+                        "x": 537,
                         "y": 274,
                         "size": 12,
                         "shape": "diamond"
@@ -42506,7 +42506,7 @@
                     {
                         "map": "creche",
                         "x": 529,
-                        "y": 309,
+                        "y": 313,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -42542,7 +42542,7 @@
                 "map_locations": [
                     {
                         "map": "creche",
-                        "x": 356,
+                        "x": 348,
                         "y": 369,
                         "size": 12,
                         "shape": "diamond"
@@ -42606,7 +42606,7 @@
                 "map_locations": [
                     {
                         "map": "creche",
-                        "x": 474,
+                        "x": 472,
                         "y": 137,
                         "size": 12,
                         "shape": "diamond"
@@ -42639,7 +42639,7 @@
                     {
                         "map": "creche",
                         "x": 487,
-                        "y": 349,
+                        "y": 346,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -42671,7 +42671,7 @@
                     {
                         "map": "creche",
                         "x": 518,
-                        "y": 125,
+                        "y": 119,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -42703,7 +42703,7 @@
                     {
                         "map": "creche",
                         "x": 571,
-                        "y": 319,
+                        "y": 316,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -42734,7 +42734,7 @@
                 "map_locations": [
                     {
                         "map": "creche",
-                        "x": 580,
+                        "x": 591,
                         "y": 291,
                         "size": 12,
                         "shape": "diamond"
@@ -42869,7 +42869,7 @@
                 "map_locations": [
                     {
                         "map": "creche",
-                        "x": 493,
+                        "x": 501,
                         "y": 365,
                         "size": 12,
                         "shape": "diamond"
@@ -42897,7 +42897,7 @@
                     {
                         "map": "creche",
                         "x": 510,
-                        "y": 426,
+                        "y": 422,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -42945,7 +42945,7 @@
                 "map_locations": [
                     {
                         "map": "creche",
-                        "x": 374,
+                        "x": 372,
                         "y": 399,
                         "size": 12,
                         "shape": "diamond"
@@ -42968,7 +42968,7 @@
                     {
                         "map": "creche",
                         "x": 402,
-                        "y": 396,
+                        "y": 410,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -43033,7 +43033,7 @@
                 "map_locations": [
                     {
                         "map": "creche",
-                        "x": 476,
+                        "x": 485,
                         "y": 439,
                         "size": 12,
                         "shape": "diamond"
@@ -43077,7 +43077,7 @@
                 "map_locations": [
                     {
                         "map": "creche",
-                        "x": 520,
+                        "x": 529,
                         "y": 138,
                         "size": 12,
                         "shape": "diamond"
@@ -43144,7 +43144,7 @@
                     {
                         "map": "creche",
                         "x": 549,
-                        "y": 363,
+                        "y": 362,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -43165,7 +43165,7 @@
                 "map_locations": [
                     {
                         "map": "creche",
-                        "x": 549,
+                        "x": 559,
                         "y": 380,
                         "size": 12,
                         "shape": "diamond"
@@ -43209,7 +43209,7 @@
                 "map_locations": [
                     {
                         "map": "creche",
-                        "x": 581,
+                        "x": 580,
                         "y": 448,
                         "size": 12,
                         "shape": "diamond"
@@ -43231,7 +43231,7 @@
                 "map_locations": [
                     {
                         "map": "creche",
-                        "x": 588,
+                        "x": 580,
                         "y": 431,
                         "size": 12,
                         "shape": "diamond"
@@ -43399,7 +43399,7 @@
                 "map_locations": [
                     {
                         "map": "creche",
-                        "x": 407,
+                        "x": 408,
                         "y": 426,
                         "size": 12,
                         "shape": "diamond"
@@ -43436,7 +43436,7 @@
                 "map_locations": [
                     {
                         "map": "creche",
-                        "x": 475,
+                        "x": 472,
                         "y": 136,
                         "size": 12,
                         "shape": "diamond"
@@ -43528,7 +43528,7 @@
                     {
                         "map": "creche",
                         "x": 420,
-                        "y": 405,
+                        "y": 410,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -43554,7 +43554,7 @@
                 "map_locations": [
                     {
                         "map": "creche",
-                        "x": 527,
+                        "x": 529,
                         "y": 132,
                         "size": 12,
                         "shape": "diamond"
@@ -43582,7 +43582,7 @@
                     {
                         "map": "creche",
                         "x": 550,
-                        "y": 341,
+                        "y": 331,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -43631,7 +43631,7 @@
                     {
                         "map": "creche",
                         "x": 359,
-                        "y": 378,
+                        "y": 384,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -43653,7 +43653,7 @@
                     {
                         "map": "creche",
                         "x": 393,
-                        "y": 368,
+                        "y": 362,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -43675,7 +43675,7 @@
                     {
                         "map": "creche",
                         "x": 394,
-                        "y": 405,
+                        "y": 393,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -43696,7 +43696,7 @@
                 "map_locations": [
                     {
                         "map": "creche",
-                        "x": 412,
+                        "x": 410,
                         "y": 380,
                         "size": 12,
                         "shape": "diamond"
@@ -43806,7 +43806,7 @@
                 "map_locations": [
                     {
                         "map": "creche",
-                        "x": 478,
+                        "x": 486,
                         "y": 439,
                         "size": 12,
                         "shape": "diamond"
@@ -43851,7 +43851,7 @@
                     {
                         "map": "creche",
                         "x": 506,
-                        "y": 94,
+                        "y": 91,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -43872,7 +43872,7 @@
                 "map_locations": [
                     {
                         "map": "creche",
-                        "x": 521,
+                        "x": 530,
                         "y": 110,
                         "size": 12,
                         "shape": "diamond"
@@ -43939,7 +43939,7 @@
                     {
                         "map": "creche",
                         "x": 569,
-                        "y": 338,
+                        "y": 344,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -43960,7 +43960,7 @@
                 "map_locations": [
                     {
                         "map": "creche",
-                        "x": 575,
+                        "x": 580,
                         "y": 275,
                         "size": 12,
                         "shape": "diamond"
@@ -45476,7 +45476,7 @@
                     {
                         "map": "east_act2",
                         "x": 318,
-                        "y": 419,
+                        "y": 423,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -45552,7 +45552,7 @@
                 "map_locations": [
                     {
                         "map": "east_act2",
-                        "x": 331,
+                        "x": 323,
                         "y": 447,
                         "size": 12,
                         "shape": "diamond"
@@ -45835,7 +45835,7 @@
                 "map_locations": [
                     {
                         "map": "east_act2",
-                        "x": 342,
+                        "x": 347,
                         "y": 418,
                         "size": 12,
                         "shape": "diamond"
@@ -46132,7 +46132,7 @@
                 "map_locations": [
                     {
                         "map": "east_act2",
-                        "x": 297,
+                        "x": 288,
                         "y": 444,
                         "size": 12,
                         "shape": "diamond"
@@ -46334,7 +46334,7 @@
                 "map_locations": [
                     {
                         "map": "east_act2",
-                        "x": 287,
+                        "x": 280,
                         "y": 354,
                         "size": 12,
                         "shape": "diamond"
@@ -46442,7 +46442,7 @@
                 "map_locations": [
                     {
                         "map": "east_act2",
-                        "x": 617,
+                        "x": 616,
                         "y": 139,
                         "size": 12,
                         "shape": "diamond"
@@ -46508,7 +46508,7 @@
                 "map_locations": [
                     {
                         "map": "east_act2",
-                        "x": 549,
+                        "x": 554,
                         "y": 181,
                         "size": 12,
                         "shape": "diamond"
@@ -47634,7 +47634,7 @@
                 "map_locations": [
                     {
                         "map": "east_act2",
-                        "x": 567,
+                        "x": 557,
                         "y": 138,
                         "size": 12,
                         "shape": "diamond"
@@ -47656,7 +47656,7 @@
                 "map_locations": [
                     {
                         "map": "east_act2",
-                        "x": 298,
+                        "x": 293,
                         "y": 417,
                         "size": 12,
                         "shape": "diamond"
@@ -47788,7 +47788,7 @@
                 "map_locations": [
                     {
                         "map": "east_act2",
-                        "x": 530,
+                        "x": 507,
                         "y": 271,
                         "size": 12,
                         "shape": "diamond"
@@ -47811,7 +47811,7 @@
                     {
                         "map": "east_act2",
                         "x": 530,
-                        "y": 307,
+                        "y": 319,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -47898,7 +47898,7 @@
                 "map_locations": [
                     {
                         "map": "east_act2",
-                        "x": 622,
+                        "x": 627,
                         "y": 161,
                         "size": 12,
                         "shape": "diamond"
@@ -50894,7 +50894,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 672,
+                        "x": 664,
                         "y": 200,
                         "size": 12,
                         "shape": "diamond"
@@ -51045,7 +51045,7 @@
                     {
                         "map": "west_act2",
                         "x": 660,
-                        "y": 182,
+                        "y": 189,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -51069,7 +51069,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 723,
+                        "x": 724,
                         "y": 203,
                         "size": 12,
                         "shape": "diamond"
@@ -51330,7 +51330,7 @@
                     {
                         "map": "west_act2",
                         "x": 741,
-                        "y": 185,
+                        "y": 191,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -51354,7 +51354,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 661,
+                        "x": 674,
                         "y": 176,
                         "size": 12,
                         "shape": "diamond"
@@ -51379,7 +51379,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 703,
+                        "x": 724,
                         "y": 212,
                         "size": 12,
                         "shape": "diamond"
@@ -51580,7 +51580,7 @@
                     {
                         "map": "west_act2",
                         "x": 331,
-                        "y": 427,
+                        "y": 418,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -51824,7 +51824,7 @@
                     {
                         "map": "west_act2",
                         "x": 181,
-                        "y": 402,
+                        "y": 405,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -51940,7 +51940,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 212,
+                        "x": 217,
                         "y": 390,
                         "size": 12,
                         "shape": "diamond"
@@ -52052,7 +52052,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 342,
+                        "x": 339,
                         "y": 385,
                         "size": 12,
                         "shape": "diamond"
@@ -52257,7 +52257,7 @@
                     {
                         "map": "west_act2",
                         "x": 184,
-                        "y": 224,
+                        "y": 200,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -52353,7 +52353,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 195,
+                        "x": 194,
                         "y": 202,
                         "size": 12,
                         "shape": "diamond"
@@ -52538,7 +52538,7 @@
                     {
                         "map": "west_act2",
                         "x": 302,
-                        "y": 404,
+                        "y": 402,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -52846,7 +52846,7 @@
                     {
                         "map": "west_act2",
                         "x": 162,
-                        "y": 417,
+                        "y": 413,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -53264,7 +53264,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 154,
+                        "x": 157,
                         "y": 277,
                         "size": 12,
                         "shape": "diamond"
@@ -53317,7 +53317,7 @@
                     {
                         "map": "west_act2",
                         "x": 178,
-                        "y": 259,
+                        "y": 267,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -53700,7 +53700,7 @@
                     {
                         "map": "west_act2",
                         "x": 242,
-                        "y": 286,
+                        "y": 287,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -53810,7 +53810,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 357,
+                        "x": 367,
                         "y": 379,
                         "size": 12,
                         "shape": "diamond"
@@ -53906,7 +53906,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 216,
+                        "x": 222,
                         "y": 214,
                         "size": 12,
                         "shape": "diamond"
@@ -53934,7 +53934,7 @@
                     {
                         "map": "west_act2",
                         "x": 134,
-                        "y": 312,
+                        "y": 317,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -53987,7 +53987,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 175,
+                        "x": 185,
                         "y": 286,
                         "size": 12,
                         "shape": "diamond"
@@ -54041,7 +54041,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 217,
+                        "x": 229,
                         "y": 254,
                         "size": 12,
                         "shape": "diamond"
@@ -54068,7 +54068,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 300,
+                        "x": 304,
                         "y": 369,
                         "size": 12,
                         "shape": "diamond"
@@ -54096,7 +54096,7 @@
                     {
                         "map": "west_act2",
                         "x": 314,
-                        "y": 467,
+                        "y": 469,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -54122,7 +54122,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 318,
+                        "x": 310,
                         "y": 381,
                         "size": 12,
                         "shape": "diamond"
@@ -54257,7 +54257,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 713,
+                        "x": 705,
                         "y": 423,
                         "size": 12,
                         "shape": "diamond"
@@ -54285,7 +54285,7 @@
                     {
                         "map": "west_act2",
                         "x": 748,
-                        "y": 423,
+                        "y": 411,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -54372,7 +54372,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 190,
+                        "x": 191,
                         "y": 248,
                         "size": 12,
                         "shape": "diamond"
@@ -54482,7 +54482,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 265,
+                        "x": 275,
                         "y": 158,
                         "size": 12,
                         "shape": "diamond"
@@ -54504,7 +54504,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 305,
+                        "x": 310,
                         "y": 392,
                         "size": 12,
                         "shape": "diamond"
@@ -54526,7 +54526,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 316,
+                        "x": 319,
                         "y": 408,
                         "size": 12,
                         "shape": "diamond"
@@ -54658,7 +54658,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 723,
+                        "x": 724,
                         "y": 450,
                         "size": 12,
                         "shape": "diamond"
@@ -54681,7 +54681,7 @@
                     {
                         "map": "west_act2",
                         "x": 736,
-                        "y": 360,
+                        "y": 361,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -54702,7 +54702,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 750,
+                        "x": 752,
                         "y": 451,
                         "size": 12,
                         "shape": "diamond"
@@ -56228,7 +56228,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 306,
+                        "x": 310,
                         "y": 388,
                         "size": 12,
                         "shape": "diamond"
@@ -56419,7 +56419,7 @@
                     {
                         "map": "west_act2",
                         "x": 341,
-                        "y": 437,
+                        "y": 446,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -56556,7 +56556,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 166,
+                        "x": 169,
                         "y": 425,
                         "size": 12,
                         "shape": "diamond"
@@ -56716,7 +56716,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 335,
+                        "x": 338,
                         "y": 374,
                         "size": 12,
                         "shape": "diamond"
@@ -56748,7 +56748,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 365,
+                        "x": 370,
                         "y": 439,
                         "size": 12,
                         "shape": "diamond"
@@ -56871,7 +56871,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 120,
+                        "x": 113,
                         "y": 249,
                         "size": 12,
                         "shape": "diamond"
@@ -56952,7 +56952,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 215,
+                        "x": 217,
                         "y": 379,
                         "size": 12,
                         "shape": "diamond"
@@ -57087,7 +57087,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 273,
+                        "x": 274,
                         "y": 355,
                         "size": 12,
                         "shape": "diamond"
@@ -57115,7 +57115,7 @@
                     {
                         "map": "west_act2",
                         "x": 278,
-                        "y": 117,
+                        "y": 120,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -57217,7 +57217,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 97,
+                        "x": 92,
                         "y": 347,
                         "size": 12,
                         "shape": "diamond"
@@ -57262,7 +57262,7 @@
                     {
                         "map": "west_act2",
                         "x": 112,
-                        "y": 266,
+                        "y": 264,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -57327,7 +57327,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 138,
+                        "x": 143,
                         "y": 355,
                         "size": 12,
                         "shape": "diamond"
@@ -57394,7 +57394,7 @@
                     {
                         "map": "west_act2",
                         "x": 162,
-                        "y": 347,
+                        "y": 346,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -57503,7 +57503,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 265,
+                        "x": 275,
                         "y": 159,
                         "size": 12,
                         "shape": "diamond"
@@ -57591,7 +57591,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 302,
+                        "x": 291,
                         "y": 415,
                         "size": 12,
                         "shape": "diamond"
@@ -57790,7 +57790,7 @@
                     {
                         "map": "west_act2",
                         "x": 736,
-                        "y": 459,
+                        "y": 466,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -57811,7 +57811,7 @@
                 "map_locations": [
                     {
                         "map": "west_act2",
-                        "x": 746,
+                        "x": 734,
                         "y": 429,
                         "size": 12,
                         "shape": "diamond"
@@ -58540,7 +58540,7 @@
                     {
                         "map": "act2_overworld",
                         "x": 1301,
-                        "y": 1081
+                        "y": 1092
                     }
                 ]
             },
@@ -58618,7 +58618,7 @@
                     {
                         "map": "act2_overworld",
                         "x": 1301,
-                        "y": 989
+                        "y": 1000
                     }
                 ]
             },
@@ -58654,7 +58654,7 @@
                     {
                         "map": "act2_overworld",
                         "x": 1301,
-                        "y": 1172
+                        "y": 1183
                     }
                 ]
             },
@@ -59778,7 +59778,7 @@
                     {
                         "map": "last_light",
                         "x": 127,
-                        "y": 224,
+                        "y": 226,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -60178,7 +60178,7 @@
                     {
                         "map": "last_light",
                         "x": 106,
-                        "y": 276,
+                        "y": 283,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -60281,7 +60281,7 @@
                 "map_locations": [
                     {
                         "map": "last_light",
-                        "x": 202,
+                        "x": 199,
                         "y": 322,
                         "size": 12,
                         "shape": "diamond"
@@ -60370,7 +60370,7 @@
                 "map_locations": [
                     {
                         "map": "last_light",
-                        "x": 90,
+                        "x": 92,
                         "y": 239,
                         "size": 12,
                         "shape": "diamond"
@@ -60725,7 +60725,7 @@
                 "map_locations": [
                     {
                         "map": "last_light",
-                        "x": 68,
+                        "x": 64,
                         "y": 246,
                         "size": 12,
                         "shape": "diamond"
@@ -60806,7 +60806,7 @@
                 "map_locations": [
                     {
                         "map": "last_light",
-                        "x": 158,
+                        "x": 168,
                         "y": 284,
                         "size": 12,
                         "shape": "diamond"
@@ -60953,7 +60953,7 @@
                 "map_locations": [
                     {
                         "map": "last_light",
-                        "x": 107,
+                        "x": 106,
                         "y": 297,
                         "size": 12,
                         "shape": "diamond"
@@ -60975,7 +60975,7 @@
                 "map_locations": [
                     {
                         "map": "last_light",
-                        "x": 141,
+                        "x": 140,
                         "y": 280,
                         "size": 12,
                         "shape": "diamond"
@@ -61226,7 +61226,7 @@
                     {
                         "map": "last_light",
                         "x": 96,
-                        "y": 259,
+                        "y": 255,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -61277,7 +61277,7 @@
                 "map_locations": [
                     {
                         "map": "last_light",
-                        "x": 112,
+                        "x": 108,
                         "y": 222,
                         "size": 12,
                         "shape": "diamond"
@@ -61555,7 +61555,7 @@
                     {
                         "map": "last_light",
                         "x": 132,
-                        "y": 225,
+                        "y": 226,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -61621,7 +61621,7 @@
                     {
                         "map": "last_light",
                         "x": 153,
-                        "y": 277,
+                        "y": 271,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -61687,7 +61687,7 @@
                     {
                         "map": "last_light",
                         "x": 209,
-                        "y": 326,
+                        "y": 330,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -64231,7 +64231,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 214,
+                        "x": 217,
                         "y": 317,
                         "size": 12,
                         "shape": "diamond"
@@ -64309,7 +64309,7 @@
                     {
                         "map": "moonrise",
                         "x": 370,
-                        "y": 292,
+                        "y": 287,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -64551,7 +64551,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 258,
+                        "x": 257,
                         "y": 315,
                         "size": 12,
                         "shape": "diamond"
@@ -64660,7 +64660,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 202,
+                        "x": 194,
                         "y": 264,
                         "size": 12,
                         "shape": "diamond"
@@ -64760,7 +64760,7 @@
                     {
                         "map": "moonrise",
                         "x": 198,
-                        "y": 356,
+                        "y": 365,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -64806,7 +64806,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 287,
+                        "x": 285,
                         "y": 308,
                         "size": 12,
                         "shape": "diamond"
@@ -64933,7 +64933,7 @@
                     {
                         "map": "moonrise",
                         "x": 721,
-                        "y": 297,
+                        "y": 300,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -65049,7 +65049,7 @@
                     {
                         "map": "moonrise",
                         "x": 241,
-                        "y": 265,
+                        "y": 257,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -65160,7 +65160,7 @@
                     {
                         "map": "moonrise",
                         "x": 301,
-                        "y": 288,
+                        "y": 277,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -65340,7 +65340,7 @@
                     {
                         "map": "moonrise",
                         "x": 202,
-                        "y": 391,
+                        "y": 393,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -65404,7 +65404,7 @@
                     {
                         "map": "moonrise",
                         "x": 234,
-                        "y": 372,
+                        "y": 376,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -65462,7 +65462,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 146,
+                        "x": 139,
                         "y": 243,
                         "size": 12,
                         "shape": "diamond"
@@ -65543,7 +65543,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 363,
+                        "x": 358,
                         "y": 309,
                         "size": 12,
                         "shape": "diamond"
@@ -65598,7 +65598,7 @@
                     {
                         "map": "moonrise",
                         "x": 412,
-                        "y": 315,
+                        "y": 322,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -65755,7 +65755,7 @@
                     {
                         "map": "moonrise",
                         "x": 116,
-                        "y": 326,
+                        "y": 333,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -65798,7 +65798,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 141,
+                        "x": 153,
                         "y": 300,
                         "size": 12,
                         "shape": "diamond"
@@ -65821,7 +65821,7 @@
                     {
                         "map": "moonrise",
                         "x": 145,
-                        "y": 263,
+                        "y": 260,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -65842,7 +65842,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 152,
+                        "x": 163,
                         "y": 331,
                         "size": 12,
                         "shape": "diamond"
@@ -65887,7 +65887,7 @@
                     {
                         "map": "moonrise",
                         "x": 160,
-                        "y": 381,
+                        "y": 375,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -65908,7 +65908,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 168,
+                        "x": 160,
                         "y": 355,
                         "size": 12,
                         "shape": "diamond"
@@ -65930,7 +65930,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 173,
+                        "x": 165,
                         "y": 332,
                         "size": 12,
                         "shape": "diamond"
@@ -65952,7 +65952,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 173,
+                        "x": 180,
                         "y": 396,
                         "size": 12,
                         "shape": "diamond"
@@ -65974,7 +65974,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 180,
+                        "x": 185,
                         "y": 256,
                         "size": 12,
                         "shape": "diamond"
@@ -66040,7 +66040,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 216,
+                        "x": 222,
                         "y": 269,
                         "size": 12,
                         "shape": "diamond"
@@ -66106,7 +66106,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 268,
+                        "x": 257,
                         "y": 305,
                         "size": 12,
                         "shape": "diamond"
@@ -66194,7 +66194,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 305,
+                        "x": 313,
                         "y": 318,
                         "size": 12,
                         "shape": "diamond"
@@ -66823,7 +66823,7 @@
                     {
                         "map": "moonrise",
                         "x": 143,
-                        "y": 344,
+                        "y": 346,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -66869,7 +66869,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 199,
+                        "x": 188,
                         "y": 356,
                         "size": 12,
                         "shape": "diamond"
@@ -66912,7 +66912,7 @@
                     {
                         "map": "moonrise",
                         "x": 232,
-                        "y": 260,
+                        "y": 257,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -66954,7 +66954,7 @@
                     {
                         "map": "moonrise",
                         "x": 246,
-                        "y": 299,
+                        "y": 296,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -67213,7 +67213,7 @@
                     {
                         "map": "moonrise",
                         "x": 146,
-                        "y": 253,
+                        "y": 259,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -67244,7 +67244,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 182,
+                        "x": 185,
                         "y": 269,
                         "size": 12,
                         "shape": "diamond"
@@ -67308,7 +67308,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 210,
+                        "x": 206,
                         "y": 285,
                         "size": 12,
                         "shape": "diamond"
@@ -67405,7 +67405,7 @@
                     {
                         "map": "moonrise",
                         "x": 710,
-                        "y": 284,
+                        "y": 272,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -67554,7 +67554,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 151,
+                        "x": 159,
                         "y": 357,
                         "size": 12,
                         "shape": "diamond"
@@ -67582,7 +67582,7 @@
                     {
                         "map": "moonrise",
                         "x": 222,
-                        "y": 352,
+                        "y": 348,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -67766,7 +67766,7 @@
                     {
                         "map": "moonrise",
                         "x": 70,
-                        "y": 294,
+                        "y": 284,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -67854,7 +67854,7 @@
                     {
                         "map": "moonrise",
                         "x": 96,
-                        "y": 281,
+                        "y": 289,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -67920,7 +67920,7 @@
                     {
                         "map": "moonrise",
                         "x": 142,
-                        "y": 324,
+                        "y": 318,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -67941,7 +67941,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 146,
+                        "x": 153,
                         "y": 301,
                         "size": 12,
                         "shape": "diamond"
@@ -67985,7 +67985,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 174,
+                        "x": 164,
                         "y": 332,
                         "size": 12,
                         "shape": "diamond"
@@ -68051,7 +68051,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 209,
+                        "x": 210,
                         "y": 374,
                         "size": 12,
                         "shape": "diamond"
@@ -68073,7 +68073,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 222,
+                        "x": 212,
                         "y": 330,
                         "size": 12,
                         "shape": "diamond"
@@ -68096,7 +68096,7 @@
                     {
                         "map": "moonrise",
                         "x": 226,
-                        "y": 281,
+                        "y": 278,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -68139,7 +68139,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 268,
+                        "x": 257,
                         "y": 301,
                         "size": 12,
                         "shape": "diamond"
@@ -68183,7 +68183,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 300,
+                        "x": 287,
                         "y": 291,
                         "size": 12,
                         "shape": "diamond"
@@ -68228,7 +68228,7 @@
                     {
                         "map": "moonrise",
                         "x": 375,
-                        "y": 292,
+                        "y": 287,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -68250,7 +68250,7 @@
                     {
                         "map": "moonrise",
                         "x": 397,
-                        "y": 295,
+                        "y": 294,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -68710,7 +68710,7 @@
                     {
                         "map": "moonrise",
                         "x": 212,
-                        "y": 328,
+                        "y": 329,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -68739,7 +68739,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 133,
+                        "x": 129,
                         "y": 280,
                         "size": 12,
                         "shape": "diamond"
@@ -68770,7 +68770,7 @@
                     {
                         "map": "moonrise",
                         "x": 162,
-                        "y": 376,
+                        "y": 375,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -68800,7 +68800,7 @@
                     {
                         "map": "moonrise",
                         "x": 206,
-                        "y": 364,
+                        "y": 365,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -68829,7 +68829,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 239,
+                        "x": 229,
                         "y": 316,
                         "size": 12,
                         "shape": "diamond"
@@ -68854,7 +68854,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 136,
+                        "x": 135,
                         "y": 327,
                         "size": 12,
                         "shape": "diamond"
@@ -68904,7 +68904,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 168,
+                        "x": 160,
                         "y": 356,
                         "size": 12,
                         "shape": "diamond"
@@ -68929,7 +68929,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 176,
+                        "x": 185,
                         "y": 265,
                         "size": 12,
                         "shape": "diamond"
@@ -68955,7 +68955,7 @@
                     {
                         "map": "moonrise",
                         "x": 188,
-                        "y": 356,
+                        "y": 357,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -68979,7 +68979,7 @@
                 "map_locations": [
                     {
                         "map": "moonrise",
-                        "x": 199,
+                        "x": 193,
                         "y": 264,
                         "size": 12,
                         "shape": "diamond"
@@ -69005,7 +69005,7 @@
                     {
                         "map": "moonrise",
                         "x": 240,
-                        "y": 297,
+                        "y": 296,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -70312,7 +70312,7 @@
                     {
                         "map": "shar_gauntlet",
                         "x": 175,
-                        "y": 161,
+                        "y": 154,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -70404,7 +70404,7 @@
                     {
                         "map": "shar_gauntlet",
                         "x": 139,
-                        "y": 180,
+                        "y": 179,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -70568,7 +70568,7 @@
                     {
                         "map": "shar_gauntlet",
                         "x": 187,
-                        "y": 186,
+                        "y": 178,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -71073,7 +71073,7 @@
                 "map_locations": [
                     {
                         "map": "shar_gauntlet",
-                        "x": 122,
+                        "x": 120,
                         "y": 215,
                         "size": 12,
                         "shape": "diamond"
@@ -71131,7 +71131,7 @@
                     {
                         "map": "shar_gauntlet",
                         "x": 415,
-                        "y": 139,
+                        "y": 133,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -71390,7 +71390,7 @@
                 "map_locations": [
                     {
                         "map": "shar_gauntlet",
-                        "x": 84,
+                        "x": 92,
                         "y": 223,
                         "size": 12,
                         "shape": "diamond"
@@ -71778,7 +71778,7 @@
                 "map_locations": [
                     {
                         "map": "shar_gauntlet",
-                        "x": 101,
+                        "x": 106,
                         "y": 121,
                         "size": 12,
                         "shape": "diamond"
@@ -71884,7 +71884,7 @@
                 "map_locations": [
                     {
                         "map": "shar_gauntlet",
-                        "x": 101,
+                        "x": 112,
                         "y": 197,
                         "size": 12,
                         "shape": "diamond"
@@ -71917,7 +71917,7 @@
                     {
                         "map": "shar_gauntlet",
                         "x": 110,
-                        "y": 161,
+                        "y": 164,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -71980,7 +71980,7 @@
                 "map_locations": [
                     {
                         "map": "shar_gauntlet",
-                        "x": 160,
+                        "x": 159,
                         "y": 175,
                         "size": 12,
                         "shape": "diamond"
@@ -72012,7 +72012,7 @@
                 "map_locations": [
                     {
                         "map": "shar_gauntlet",
-                        "x": 216,
+                        "x": 207,
                         "y": 192,
                         "size": 12,
                         "shape": "diamond"
@@ -72195,7 +72195,7 @@
                     {
                         "map": "shar_gauntlet",
                         "x": 127,
-                        "y": 231,
+                        "y": 235,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -72330,7 +72330,7 @@
                     {
                         "map": "shar_gauntlet",
                         "x": 279,
-                        "y": 244,
+                        "y": 250,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -72683,7 +72683,7 @@
                     {
                         "map": "shar_gauntlet",
                         "x": 226,
-                        "y": 131,
+                        "y": 128,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -72792,7 +72792,7 @@
                 "map_locations": [
                     {
                         "map": "shar_gauntlet",
-                        "x": 357,
+                        "x": 349,
                         "y": 184,
                         "size": 12,
                         "shape": "diamond"
@@ -72837,7 +72837,7 @@
                     {
                         "map": "shar_gauntlet",
                         "x": 374,
-                        "y": 177,
+                        "y": 165,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -72880,7 +72880,7 @@
                 "map_locations": [
                     {
                         "map": "shar_gauntlet",
-                        "x": 399,
+                        "x": 395,
                         "y": 124,
                         "size": 12,
                         "shape": "diamond"
@@ -72903,7 +72903,7 @@
                     {
                         "map": "shar_gauntlet",
                         "x": 414,
-                        "y": 159,
+                        "y": 161,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -73339,7 +73339,7 @@
                 "map_locations": [
                     {
                         "map": "shar_gauntlet",
-                        "x": 383,
+                        "x": 359,
                         "y": 152,
                         "size": 12,
                         "shape": "diamond"
@@ -73553,7 +73553,7 @@
                     {
                         "map": "shar_gauntlet",
                         "x": 413,
-                        "y": 157,
+                        "y": 161,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -73683,7 +73683,7 @@
                 "map_locations": [
                     {
                         "map": "shar_gauntlet",
-                        "x": 183,
+                        "x": 187,
                         "y": 164,
                         "size": 12,
                         "shape": "diamond"
@@ -73725,7 +73725,7 @@
                 "map_locations": [
                     {
                         "map": "shar_gauntlet",
-                        "x": 208,
+                        "x": 195,
                         "y": 175,
                         "size": 12,
                         "shape": "diamond"
@@ -73973,7 +73973,7 @@
                     {
                         "map": "shar_gauntlet",
                         "x": 88,
-                        "y": 113,
+                        "y": 109,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -74009,7 +74009,7 @@
                 "map_locations": [
                     {
                         "map": "shar_gauntlet",
-                        "x": 127,
+                        "x": 137,
                         "y": 123,
                         "size": 12,
                         "shape": "diamond"
@@ -74116,7 +74116,7 @@
                     {
                         "map": "shar_gauntlet",
                         "x": 89,
-                        "y": 200,
+                        "y": 184,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -74180,7 +74180,7 @@
                     {
                         "map": "shar_gauntlet",
                         "x": 370,
-                        "y": 177,
+                        "y": 165,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -74270,7 +74270,7 @@
                 "map_locations": [
                     {
                         "map": "shar_gauntlet",
-                        "x": 96,
+                        "x": 92,
                         "y": 230,
                         "size": 12,
                         "shape": "diamond"
@@ -74298,7 +74298,7 @@
                     {
                         "map": "shar_gauntlet",
                         "x": 102,
-                        "y": 265,
+                        "y": 271,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -74351,7 +74351,7 @@
                 "map_locations": [
                     {
                         "map": "shar_gauntlet",
-                        "x": 178,
+                        "x": 176,
                         "y": 189,
                         "size": 12,
                         "shape": "diamond"
@@ -74378,7 +74378,7 @@
                 "map_locations": [
                     {
                         "map": "shar_gauntlet",
-                        "x": 204,
+                        "x": 212,
                         "y": 142,
                         "size": 12,
                         "shape": "diamond"
@@ -74568,7 +74568,7 @@
                     {
                         "map": "shar_gauntlet",
                         "x": 417,
-                        "y": 222,
+                        "y": 228,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -74595,7 +74595,7 @@
                     {
                         "map": "shar_gauntlet",
                         "x": 430,
-                        "y": 167,
+                        "y": 158,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -74698,7 +74698,7 @@
                     {
                         "map": "shar_gauntlet",
                         "x": 65,
-                        "y": 211,
+                        "y": 207,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -74719,7 +74719,7 @@
                 "map_locations": [
                     {
                         "map": "shar_gauntlet",
-                        "x": 80,
+                        "x": 78,
                         "y": 127,
                         "size": 12,
                         "shape": "diamond"
@@ -74741,7 +74741,7 @@
                 "map_locations": [
                     {
                         "map": "shar_gauntlet",
-                        "x": 90,
+                        "x": 89,
                         "y": 93,
                         "size": 12,
                         "shape": "diamond"
@@ -74763,7 +74763,7 @@
                 "map_locations": [
                     {
                         "map": "shar_gauntlet",
-                        "x": 109,
+                        "x": 112,
                         "y": 205,
                         "size": 12,
                         "shape": "diamond"
@@ -74785,7 +74785,7 @@
                 "map_locations": [
                     {
                         "map": "shar_gauntlet",
-                        "x": 112,
+                        "x": 89,
                         "y": 109,
                         "size": 12,
                         "shape": "diamond"
@@ -74851,7 +74851,7 @@
                 "map_locations": [
                     {
                         "map": "shar_gauntlet",
-                        "x": 133,
+                        "x": 125,
                         "y": 352,
                         "size": 12,
                         "shape": "diamond"
@@ -74961,7 +74961,7 @@
                 "map_locations": [
                     {
                         "map": "shar_gauntlet",
-                        "x": 231,
+                        "x": 242,
                         "y": 142,
                         "size": 12,
                         "shape": "diamond"
@@ -75050,7 +75050,7 @@
                     {
                         "map": "shar_gauntlet",
                         "x": 281,
-                        "y": 246,
+                        "y": 250,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -75160,7 +75160,7 @@
                     {
                         "map": "shar_gauntlet",
                         "x": 410,
-                        "y": 181,
+                        "y": 172,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -76806,7 +76806,7 @@
                 "map_locations": [
                     {
                         "map": "mindflayer",
-                        "x": 313,
+                        "x": 305,
                         "y": 249,
                         "size": 12,
                         "shape": "diamond"
@@ -76987,7 +76987,7 @@
                     {
                         "map": "mindflayer",
                         "x": 439,
-                        "y": 246,
+                        "y": 253,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -77051,7 +77051,7 @@
                     {
                         "map": "mindflayer",
                         "x": 403,
-                        "y": 386,
+                        "y": 379,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -77132,7 +77132,7 @@
                     {
                         "map": "mindflayer",
                         "x": 270,
-                        "y": 336,
+                        "y": 340,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -77186,7 +77186,7 @@
                     {
                         "map": "mindflayer",
                         "x": 397,
-                        "y": 353,
+                        "y": 366,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -77212,7 +77212,7 @@
                 "map_locations": [
                     {
                         "map": "mindflayer",
-                        "x": 417,
+                        "x": 430,
                         "y": 109,
                         "size": 12,
                         "shape": "diamond"
@@ -77354,7 +77354,7 @@
                 "map_locations": [
                     {
                         "map": "mindflayer",
-                        "x": 247,
+                        "x": 236,
                         "y": 240,
                         "size": 12,
                         "shape": "diamond"
@@ -80911,7 +80911,7 @@
                 "map_locations": [
                     {
                         "map": "rivington",
-                        "x": 177,
+                        "x": 170,
                         "y": 275,
                         "size": 12,
                         "shape": "diamond"
@@ -81091,7 +81091,7 @@
                 "map_locations": [
                     {
                         "map": "rivington",
-                        "x": 145,
+                        "x": 142,
                         "y": 261,
                         "size": 12,
                         "shape": "diamond"
@@ -81867,7 +81867,7 @@
                 "map_locations": [
                     {
                         "map": "rivington",
-                        "x": 195,
+                        "x": 198,
                         "y": 270,
                         "size": 12,
                         "shape": "diamond"
@@ -81978,7 +81978,7 @@
                     {
                         "map": "rivington",
                         "x": 480,
-                        "y": 374,
+                        "y": 368,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -88465,7 +88465,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 219,
+                        "x": 225,
                         "y": 275,
                         "size": 12,
                         "shape": "diamond"
@@ -88838,7 +88838,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 298,
+                        "x": 285,
                         "y": 188,
                         "size": 12,
                         "shape": "diamond"
@@ -89394,7 +89394,7 @@
                     {
                         "map": "wyrms_crossing",
                         "x": 205,
-                        "y": 195,
+                        "y": 197,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -89481,7 +89481,7 @@
                     {
                         "map": "wyrms_crossing",
                         "x": 762,
-                        "y": 114,
+                        "y": 115,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -89562,7 +89562,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 218,
+                        "x": 225,
                         "y": 276,
                         "size": 12,
                         "shape": "diamond"
@@ -89716,7 +89716,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 228,
+                        "x": 236,
                         "y": 212,
                         "size": 12,
                         "shape": "diamond"
@@ -89861,7 +89861,7 @@
                     {
                         "map": "wyrms_crossing",
                         "x": 246,
-                        "y": 294,
+                        "y": 299,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -90004,7 +90004,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 312,
+                        "x": 318,
                         "y": 134,
                         "size": 12,
                         "shape": "diamond"
@@ -90071,7 +90071,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 237,
+                        "x": 232,
                         "y": 133,
                         "size": 12,
                         "shape": "diamond"
@@ -90205,7 +90205,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 783,
+                        "x": 784,
                         "y": 141,
                         "size": 12,
                         "shape": "diamond"
@@ -90652,7 +90652,7 @@
                     {
                         "map": "wyrms_crossing",
                         "x": 286,
-                        "y": 394,
+                        "y": 399,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -90866,7 +90866,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 292,
+                        "x": 294,
                         "y": 213,
                         "size": 12,
                         "shape": "diamond"
@@ -90940,7 +90940,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 235,
+                        "x": 240,
                         "y": 157,
                         "size": 12,
                         "shape": "diamond"
@@ -90978,7 +90978,7 @@
                     {
                         "map": "wyrms_crossing",
                         "x": 307,
-                        "y": 155,
+                        "y": 156,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -91041,7 +91041,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 238,
+                        "x": 225,
                         "y": 184,
                         "size": 12,
                         "shape": "diamond"
@@ -91074,7 +91074,7 @@
                     {
                         "map": "wyrms_crossing",
                         "x": 326,
-                        "y": 158,
+                        "y": 156,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -91159,7 +91159,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 199,
+                        "x": 204,
                         "y": 146,
                         "size": 12,
                         "shape": "diamond"
@@ -91321,7 +91321,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 272,
+                        "x": 273,
                         "y": 156,
                         "size": 12,
                         "shape": "diamond"
@@ -91621,7 +91621,7 @@
                     {
                         "map": "wyrms_crossing",
                         "x": 215,
-                        "y": 218,
+                        "y": 223,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -91664,7 +91664,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 237,
+                        "x": 246,
                         "y": 114,
                         "size": 12,
                         "shape": "diamond"
@@ -91686,7 +91686,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 246,
+                        "x": 237,
                         "y": 210,
                         "size": 12,
                         "shape": "diamond"
@@ -91708,7 +91708,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 250,
+                        "x": 245,
                         "y": 156,
                         "size": 12,
                         "shape": "diamond"
@@ -91730,7 +91730,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 254,
+                        "x": 257,
                         "y": 275,
                         "size": 12,
                         "shape": "diamond"
@@ -91796,7 +91796,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 295,
+                        "x": 285,
                         "y": 190,
                         "size": 12,
                         "shape": "diamond"
@@ -91928,7 +91928,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 738,
+                        "x": 751,
                         "y": 98,
                         "size": 12,
                         "shape": "diamond"
@@ -92625,7 +92625,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 246,
+                        "x": 253,
                         "y": 182,
                         "size": 12,
                         "shape": "diamond"
@@ -92677,7 +92677,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 218,
+                        "x": 213,
                         "y": 301,
                         "size": 12,
                         "shape": "diamond"
@@ -92877,7 +92877,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 239,
+                        "x": 229,
                         "y": 289,
                         "size": 12,
                         "shape": "diamond"
@@ -92914,7 +92914,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 259,
+                        "x": 273,
                         "y": 155,
                         "size": 12,
                         "shape": "diamond"
@@ -92951,7 +92951,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 287,
+                        "x": 294,
                         "y": 211,
                         "size": 12,
                         "shape": "diamond"
@@ -92983,7 +92983,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 204,
+                        "x": 196,
                         "y": 188,
                         "size": 12,
                         "shape": "diamond"
@@ -93047,7 +93047,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 239,
+                        "x": 237,
                         "y": 206,
                         "size": 12,
                         "shape": "diamond"
@@ -93134,7 +93134,7 @@
                     {
                         "map": "wyrms_crossing",
                         "x": 214,
-                        "y": 131,
+                        "y": 117,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -93161,7 +93161,7 @@
                     {
                         "map": "wyrms_crossing",
                         "x": 269,
-                        "y": 186,
+                        "y": 174,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -93242,7 +93242,7 @@
                     {
                         "map": "wyrms_crossing",
                         "x": 292,
-                        "y": 129,
+                        "y": 128,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -93427,7 +93427,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 196,
+                        "x": 199,
                         "y": 159,
                         "size": 12,
                         "shape": "diamond"
@@ -93515,7 +93515,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 223,
+                        "x": 224,
                         "y": 185,
                         "size": 12,
                         "shape": "diamond"
@@ -93581,7 +93581,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 234,
+                        "x": 240,
                         "y": 158,
                         "size": 12,
                         "shape": "diamond"
@@ -93625,7 +93625,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 246,
+                        "x": 260,
                         "y": 140,
                         "size": 12,
                         "shape": "diamond"
@@ -93736,7 +93736,7 @@
                     {
                         "map": "wyrms_crossing",
                         "x": 291,
-                        "y": 393,
+                        "y": 399,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -93780,7 +93780,7 @@
                     {
                         "map": "wyrms_crossing",
                         "x": 301,
-                        "y": 151,
+                        "y": 156,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -93801,7 +93801,7 @@
                 "map_locations": [
                     {
                         "map": "wyrms_crossing",
-                        "x": 301,
+                        "x": 313,
                         "y": 192,
                         "size": 12,
                         "shape": "diamond"
@@ -93868,7 +93868,7 @@
                     {
                         "map": "wyrms_crossing",
                         "x": 324,
-                        "y": 182,
+                        "y": 184,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -97838,7 +97838,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_areas",
-                        "x": 237,
+                        "x": 242,
                         "y": 112,
                         "size": 12,
                         "shape": "diamond"
@@ -97884,7 +97884,7 @@
                     {
                         "map": "lower_city_areas",
                         "x": 240,
-                        "y": 235,
+                        "y": 242,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -97988,7 +97988,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_areas",
-                        "x": 266,
+                        "x": 272,
                         "y": 110,
                         "size": 12,
                         "shape": "diamond"
@@ -98043,7 +98043,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_areas",
-                        "x": 201,
+                        "x": 208,
                         "y": 165,
                         "size": 12,
                         "shape": "diamond"
@@ -98068,7 +98068,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_areas",
-                        "x": 201,
+                        "x": 208,
                         "y": 181,
                         "size": 12,
                         "shape": "diamond"
@@ -98358,7 +98358,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_areas",
-                        "x": 240,
+                        "x": 242,
                         "y": 110,
                         "size": 12,
                         "shape": "diamond"
@@ -98399,7 +98399,7 @@
                     {
                         "map": "lower_city_areas",
                         "x": 248,
-                        "y": 235,
+                        "y": 242,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -98429,7 +98429,7 @@
                     {
                         "map": "lower_city_areas",
                         "x": 265,
-                        "y": 110,
+                        "y": 104,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -99248,7 +99248,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 477,
+                        "x": 483,
                         "y": 221,
                         "size": 12,
                         "shape": "diamond"
@@ -99388,7 +99388,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 393,
+                        "x": 391,
                         "y": 296,
                         "size": 12,
                         "shape": "diamond"
@@ -99869,7 +99869,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 382,
-                        "y": 174,
+                        "y": 178,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -100039,7 +100039,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 502,
-                        "y": 160,
+                        "y": 167,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -100113,7 +100113,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 403,
+                        "x": 399,
                         "y": 191,
                         "size": 12,
                         "shape": "diamond"
@@ -100508,7 +100508,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 500,
+                        "x": 501,
                         "y": 117,
                         "size": 12,
                         "shape": "diamond"
@@ -100669,7 +100669,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 398,
-                        "y": 220,
+                        "y": 219,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -100809,7 +100809,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 375,
-                        "y": 294,
+                        "y": 289,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -101008,7 +101008,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 544,
+                        "x": 535,
                         "y": 253,
                         "size": 12,
                         "shape": "diamond"
@@ -101043,7 +101043,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 412,
+                        "x": 391,
                         "y": 307,
                         "size": 12,
                         "shape": "diamond"
@@ -101238,7 +101238,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 388,
+                        "x": 389,
                         "y": 152,
                         "size": 12,
                         "shape": "diamond"
@@ -101384,7 +101384,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 385,
-                        "y": 316,
+                        "y": 317,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -101509,7 +101509,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 433,
-                        "y": 167,
+                        "y": 179,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -101584,7 +101584,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 482,
-                        "y": 109,
+                        "y": 108,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -103634,7 +103634,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 402,
-                        "y": 171,
+                        "y": 181,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -103718,7 +103718,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 362,
+                        "x": 361,
                         "y": 171,
                         "size": 12,
                         "shape": "diamond"
@@ -104414,7 +104414,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 543,
-                        "y": 261,
+                        "y": 264,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -104573,7 +104573,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 402,
+                        "x": 399,
                         "y": 190,
                         "size": 12,
                         "shape": "diamond"
@@ -104789,7 +104789,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 415,
-                        "y": 234,
+                        "y": 238,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -104943,7 +104943,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 365,
+                        "x": 361,
                         "y": 163,
                         "size": 12,
                         "shape": "diamond"
@@ -104978,7 +104978,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 433,
+                        "x": 412,
                         "y": 211,
                         "size": 12,
                         "shape": "diamond"
@@ -105014,7 +105014,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 431,
-                        "y": 170,
+                        "y": 179,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -105114,7 +105114,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 367,
-                        "y": 407,
+                        "y": 399,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -105203,7 +105203,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 438,
+                        "x": 461,
                         "y": 231,
                         "size": 12,
                         "shape": "diamond"
@@ -105234,7 +105234,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 463,
-                        "y": 200,
+                        "y": 199,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -105263,7 +105263,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 467,
+                        "x": 473,
                         "y": 109,
                         "size": 12,
                         "shape": "diamond"
@@ -105289,7 +105289,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 383,
-                        "y": 316,
+                        "y": 317,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -105363,7 +105363,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 403,
+                        "x": 391,
                         "y": 290,
                         "size": 12,
                         "shape": "diamond"
@@ -105513,7 +105513,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 450,
+                        "x": 446,
                         "y": 186,
                         "size": 12,
                         "shape": "diamond"
@@ -105664,7 +105664,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 510,
-                        "y": 160,
+                        "y": 167,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -105738,7 +105738,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 559,
+                        "x": 582,
                         "y": 261,
                         "size": 12,
                         "shape": "diamond"
@@ -106630,7 +106630,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_areas",
-                        "x": 514,
+                        "x": 505,
                         "y": 474,
                         "size": 12,
                         "shape": "diamond"
@@ -106999,7 +106999,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 615,
-                        "y": 154,
+                        "y": 149,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -107381,7 +107381,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 613,
+                        "x": 610,
                         "y": 280,
                         "size": 12,
                         "shape": "diamond"
@@ -107464,7 +107464,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 573,
-                        "y": 280,
+                        "y": 285,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -107710,7 +107710,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 690,
-                        "y": 247,
+                        "y": 244,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -107792,7 +107792,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 650,
-                        "y": 247,
+                        "y": 244,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -108684,7 +108684,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 621,
+                        "x": 630,
                         "y": 167,
                         "size": 12,
                         "shape": "diamond"
@@ -108761,7 +108761,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 637,
+                        "x": 630,
                         "y": 254,
                         "size": 12,
                         "shape": "diamond"
@@ -108906,7 +108906,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 586,
-                        "y": 237,
+                        "y": 229,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -109164,7 +109164,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 600,
-                        "y": 176,
+                        "y": 168,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -109543,7 +109543,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 609,
-                        "y": 320,
+                        "y": 321,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -109864,7 +109864,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 591,
-                        "y": 256,
+                        "y": 257,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -110006,7 +110006,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 614,
+                        "x": 623,
                         "y": 139,
                         "size": 12,
                         "shape": "diamond"
@@ -110206,7 +110206,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 666,
-                        "y": 273,
+                        "y": 263,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -110320,7 +110320,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 572,
+                        "x": 562,
                         "y": 302,
                         "size": 12,
                         "shape": "diamond"
@@ -110386,7 +110386,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 634,
+                        "x": 638,
                         "y": 275,
                         "size": 12,
                         "shape": "diamond"
@@ -114274,7 +114274,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_areas",
-                        "x": 497,
+                        "x": 499,
                         "y": 520,
                         "size": 12,
                         "shape": "diamond"
@@ -114296,7 +114296,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_areas",
-                        "x": 512,
+                        "x": 524,
                         "y": 506,
                         "size": 12,
                         "shape": "diamond"
@@ -114319,7 +114319,7 @@
                     {
                         "map": "lower_city_areas",
                         "x": 526,
-                        "y": 484,
+                        "y": 490,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -114401,7 +114401,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 632,
-                        "y": 316,
+                        "y": 319,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -115174,7 +115174,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 581,
-                        "y": 236,
+                        "y": 229,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -115231,7 +115231,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 639,
-                        "y": 246,
+                        "y": 244,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -115439,7 +115439,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 585,
-                        "y": 268,
+                        "y": 266,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -115643,7 +115643,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 648,
+                        "x": 652,
                         "y": 303,
                         "size": 12,
                         "shape": "diamond"
@@ -115863,7 +115863,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 601,
-                        "y": 269,
+                        "y": 266,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -116021,7 +116021,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 554,
+                        "x": 563,
                         "y": 248,
                         "size": 12,
                         "shape": "diamond"
@@ -116044,7 +116044,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 581,
-                        "y": 170,
+                        "y": 168,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -116065,7 +116065,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 618,
+                        "x": 623,
                         "y": 137,
                         "size": 12,
                         "shape": "diamond"
@@ -118337,7 +118337,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 339,
-                        "y": 282,
+                        "y": 276,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -118396,7 +118396,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 324,
+                        "x": 331,
                         "y": 169,
                         "size": 12,
                         "shape": "diamond"
@@ -118551,7 +118551,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 318,
+                        "x": 341,
                         "y": 324,
                         "size": 12,
                         "shape": "diamond"
@@ -118671,7 +118671,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 303,
+                        "x": 313,
                         "y": 306,
                         "size": 12,
                         "shape": "diamond"
@@ -118706,7 +118706,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 277,
+                        "x": 273,
                         "y": 279,
                         "size": 12,
                         "shape": "diamond"
@@ -118896,7 +118896,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 290,
+                        "x": 294,
                         "y": 326,
                         "size": 12,
                         "shape": "diamond"
@@ -119256,7 +119256,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 336,
+                        "x": 341,
                         "y": 316,
                         "size": 12,
                         "shape": "diamond"
@@ -120072,7 +120072,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 318,
-                        "y": 177,
+                        "y": 179,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -120457,7 +120457,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 336,
-                        "y": 177,
+                        "y": 179,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -120567,7 +120567,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 309,
-                        "y": 348,
+                        "y": 350,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -120596,7 +120596,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 305,
+                        "x": 303,
                         "y": 168,
                         "size": 12,
                         "shape": "diamond"
@@ -120776,7 +120776,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_east",
-                        "x": 277,
+                        "x": 273,
                         "y": 280,
                         "size": 12,
                         "shape": "diamond"
@@ -120877,7 +120877,7 @@
                     {
                         "map": "lower_city_east",
                         "x": 302,
-                        "y": 306,
+                        "y": 293,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -121282,7 +121282,7 @@
                     {
                         "map": "lower_city_areas",
                         "x": 758,
-                        "y": 177,
+                        "y": 184,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -121356,7 +121356,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_areas",
-                        "x": 667,
+                        "x": 666,
                         "y": 133,
                         "size": 12,
                         "shape": "diamond"
@@ -121381,7 +121381,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_areas",
-                        "x": 667,
+                        "x": 663,
                         "y": 156,
                         "size": 12,
                         "shape": "diamond"
@@ -121431,7 +121431,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_areas",
-                        "x": 743,
+                        "x": 737,
                         "y": 116,
                         "size": 12,
                         "shape": "diamond"
@@ -121481,7 +121481,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_areas",
-                        "x": 761,
+                        "x": 755,
                         "y": 135,
                         "size": 12,
                         "shape": "diamond"
@@ -121507,7 +121507,7 @@
                     {
                         "map": "lower_city_areas",
                         "x": 762,
-                        "y": 154,
+                        "y": 156,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -125401,7 +125401,7 @@
                     {
                         "map": "lower_city_sewers",
                         "x": 484,
-                        "y": 152,
+                        "y": 158,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -125431,7 +125431,7 @@
                     {
                         "map": "lower_city_sewers",
                         "x": 476,
-                        "y": 83,
+                        "y": 87,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -125460,7 +125460,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_sewers",
-                        "x": 480,
+                        "x": 486,
                         "y": 105,
                         "size": 12,
                         "shape": "diamond"
@@ -125491,7 +125491,7 @@
                     {
                         "map": "lower_city_sewers",
                         "x": 505,
-                        "y": 136,
+                        "y": 140,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -125546,7 +125546,7 @@
                     {
                         "map": "lower_city_sewers",
                         "x": 484,
-                        "y": 132,
+                        "y": 130,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -125570,7 +125570,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_sewers",
-                        "x": 498,
+                        "x": 487,
                         "y": 106,
                         "size": 12,
                         "shape": "diamond"
@@ -125621,7 +125621,7 @@
                     {
                         "map": "lower_city_sewers",
                         "x": 523,
-                        "y": 167,
+                        "y": 171,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -125645,7 +125645,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_sewers",
-                        "x": 551,
+                        "x": 553,
                         "y": 126,
                         "size": 12,
                         "shape": "diamond"
@@ -125690,7 +125690,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_sewers",
-                        "x": 506,
+                        "x": 515,
                         "y": 94,
                         "size": 12,
                         "shape": "diamond"
@@ -125760,7 +125760,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_sewers",
-                        "x": 477,
+                        "x": 487,
                         "y": 105,
                         "size": 12,
                         "shape": "diamond"
@@ -125791,7 +125791,7 @@
                     {
                         "map": "lower_city_sewers",
                         "x": 482,
-                        "y": 136,
+                        "y": 130,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -125820,7 +125820,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_sewers",
-                        "x": 483,
+                        "x": 490,
                         "y": 76,
                         "size": 12,
                         "shape": "diamond"
@@ -125845,7 +125845,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_sewers",
-                        "x": 449,
+                        "x": 452,
                         "y": 143,
                         "size": 12,
                         "shape": "diamond"
@@ -125870,7 +125870,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_sewers",
-                        "x": 501,
+                        "x": 497,
                         "y": 129,
                         "size": 12,
                         "shape": "diamond"
@@ -125986,7 +125986,7 @@
                     {
                         "map": "lower_city_sewers",
                         "x": 887,
-                        "y": 215,
+                        "y": 218,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -126092,7 +126092,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_sewers",
-                        "x": 847,
+                        "x": 841,
                         "y": 215,
                         "size": 12,
                         "shape": "diamond"
@@ -126272,7 +126272,7 @@
                     {
                         "map": "lower_city_sewers",
                         "x": 879,
-                        "y": 192,
+                        "y": 190,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -126398,7 +126398,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_sewers",
-                        "x": 744,
+                        "x": 753,
                         "y": 149,
                         "size": 12,
                         "shape": "diamond"
@@ -126695,7 +126695,7 @@
                     {
                         "map": "lower_city_sewers",
                         "x": 866,
-                        "y": 193,
+                        "y": 195,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -126793,7 +126793,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_sewers",
-                        "x": 734,
+                        "x": 731,
                         "y": 131,
                         "size": 12,
                         "shape": "diamond"
@@ -126863,7 +126863,7 @@
                     {
                         "map": "lower_city_sewers",
                         "x": 802,
-                        "y": 123,
+                        "y": 117,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -126890,7 +126890,7 @@
                     {
                         "map": "lower_city_sewers",
                         "x": 780,
-                        "y": 148,
+                        "y": 150,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -126916,7 +126916,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_sewers",
-                        "x": 831,
+                        "x": 819,
                         "y": 186,
                         "size": 12,
                         "shape": "diamond"
@@ -126938,7 +126938,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_sewers",
-                        "x": 736,
+                        "x": 725,
                         "y": 162,
                         "size": 12,
                         "shape": "diamond"
@@ -127073,7 +127073,7 @@
                     {
                         "map": "lower_city_sewers",
                         "x": 856,
-                        "y": 209,
+                        "y": 201,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -127140,7 +127140,7 @@
                     {
                         "map": "lower_city_sewers",
                         "x": 904,
-                        "y": 192,
+                        "y": 193,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -127306,7 +127306,7 @@
                     {
                         "map": "lower_city_sewers",
                         "x": 738,
-                        "y": 144,
+                        "y": 140,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -127343,7 +127343,7 @@
                     {
                         "map": "lower_city_sewers",
                         "x": 807,
-                        "y": 142,
+                        "y": 145,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -127510,7 +127510,7 @@
                     {
                         "map": "lower_city_sewers",
                         "x": 742,
-                        "y": 164,
+                        "y": 168,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -127532,7 +127532,7 @@
                     {
                         "map": "lower_city_sewers",
                         "x": 776,
-                        "y": 142,
+                        "y": 150,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -127576,7 +127576,7 @@
                     {
                         "map": "lower_city_sewers",
                         "x": 877,
-                        "y": 195,
+                        "y": 190,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -127688,7 +127688,7 @@
                     {
                         "map": "lower_city_sewers",
                         "x": 837,
-                        "y": 80,
+                        "y": 77,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -128218,7 +128218,7 @@
                     {
                         "map": "lower_city_sewers",
                         "x": 218,
-                        "y": 197,
+                        "y": 198,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -128267,7 +128267,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_sewers",
-                        "x": 198,
+                        "x": 204,
                         "y": 204,
                         "size": 12,
                         "shape": "diamond"
@@ -128307,7 +128307,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_sewers",
-                        "x": 135,
+                        "x": 145,
                         "y": 162,
                         "size": 12,
                         "shape": "diamond"
@@ -128463,7 +128463,7 @@
                     {
                         "map": "lower_city_sewers",
                         "x": 166,
-                        "y": 138,
+                        "y": 150,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -128492,7 +128492,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_sewers",
-                        "x": 171,
+                        "x": 170,
                         "y": 248,
                         "size": 12,
                         "shape": "diamond"
@@ -128577,7 +128577,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_sewers",
-                        "x": 148,
+                        "x": 146,
                         "y": 167,
                         "size": 12,
                         "shape": "diamond"
@@ -128603,7 +128603,7 @@
                     {
                         "map": "lower_city_sewers",
                         "x": 181,
-                        "y": 226,
+                        "y": 224,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -128628,7 +128628,7 @@
                     {
                         "map": "lower_city_sewers",
                         "x": 190,
-                        "y": 162,
+                        "y": 166,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -129177,7 +129177,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_sewers",
-                        "x": 126,
+                        "x": 117,
                         "y": 164,
                         "size": 12,
                         "shape": "diamond"
@@ -129203,7 +129203,7 @@
                     {
                         "map": "lower_city_sewers",
                         "x": 156,
-                        "y": 221,
+                        "y": 210,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -129227,7 +129227,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_sewers",
-                        "x": 174,
+                        "x": 179,
                         "y": 129,
                         "size": 12,
                         "shape": "diamond"
@@ -129252,7 +129252,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_sewers",
-                        "x": 214,
+                        "x": 203,
                         "y": 181,
                         "size": 12,
                         "shape": "diamond"
@@ -129278,7 +129278,7 @@
                     {
                         "map": "lower_city_sewers",
                         "x": 215,
-                        "y": 207,
+                        "y": 199,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -129477,7 +129477,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_sewers",
-                        "x": 536,
+                        "x": 538,
                         "y": 379,
                         "size": 12,
                         "shape": "diamond"
@@ -129602,7 +129602,7 @@
                 "map_locations": [
                     {
                         "map": "lower_city_sewers",
-                        "x": 838,
+                        "x": 843,
                         "y": 82,
                         "size": 12,
                         "shape": "diamond"
@@ -131349,7 +131349,7 @@
                 "map_locations": [
                     {
                         "map": "elfsong_basement",
-                        "x": 314,
+                        "x": 305,
                         "y": 357,
                         "size": 12,
                         "shape": "diamond"
@@ -131372,7 +131372,7 @@
                     {
                         "map": "elfsong_basement",
                         "x": 315,
-                        "y": 309,
+                        "y": 300,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -131597,7 +131597,7 @@
                     {
                         "map": "elfsong_basement",
                         "x": 322,
-                        "y": 239,
+                        "y": 248,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -132876,7 +132876,7 @@
                     {
                         "map": "house_of_hope",
                         "x": 508,
-                        "y": 308,
+                        "y": 313,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -132929,7 +132929,7 @@
                 "map_locations": [
                     {
                         "map": "house_of_hope",
-                        "x": 419,
+                        "x": 429,
                         "y": 346,
                         "size": 12,
                         "shape": "diamond"
@@ -132956,7 +132956,7 @@
                 "map_locations": [
                     {
                         "map": "house_of_hope",
-                        "x": 502,
+                        "x": 507,
                         "y": 210,
                         "size": 12,
                         "shape": "diamond"
@@ -133001,7 +133001,7 @@
                     {
                         "map": "house_of_hope",
                         "x": 476,
-                        "y": 399,
+                        "y": 392,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -133023,7 +133023,7 @@
                     {
                         "map": "house_of_hope",
                         "x": 476,
-                        "y": 416,
+                        "y": 437,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -133045,7 +133045,7 @@
                     {
                         "map": "house_of_hope",
                         "x": 527,
-                        "y": 399,
+                        "y": 376,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -133067,7 +133067,7 @@
                     {
                         "map": "house_of_hope",
                         "x": 527,
-                        "y": 416,
+                        "y": 424,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -133164,7 +133164,7 @@
                 "map_locations": [
                     {
                         "map": "house_of_hope",
-                        "x": 465,
+                        "x": 463,
                         "y": 229,
                         "size": 12,
                         "shape": "diamond"
@@ -133218,7 +133218,7 @@
                 "map_locations": [
                     {
                         "map": "house_of_hope",
-                        "x": 539,
+                        "x": 534,
                         "y": 228,
                         "size": 12,
                         "shape": "diamond"
@@ -133351,7 +133351,7 @@
                     {
                         "map": "house_of_hope",
                         "x": 410,
-                        "y": 328,
+                        "y": 336,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -133372,7 +133372,7 @@
                 "map_locations": [
                     {
                         "map": "house_of_hope",
-                        "x": 410,
+                        "x": 409,
                         "y": 291,
                         "size": 12,
                         "shape": "diamond"
@@ -133394,7 +133394,7 @@
                 "map_locations": [
                     {
                         "map": "house_of_hope",
-                        "x": 428,
+                        "x": 429,
                         "y": 351,
                         "size": 12,
                         "shape": "diamond"
@@ -133482,7 +133482,7 @@
                 "map_locations": [
                     {
                         "map": "house_of_hope",
-                        "x": 485,
+                        "x": 479,
                         "y": 202,
                         "size": 12,
                         "shape": "diamond"
@@ -133526,7 +133526,7 @@
                 "map_locations": [
                     {
                         "map": "house_of_hope",
-                        "x": 518,
+                        "x": 512,
                         "y": 201,
                         "size": 12,
                         "shape": "diamond"
@@ -133592,7 +133592,7 @@
                 "map_locations": [
                     {
                         "map": "house_of_hope",
-                        "x": 566,
+                        "x": 569,
                         "y": 293,
                         "size": 12,
                         "shape": "diamond"
@@ -133614,7 +133614,7 @@
                 "map_locations": [
                     {
                         "map": "house_of_hope",
-                        "x": 566,
+                        "x": 565,
                         "y": 327,
                         "size": 12,
                         "shape": "diamond"
@@ -133636,7 +133636,7 @@
                 "map_locations": [
                     {
                         "map": "house_of_hope",
-                        "x": 567,
+                        "x": 565,
                         "y": 348,
                         "size": 12,
                         "shape": "diamond"
@@ -134284,7 +134284,7 @@
                 "map_locations": [
                     {
                         "map": "sorcerous_sundries",
-                        "x": 492,
+                        "x": 493,
                         "y": 211,
                         "size": 12,
                         "shape": "diamond"
@@ -136244,7 +136244,7 @@
                     {
                         "map": "cazador",
                         "x": 229,
-                        "y": 218,
+                        "y": 214,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -136467,7 +136467,7 @@
                 "map_locations": [
                     {
                         "map": "cazador",
-                        "x": 102,
+                        "x": 109,
                         "y": 268,
                         "size": 12,
                         "shape": "diamond"
@@ -136494,7 +136494,7 @@
                 "map_locations": [
                     {
                         "map": "cazador",
-                        "x": 202,
+                        "x": 204,
                         "y": 202,
                         "size": 12,
                         "shape": "diamond"
@@ -136680,7 +136680,7 @@
                 "map_locations": [
                     {
                         "map": "cazador",
-                        "x": 137,
+                        "x": 145,
                         "y": 321,
                         "size": 12,
                         "shape": "diamond"
@@ -136702,7 +136702,7 @@
                 "map_locations": [
                     {
                         "map": "cazador",
-                        "x": 141,
+                        "x": 150,
                         "y": 276,
                         "size": 12,
                         "shape": "diamond"
@@ -136768,7 +136768,7 @@
                 "map_locations": [
                     {
                         "map": "cazador",
-                        "x": 213,
+                        "x": 206,
                         "y": 256,
                         "size": 12,
                         "shape": "diamond"
@@ -137801,7 +137801,7 @@
                 "map_locations": [
                     {
                         "map": "cazador",
-                        "x": 174,
+                        "x": 176,
                         "y": 249,
                         "size": 12,
                         "shape": "diamond"
@@ -138012,7 +138012,7 @@
                 "map_locations": [
                     {
                         "map": "cazador",
-                        "x": 115,
+                        "x": 106,
                         "y": 219,
                         "size": 12,
                         "shape": "diamond"
@@ -138057,7 +138057,7 @@
                     {
                         "map": "cazador",
                         "x": 130,
-                        "y": 327,
+                        "y": 334,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -138079,7 +138079,7 @@
                     {
                         "map": "cazador",
                         "x": 135,
-                        "y": 248,
+                        "y": 249,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -138122,7 +138122,7 @@
                 "map_locations": [
                     {
                         "map": "cazador",
-                        "x": 151,
+                        "x": 176,
                         "y": 248,
                         "size": 12,
                         "shape": "diamond"
@@ -138167,7 +138167,7 @@
                     {
                         "map": "cazador",
                         "x": 191,
-                        "y": 218,
+                        "y": 217,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -138189,7 +138189,7 @@
                     {
                         "map": "cazador",
                         "x": 197,
-                        "y": 297,
+                        "y": 301,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -138211,7 +138211,7 @@
                     {
                         "map": "cazador",
                         "x": 224,
-                        "y": 273,
+                        "y": 276,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -138232,7 +138232,7 @@
                 "map_locations": [
                     {
                         "map": "cazador",
-                        "x": 231,
+                        "x": 234,
                         "y": 257,
                         "size": 12,
                         "shape": "diamond"
@@ -144819,7 +144819,7 @@
                     {
                         "map": "endgame",
                         "x": 51,
-                        "y": 297,
+                        "y": 288,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -145010,7 +145010,7 @@
                 "map_locations": [
                     {
                         "map": "endgame",
-                        "x": 124,
+                        "x": 136,
                         "y": 268,
                         "size": 12,
                         "shape": "diamond"
@@ -145671,7 +145671,7 @@
                     {
                         "map": "endgame",
                         "x": 49,
-                        "y": 303,
+                        "y": 316,
                         "size": 12,
                         "shape": "diamond"
                     }

@@ -154,6 +154,22 @@ def _free_pixel(x: int, y: int, used: set, w: int, h: int) -> tuple[int, int]:
     raise RuntimeError("no free pixel on map")
 
 
+def _clear_pixel(x: int, y: int, used: set, w: int, h: int,
+                 kills: list[tuple[int, int]], reach: int) -> tuple[int, int]:
+    """Like _free_pixel, but the pin's centre also stays at least `reach` px
+    (on either axis) from every kill pin, so a kill pin drawn over it can't
+    hide it. Neither tracker lets a pack order pins by status."""
+    near = [k for k in kills if abs(k[0] - x) < 6 * reach and abs(k[1] - y) < 6 * reach]
+    for d in range(0, max(w, h)):
+        for dx, dy in ((d, 0), (-d, 0), (0, d), (0, -d)):
+            c = (x + dx, y + dy)
+            if (1 <= c[0] <= w - 2 and 1 <= c[1] <= h - 2 and c not in used
+                    and not any(abs(c[0] - kx) < reach and abs(c[1] - ky) < reach
+                                for kx, ky in near)):
+                return c
+    raise RuntimeError("no free pixel on map")
+
+
 def _panel_slots(n: int, quests: int, dims, pin: int, quest_slot_pos) -> list[tuple[int, int]]:
     """Pixel slots for n unmapped-container pins in the map's bottom panel,
     starting on the row after the quest pins. The quest grid's spacing is
@@ -194,13 +210,15 @@ def build_container_children(
     used_xy: dict[str, set],
     sanitize,
     extra_zones: dict[str, list[dict]] | None = None,
+    kill_xy: dict[str, list[tuple[int, int]]] | None = None,
 ) -> tuple[dict[str, list[dict]], list[tuple[int, str, str, str]], dict]:
     """Return ({tab: [location child, ...]}, [(ap_id, tab, child_name, section_name)], stats).
 
     `rule_for(logic_slug, own_tab_slug)` gives a pin's access_rule string (or
     None); a row's own tab is its "rule_tab" (it differs from `tab` on an
     Interiors tab). `used_xy[map]` holds pixel coords already taken on each
-    map (kills, quests) and is updated in place.
+    map (kills, quests) and is updated in place. `kill_xy[map]` lists the
+    kill pins a container pin on the map must not sit under.
 
     A zone may carry "_map": it is drawn on another map than the tab's own (a
     sub-tab map, see generate_pack.SUB_MAPS). Pins in it go on
@@ -262,7 +280,14 @@ def build_container_children(
             used = used_xy.setdefault(mp, set())
             x = max(1, min(w - 2, x))
             y = max(1, min(h - 2, y))
-            x, y = _free_pixel(x, y, used, w, h)   # UT keys pins by exact pixel
+            size = max(6, int(round(map_size_for(mp) * PIN_FRAC)))
+            kills = (kill_xy or {}).get(mp)
+            if kills and not in_panel:
+                # Clear of the kill pin: at most the diamond's tip touches it.
+                reach = int(math.ceil(map_size_for(mp) / 2 + size / 2))
+                x, y = _clear_pixel(x, y, used, w, h, kills, reach)
+            else:
+                x, y = _free_pixel(x, y, used, w, h)   # UT keys pins by exact pixel
             used.add((x, y))
             prefixes = [m["prefix"] for m in members]
             prefix = max(sorted(set(prefixes)), key=prefixes.count)
@@ -280,7 +305,6 @@ def build_container_children(
                     "chest_opened_img": f"images/items/{ICON}_opened.png",
                 })
                 id_map.append((m["id"], tab, name, sname))
-            size = max(6, int(round(map_size_for(mp) * PIN_FRAC)))
             child = {
                 "name": name,
                 "sections": sections,
