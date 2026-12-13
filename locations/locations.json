@@ -14734,8 +14734,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 278,
-                        "y": 245
+                        "x": 299,
+                        "y": 252
                     }
                 ]
             },
@@ -14752,8 +14752,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 256,
-                        "y": 213
+                        "x": 273,
+                        "y": 219
                     }
                 ]
             },
@@ -14770,8 +14770,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 307,
-                        "y": 226
+                        "x": 322,
+                        "y": 229
                     }
                 ]
             },
@@ -14788,8 +14788,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 249,
-                        "y": 242
+                        "x": 271,
+                        "y": 248
                     }
                 ]
             },
@@ -14806,8 +14806,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 271,
-                        "y": 179
+                        "x": 283,
+                        "y": 173
                     }
                 ]
             },
@@ -14824,8 +14824,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 308,
-                        "y": 192
+                        "x": 323,
+                        "y": 200
                     }
                 ]
             },
@@ -14842,8 +14842,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 232,
-                        "y": 314
+                        "x": 246,
+                        "y": 316
                     }
                 ]
             },
@@ -14860,8 +14860,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 254,
-                        "y": 334
+                        "x": 273,
+                        "y": 328
                     }
                 ]
             },
@@ -14878,8 +14878,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 223,
-                        "y": 342
+                        "x": 241,
+                        "y": 345
                     }
                 ]
             },
@@ -14896,8 +14896,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 282,
-                        "y": 341
+                        "x": 301,
+                        "y": 334
                     }
                 ]
             },
@@ -14914,8 +14914,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 236,
-                        "y": 269
+                        "x": 252,
+                        "y": 270
                     }
                 ]
             },
@@ -14932,8 +14932,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 198,
-                        "y": 313
+                        "x": 209,
+                        "y": 309
                     }
                 ]
             },
@@ -14950,8 +14950,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 216,
-                        "y": 290
+                        "x": 232,
+                        "y": 291
                     }
                 ]
             },
@@ -14968,8 +14968,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 252,
-                        "y": 293
+                        "x": 266,
+                        "y": 295
                     }
                 ]
             },
@@ -14986,8 +14986,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 274,
-                        "y": 313
+                        "x": 293,
+                        "y": 306
                     }
                 ]
             },
@@ -15004,8 +15004,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 227,
-                        "y": 213
+                        "x": 244,
+                        "y": 220
                     }
                 ]
             },
@@ -15022,8 +15022,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 284,
-                        "y": 208
+                        "x": 294,
+                        "y": 200
                     }
                 ]
             },
@@ -15040,8 +15040,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 404,
-                        "y": 287
+                        "x": 411,
+                        "y": 288
                     }
                 ]
             },
@@ -15058,7 +15058,7 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 375,
+                        "x": 382,
                         "y": 254
                     }
                 ]
@@ -15076,7 +15076,7 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 375,
+                        "x": 382,
                         "y": 283
                     }
                 ]
@@ -15101,8 +15101,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 40,
-                        "y": 310,
+                        "x": 72,
+                        "y": 307,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -15131,8 +15131,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 59,
-                        "y": 289,
+                        "x": 90,
+                        "y": 287,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -15156,8 +15156,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 33,
-                        "y": 387,
+                        "x": 65,
+                        "y": 378,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -15181,8 +15181,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 21,
-                        "y": 394,
+                        "x": 54,
+                        "y": 385,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -15206,7 +15206,7 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 24,
+                        "x": 57,
                         "y": 273,
                         "size": 12,
                         "shape": "diamond"
@@ -15231,8 +15231,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 39,
-                        "y": 310,
+                        "x": 71,
+                        "y": 307,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -15256,8 +15256,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 124,
-                        "y": 305,
+                        "x": 150,
+                        "y": 302,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -15270,17 +15270,17 @@
                 "name": "Toll House — Clutter #1",
                 "sections": [
                     {
-                        "name": "Toll House: Burlap Sack 15 (-119, 621)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
                         "name": "Toll House: Burlap Sack 16 (-120, 624)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
                         "name": "Toll House: Burlap Sack 18 (-121, 624)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Toll House: Burlap Sack 21 (-129, 615)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
@@ -15320,6 +15320,11 @@
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
+                        "name": "Toll House: Damaged Vase 5 (-128, 629)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
                         "name": "Toll House: Open Crate 11 (-122, 624)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
@@ -15335,12 +15340,22 @@
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
+                        "name": "Toll House: Vase 32 (-129, 629)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
                         "name": "Toll House: Wicker Basket 15 (-128, 624)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
                         "name": "Toll House: Wooden Barrel 14 (-129, 615)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Toll House: Wooden Crate 31 (-130, 614)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
@@ -15376,8 +15391,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 82,
-                        "y": 192,
+                        "x": 112,
+                        "y": 197,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -15388,6 +15403,11 @@
                 "sections": [
                     {
                         "name": "Toll House: Burlap Sack 14 (-118, 620)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Toll House: Burlap Sack 15 (-119, 621)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
@@ -15472,12 +15492,22 @@
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
+                        "name": "Toll House: Wooden Crate 41 (-111, 628)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
                         "name": "Toll House: Wooden Trunk 13 (-114, 613)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
                         "name": "Toll House: Wooden Trunk 18 (-112, 627)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Toll House: Wooden Trunk 19 (-111, 629)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     }
@@ -15488,8 +15518,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 42,
-                        "y": 192,
+                        "x": 72,
+                        "y": 197,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -15584,6 +15614,11 @@
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
+                        "name": "Waukeen's Rest: Wooden Trunk 7 (95, 561)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
                         "name": "Waukeen's Rest: Wooden Trunk 8 (98, 553)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
@@ -15600,8 +15635,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 397,
-                        "y": 288,
+                        "x": 404,
+                        "y": 287,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -15712,8 +15747,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 357,
-                        "y": 288,
+                        "x": 364,
+                        "y": 287,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -15739,6 +15774,11 @@
                     },
                     {
                         "name": "Waukeen's Rest: Burlap Sack 24 (-54, 615)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Waukeen's Rest: Burlap Sack 33 (-51, 615)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
@@ -15814,8 +15854,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 178,
-                        "y": 191,
+                        "x": 202,
+                        "y": 198,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -15836,11 +15876,6 @@
                     },
                     {
                         "name": "Waukeen's Rest: Burlap Sack 23 (-44, 621)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Waukeen's Rest: Burlap Sack 33 (-51, 615)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
@@ -15871,6 +15906,16 @@
                     },
                     {
                         "name": "Waukeen's Rest: Shelf 3 (-43, 621)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Waukeen's Rest: Shelves 2 (-46, 613)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Waukeen's Rest: Vase 9 (-49, 612)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
@@ -15911,8 +15956,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 138,
-                        "y": 191,
+                        "x": 162,
+                        "y": 198,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -15922,114 +15967,12 @@
                 "name": "Waukeen's Rest — Clutter #5",
                 "sections": [
                     {
-                        "name": "Waukeen's Rest: Burlap Sack 11 (-37, 594)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Waukeen's Rest: Open Crate 6 (-43, 603)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Waukeen's Rest: Shelves 2 (-46, 613)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Waukeen's Rest: Vase 12 (-52, 602)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Waukeen's Rest: Vase 6 (-44, 607)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Waukeen's Rest: Vase 7 (-49, 608)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Waukeen's Rest: Vase 8 (-44, 612)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Waukeen's Rest: Vase 9 (-49, 612)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Waukeen's Rest: Wooden Barrel 21 (-44, 614)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Waukeen's Rest: Wooden Crate 1 (-44, 601)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Waukeen's Rest: Wooden Crate 2 (-45, 601)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Waukeen's Rest: Wooden Crate 3 (-46, 601)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Waukeen's Rest: Wooden Crate 33 (-38, 599)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Waukeen's Rest: Wooden Crate 35 (-39, 598)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Waukeen's Rest: Wooden Crate 36 (-38, 598)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Waukeen's Rest: Wooden Crate 37 (-39, 599)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Waukeen's Rest: Wooden Crate 4 (-44, 601)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Waukeen's Rest: Wooden Crate 5 (-46, 601)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "waukeen",
-                        "x": 167,
-                        "y": 215,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Waukeen's Rest — Clutter #6",
-                "sections": [
-                    {
                         "name": "Waukeen's Rest: Burlap Sack 15 (36, 645)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Waukeen's Rest: Burlap Sack 19 (36, 646)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
@@ -16107,6 +16050,11 @@
                         "name": "Waukeen's Rest: Wooden Barrel 4 (35, 643)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Waukeen's Rest: Wooden Barrel 5 (38, 643)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
                     }
                 ],
                 "visibility_rules": [
@@ -16115,78 +16063,98 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 270,
-                        "y": 168,
+                        "x": 286,
+                        "y": 175,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Toll House — Clutter #3",
+                "name": "Waukeen's Rest — Clutter #6",
                 "sections": [
                     {
-                        "name": "Toll House: Burlap Sack 21 (-129, 615)",
+                        "name": "Waukeen's Rest: Burlap Sack 11 (-37, 594)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Toll House: Burlap Sack 23 (-132, 616)",
+                        "name": "Waukeen's Rest: Burlap Sacks 10 (-37, 593)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Toll House: Damaged Vase 5 (-128, 629)",
+                        "name": "Waukeen's Rest: Open Crate 6 (-43, 603)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Toll House: Vase 31 (-134, 619)",
+                        "name": "Waukeen's Rest: Vase 12 (-52, 602)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Toll House: Vase 32 (-129, 629)",
+                        "name": "Waukeen's Rest: Vase 6 (-44, 607)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Toll House: Vase 33 (-134, 618)",
+                        "name": "Waukeen's Rest: Vase 7 (-49, 608)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Toll House: Wooden Barrel 13 (-131, 615)",
+                        "name": "Waukeen's Rest: Vase 8 (-44, 612)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Toll House: Wooden Crate 31 (-130, 614)",
+                        "name": "Waukeen's Rest: Wooden Barrel 21 (-44, 614)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Toll House: Wooden Crate 34 (-132, 627)",
+                        "name": "Waukeen's Rest: Wooden Crate 1 (-44, 601)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Toll House: Wooden Crate 38 (-134, 620)",
+                        "name": "Waukeen's Rest: Wooden Crate 2 (-45, 601)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Toll House: Wooden Crate 39 (-131, 615)",
+                        "name": "Waukeen's Rest: Wooden Crate 3 (-46, 601)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Toll House: Wooden Trunk 14 (-130, 629)",
+                        "name": "Waukeen's Rest: Wooden Crate 33 (-38, 599)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Toll House: Wooden Trunk 15 (-134, 617)",
+                        "name": "Waukeen's Rest: Wooden Crate 35 (-39, 598)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Waukeen's Rest: Wooden Crate 36 (-38, 598)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Waukeen's Rest: Wooden Crate 37 (-39, 599)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Waukeen's Rest: Wooden Crate 4 (-44, 601)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Waukeen's Rest: Wooden Crate 5 (-46, 601)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     }
@@ -16197,8 +16165,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 45,
-                        "y": 192,
+                        "x": 191,
+                        "y": 222,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -16279,15 +16247,15 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 95,
-                        "y": 178,
+                        "x": 123,
+                        "y": 185,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Toll House — Clutter #4",
+                "name": "Toll House — Clutter #3",
                 "sections": [
                     {
                         "name": "Toll House: Vase 14 (-667, -406)",
@@ -16359,7 +16327,7 @@
                 ]
             },
             {
-                "name": "Toll House — Clutter #5",
+                "name": "Toll House — Clutter #4",
                 "sections": [
                     {
                         "name": "Toll House: Burlap Sack 1 (-653, -422)",
@@ -16431,55 +16399,50 @@
                 ]
             },
             {
-                "name": "Waukeen's Rest — Clutter #8",
+                "name": "Toll House — Clutter #5",
                 "sections": [
                     {
-                        "name": "Waukeen's Rest: Burlap Sack 5 (114, 563)",
+                        "name": "Toll House: Burlap Sack 23 (-132, 616)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Waukeen's Rest: Burlap Sack 8 (114, 564)",
+                        "name": "Toll House: Vase 31 (-134, 619)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Waukeen's Rest: Burlap Sacks 11 (114, 565)",
+                        "name": "Toll House: Vase 33 (-134, 618)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Waukeen's Rest: Wicker Basket 3 (113, 570)",
+                        "name": "Toll House: Wooden Barrel 13 (-131, 615)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Waukeen's Rest: Wooden Barrel 34 (105, 566)",
+                        "name": "Toll House: Wooden Crate 34 (-132, 627)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Waukeen's Rest: Wooden Barrel 40 (99, 565)",
+                        "name": "Toll House: Wooden Crate 38 (-134, 620)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Waukeen's Rest: Wooden Barrel 41 (99, 566)",
+                        "name": "Toll House: Wooden Crate 39 (-131, 615)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Waukeen's Rest: Wooden Crate 16 (105, 567)",
+                        "name": "Toll House: Wooden Trunk 14 (-130, 629)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Waukeen's Rest: Wooden Crate 26 (99, 567)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Waukeen's Rest: Wooden Trunk 7 (95, 561)",
+                        "name": "Toll House: Wooden Trunk 15 (-134, 617)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     }
@@ -16490,15 +16453,15 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 377,
-                        "y": 269,
+                        "x": 75,
+                        "y": 199,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Waukeen's Rest — Clutter #9",
+                "name": "Waukeen's Rest — Clutter #8",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Burlap Sack 20 (-86, 621)",
@@ -16552,8 +16515,70 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 120,
-                        "y": 178,
+                        "x": 146,
+                        "y": 185,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Waukeen's Rest — Clutter #9",
+                "sections": [
+                    {
+                        "name": "Waukeen's Rest: Burlap Sack 5 (114, 563)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Waukeen's Rest: Burlap Sack 8 (114, 564)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Waukeen's Rest: Burlap Sacks 11 (114, 565)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Waukeen's Rest: Wicker Basket 3 (113, 570)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Waukeen's Rest: Wooden Barrel 34 (105, 566)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Waukeen's Rest: Wooden Barrel 40 (99, 565)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Waukeen's Rest: Wooden Barrel 41 (99, 566)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Waukeen's Rest: Wooden Crate 16 (105, 567)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Waukeen's Rest: Wooden Crate 26 (99, 567)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "waukeen",
+                        "x": 385,
+                        "y": 269,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -16728,8 +16753,60 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 109,
-                        "y": 212,
+                        "x": 136,
+                        "y": 216,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Waukeen's Rest — Clutter #11",
+                "sections": [
+                    {
+                        "name": "Waukeen's Rest: Burlap Sack 30 (61, 619)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Waukeen's Rest: Burlap Sack 31 (64, 629)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Waukeen's Rest: Burlap Sacks 14 (60, 619)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Waukeen's Rest: Wooden Barrel 17 (59, 607)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Waukeen's Rest: Wooden Barrel 46 (64, 625)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Waukeen's Rest: Wooden Barrel 47 (59, 622)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Waukeen's Rest: Wooden Trunk 13 (64, 626)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "waukeen",
+                        "x": 327,
+                        "y": 197,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -16788,35 +16865,35 @@
                 ]
             },
             {
-                "name": "Waukeen's Rest — Clutter #11",
+                "name": "Waukeen's Rest — Clutter #12",
                 "sections": [
                     {
-                        "name": "Waukeen's Rest: Burlap Sack 30 (61, 619)",
+                        "name": "Waukeen's Rest: Open Crate 1 (-17, 517)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Waukeen's Rest: Burlap Sack 31 (64, 629)",
+                        "name": "Waukeen's Rest: Wooden Barrel 1 (-14, 508)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Waukeen's Rest: Burlap Sacks 14 (60, 619)",
+                        "name": "Waukeen's Rest: Wooden Barrel 2 (-19, 518)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Waukeen's Rest: Wooden Barrel 46 (64, 625)",
+                        "name": "Waukeen's Rest: Wooden Crate 10 (-7, 510)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Waukeen's Rest: Wooden Barrel 47 (59, 622)",
+                        "name": "Waukeen's Rest: Wooden Crate 6 (-3, 512)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Waukeen's Rest: Wooden Trunk 13 (64, 626)",
+                        "name": "Waukeen's Rest: Wooden Crate 7 (-18, 518)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     }
@@ -16827,8 +16904,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 316,
-                        "y": 188,
+                        "x": 230,
+                        "y": 336,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -16929,48 +17006,6 @@
                 ]
             },
             {
-                "name": "Waukeen's Rest — Clutter #12",
-                "sections": [
-                    {
-                        "name": "Waukeen's Rest: Open Crate 1 (-17, 517)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Waukeen's Rest: Wooden Barrel 1 (-14, 508)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Waukeen's Rest: Wooden Barrel 2 (-19, 518)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Waukeen's Rest: Wooden Crate 10 (-7, 510)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Waukeen's Rest: Wooden Crate 7 (-18, 518)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "waukeen",
-                        "x": 208,
-                        "y": 341,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
                 "name": "Waukeen's Rest — Clutter #13",
                 "sections": [
                     {
@@ -17005,8 +17040,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 240,
-                        "y": 172,
+                        "x": 257,
+                        "y": 179,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -17139,43 +17174,6 @@
                 ]
             },
             {
-                "name": "Waukeen's Rest — Clutter #14",
-                "sections": [
-                    {
-                        "name": "Waukeen's Rest: Burlap Sacks 10 (-37, 593)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Waukeen's Rest: Wooden Barrel 28 (-36, 585)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Waukeen's Rest: Wooden Barrel 29 (-36, 586)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Waukeen's Rest: Wooden Barrel 30 (-37, 586)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "waukeen",
-                        "x": 177,
-                        "y": 238,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
                 "name": "Toll House — Clutter #14",
                 "sections": [
                     {
@@ -17287,7 +17285,7 @@
                 ]
             },
             {
-                "name": "Waukeen's Rest — Clutter #15",
+                "name": "Waukeen's Rest — Clutter #14",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Wooden Barrel 25 (-116, 606)",
@@ -17311,15 +17309,15 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 69,
-                        "y": 222,
+                        "x": 99,
+                        "y": 225,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Waukeen's Rest — Clutter #16",
+                "name": "Waukeen's Rest — Clutter #15",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Wooden Crate 40 (-56, 586)",
@@ -17343,8 +17341,40 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 151,
-                        "y": 241,
+                        "x": 175,
+                        "y": 243,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Waukeen's Rest — Clutter #16",
+                "sections": [
+                    {
+                        "name": "Waukeen's Rest: Wooden Barrel 28 (-36, 585)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Waukeen's Rest: Wooden Barrel 29 (-36, 586)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Waukeen's Rest: Wooden Barrel 30 (-37, 586)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "waukeen",
+                        "x": 199,
+                        "y": 243,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -17375,8 +17405,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 247,
-                        "y": 323,
+                        "x": 263,
+                        "y": 319,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -17407,8 +17437,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 291,
-                        "y": 327,
+                        "x": 304,
+                        "y": 323,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -17416,38 +17446,6 @@
             },
             {
                 "name": "Waukeen's Rest — Clutter #19",
-                "sections": [
-                    {
-                        "name": "Waukeen's Rest: Wooden Barrel 17 (59, 607)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Waukeen's Rest: Wooden Barrel 3 (54, 598)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Waukeen's Rest: Wooden Crate 8 (54, 588)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "waukeen",
-                        "x": 307,
-                        "y": 224,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Waukeen's Rest — Clutter #20",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Vase 1 (63, 540)",
@@ -17471,8 +17469,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 316,
-                        "y": 305,
+                        "x": 328,
+                        "y": 303,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -17671,34 +17669,7 @@
                 ]
             },
             {
-                "name": "Toll House — Clutter #23",
-                "sections": [
-                    {
-                        "name": "Toll House: Wooden Crate 41 (-111, 628)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Toll House: Wooden Trunk 19 (-111, 629)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "waukeen",
-                        "x": 73,
-                        "y": 181,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Waukeen's Rest — Clutter #21",
+                "name": "Waukeen's Rest — Clutter #20",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Open Crate 8 (-59, 557)",
@@ -17717,15 +17688,15 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 147,
-                        "y": 280,
+                        "x": 171,
+                        "y": 279,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Waukeen's Rest — Clutter #22",
+                "name": "Waukeen's Rest — Clutter #21",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Burlap Sack 41 (-50, 547)",
@@ -17744,15 +17715,15 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 158,
-                        "y": 295,
+                        "x": 181,
+                        "y": 293,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Waukeen's Rest — Clutter #23",
+                "name": "Waukeen's Rest — Clutter #22",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Wooden Barrel 26 (-28, 529)",
@@ -17771,15 +17742,15 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 190,
-                        "y": 322,
+                        "x": 211,
+                        "y": 318,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Waukeen's Rest — Clutter #24",
+                "name": "Waukeen's Rest — Clutter #23",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Burlap Sack 12 (27, 624)",
@@ -17798,23 +17769,23 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 264,
-                        "y": 186,
+                        "x": 279,
+                        "y": 192,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Waukeen's Rest — Clutter #25",
+                "name": "Waukeen's Rest — Clutter #24",
                 "sections": [
                     {
-                        "name": "Waukeen's Rest: Burlap Sack 19 (36, 646)",
+                        "name": "Waukeen's Rest: Wooden Barrel 3 (54, 598)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Waukeen's Rest: Wooden Barrel 5 (38, 643)",
+                        "name": "Waukeen's Rest: Wooden Crate 8 (54, 588)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     }
@@ -17825,15 +17796,15 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 281,
-                        "y": 158,
+                        "x": 317,
+                        "y": 234,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Waukeen's Rest — Clutter #26",
+                "name": "Waukeen's Rest — Clutter #25",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Shelf 6 (57, 641)",
@@ -17852,15 +17823,15 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 309,
-                        "y": 164,
+                        "x": 321,
+                        "y": 172,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Waukeen's Rest — Clutter #27",
+                "name": "Waukeen's Rest — Clutter #26",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Burlap Sack 2 (92, 559)",
@@ -17879,15 +17850,15 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 356,
-                        "y": 282,
+                        "x": 365,
+                        "y": 281,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Waukeen's Rest — Clutter #28",
+                "name": "Waukeen's Rest — Clutter #27",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Wooden Crate 24 (116, 576)",
@@ -17906,15 +17877,15 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 389,
-                        "y": 252,
+                        "x": 395,
+                        "y": 253,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Toll House — Clutter #24",
+                "name": "Toll House — Clutter #23",
                 "sections": [
                     {
                         "name": "Toll House: Wicker Basket 2 (-679, -416)",
@@ -17941,7 +17912,7 @@
                 ]
             },
             {
-                "name": "Toll House — Clutter #25",
+                "name": "Toll House — Clutter #24",
                 "sections": [
                     {
                         "name": "Toll House: Wicker Basket 10 (-674, -407)",
@@ -17968,7 +17939,7 @@
                 ]
             },
             {
-                "name": "Toll House — Clutter #26",
+                "name": "Toll House — Clutter #25",
                 "sections": [
                     {
                         "name": "Toll House: Row of Books 1 (-657, -397)",
@@ -17995,7 +17966,7 @@
                 ]
             },
             {
-                "name": "Toll House — Clutter #27",
+                "name": "Toll House — Clutter #26",
                 "sections": [
                     {
                         "name": "Toll House: Open Crate 6 (-657, -404)",
@@ -18022,7 +17993,7 @@
                 ]
             },
             {
-                "name": "Toll House — Clutter #28",
+                "name": "Toll House — Clutter #27",
                 "sections": [
                     {
                         "name": "Toll House: Vase 5 (-652, -416)",
@@ -18049,7 +18020,7 @@
                 ]
             },
             {
-                "name": "Toll House — Clutter #29",
+                "name": "Toll House — Clutter #28",
                 "sections": [
                     {
                         "name": "Toll House: Wooden Trunk 12 (-652, -413)",
@@ -18076,7 +18047,7 @@
                 ]
             },
             {
-                "name": "Toll House — Clutter #30",
+                "name": "Toll House — Clutter #29",
                 "sections": [
                     {
                         "name": "Toll House: Wooden Barrel 7 (-652, -402)",
@@ -18103,7 +18074,7 @@
                 ]
             },
             {
-                "name": "Waukeen's Rest — Clutter #29",
+                "name": "Waukeen's Rest — Clutter #28",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Wooden Trunk 12 (-74, 619)",
@@ -18117,15 +18088,15 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 125,
-                        "y": 195,
+                        "x": 151,
+                        "y": 200,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Waukeen's Rest — Clutter #30",
+                "name": "Waukeen's Rest — Clutter #29",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Wicker Basket 5 (-68, 570)",
@@ -18139,15 +18110,15 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 133,
-                        "y": 262,
+                        "x": 158,
+                        "y": 263,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Waukeen's Rest — Clutter #31",
+                "name": "Waukeen's Rest — Clutter #30",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Wooden Crate 39 (-48, 574)",
@@ -18161,37 +18132,15 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 162,
-                        "y": 257,
+                        "x": 185,
+                        "y": 259,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Waukeen's Rest — Clutter #32",
-                "sections": [
-                    {
-                        "name": "Waukeen's Rest: Wooden Crate 6 (-3, 512)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "waukeen",
-                        "x": 224,
-                        "y": 343,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Waukeen's Rest — Clutter #33",
+                "name": "Waukeen's Rest — Clutter #31",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Wooden Crate 9 (21, 509)",
@@ -18205,15 +18154,15 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 258,
-                        "y": 348,
+                        "x": 274,
+                        "y": 343,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Waukeen's Rest — Clutter #34",
+                "name": "Waukeen's Rest — Clutter #32",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Wooden Crate 21 (29, 531)",
@@ -18227,15 +18176,15 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 269,
-                        "y": 318,
+                        "x": 284,
+                        "y": 314,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Waukeen's Rest — Clutter #35",
+                "name": "Waukeen's Rest — Clutter #33",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Wooden Crate 12 (46, 569)",
@@ -18249,15 +18198,15 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 293,
-                        "y": 264,
+                        "x": 306,
+                        "y": 265,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Waukeen's Rest — Clutter #36",
+                "name": "Waukeen's Rest — Clutter #34",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Burlap Sack 4 (76, 545)",
@@ -18271,15 +18220,15 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 335,
-                        "y": 298,
+                        "x": 345,
+                        "y": 296,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Toll House — Clutter #31",
+                "name": "Toll House — Clutter #30",
                 "sections": [
                     {
                         "name": "Toll House: Vase 29 (-676, -405)",
@@ -18301,7 +18250,7 @@
                 ]
             },
             {
-                "name": "Toll House — Clutter #32",
+                "name": "Toll House — Clutter #31",
                 "sections": [
                     {
                         "name": "Toll House: Wicker Basket 1 (-676, -417)",
@@ -18323,7 +18272,7 @@
                 ]
             },
             {
-                "name": "Toll House — Clutter #33",
+                "name": "Toll House — Clutter #32",
                 "sections": [
                     {
                         "name": "Toll House: Wooden Crate 14 (-673, -400)",
@@ -18345,7 +18294,7 @@
                 ]
             },
             {
-                "name": "Toll House — Clutter #34",
+                "name": "Toll House — Clutter #33",
                 "sections": [
                     {
                         "name": "Toll House: Wooden Crate 11 (-662, -398)",
@@ -18367,7 +18316,7 @@
                 ]
             },
             {
-                "name": "Toll House — Clutter #35",
+                "name": "Toll House — Clutter #34",
                 "sections": [
                     {
                         "name": "Toll House: Wooden Crate 25 (-660, -423)",
@@ -18389,7 +18338,7 @@
                 ]
             },
             {
-                "name": "Toll House — Clutter #36",
+                "name": "Toll House — Clutter #35",
                 "sections": [
                     {
                         "name": "Toll House: Damaged Vase 4 (-657, -406)",
@@ -18411,7 +18360,7 @@
                 ]
             },
             {
-                "name": "Toll House — Clutter #37",
+                "name": "Toll House — Clutter #36",
                 "sections": [
                     {
                         "name": "Toll House: Wooden Trunk 1 (-657, -416)",
@@ -18433,7 +18382,7 @@
                 ]
             },
             {
-                "name": "Toll House — Clutter #38",
+                "name": "Toll House — Clutter #37",
                 "sections": [
                     {
                         "name": "Toll House: Burlap Sack 13 (-654, -410)",
@@ -18455,7 +18404,7 @@
                 ]
             },
             {
-                "name": "Toll House — Clutter #39",
+                "name": "Toll House — Clutter #38",
                 "sections": [
                     {
                         "name": "Toll House: Wicker Basket 14 (-652, -421)",
@@ -18479,6 +18428,11 @@
             {
                 "name": "Waukeen's Rest — Chests & bags #1",
                 "sections": [
+                    {
+                        "name": "Waukeen's Rest: Buried Chest 3 (-97, 633)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
                     {
                         "name": "Waukeen's Rest: Cupboard 11 (-85, 623)",
                         "chest_unopened_img": "images/items/container_chest.png",
@@ -18516,8 +18470,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 115,
-                        "y": 180,
+                        "x": 138,
+                        "y": 186,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -18558,8 +18512,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 113,
-                        "y": 222,
+                        "x": 140,
+                        "y": 226,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -18567,6 +18521,43 @@
             },
             {
                 "name": "Waukeen's Rest — Chests & bags #3",
+                "sections": [
+                    {
+                        "name": "Waukeen's Rest: Cupboard 10 (-51, 632)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Waukeen's Rest: Cupboard 2 (-43, 622)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Waukeen's Rest: Shabby Wardrobe 2 (-56, 621)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Waukeen's Rest: Shabby Wardrobe 3 (-55, 615)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "waukeen",
+                        "x": 180,
+                        "y": 195,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Waukeen's Rest — Chests & bags #4",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Pile of Bones 3 (-4, 547)",
@@ -18595,15 +18586,15 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 224,
-                        "y": 295,
+                        "x": 243,
+                        "y": 294,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Waukeen's Rest — Chests & bags #4",
+                "name": "Waukeen's Rest — Chests & bags #5",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Buried Chest 2 (74, 548)",
@@ -18632,15 +18623,15 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 347,
-                        "y": 286,
+                        "x": 356,
+                        "y": 285,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Waukeen's Rest — Chests & bags #5",
+                "name": "Waukeen's Rest — Chests & bags #6",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Cupboard 1 (114, 553)",
@@ -18669,7 +18660,7 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 388,
+                        "x": 394,
                         "y": 277,
                         "size": 12,
                         "shape": "diamond"
@@ -18677,7 +18668,7 @@
                 ]
             },
             {
-                "name": "Waukeen's Rest — Chests & bags #6",
+                "name": "Waukeen's Rest — Chests & bags #7",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Charred Corpse 1 (-47, 601)",
@@ -18701,15 +18692,15 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 166,
-                        "y": 221,
+                        "x": 188,
+                        "y": 224,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Waukeen's Rest — Chests & bags #7",
+                "name": "Waukeen's Rest — Chests & bags #8",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Pile of Bones 2 (19, 527)",
@@ -18733,15 +18724,15 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 249,
-                        "y": 325,
+                        "x": 265,
+                        "y": 321,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Waukeen's Rest — Chests & bags #8",
+                "name": "Waukeen's Rest — Chests & bags #9",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Backpack 3 (26, 644)",
@@ -18765,35 +18756,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 269,
-                        "y": 159,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Waukeen's Rest — Chests & bags #9",
-                "sections": [
-                    {
-                        "name": "Waukeen's Rest: Shabby Wardrobe 2 (-56, 621)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Waukeen's Rest: Shabby Wardrobe 3 (-55, 615)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "waukeen",
-                        "x": 151,
-                        "y": 196,
+                        "x": 284,
+                        "y": 168,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -18819,8 +18783,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 214,
-                        "y": 362,
+                        "x": 233,
+                        "y": 356,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -18828,6 +18792,33 @@
             },
             {
                 "name": "Waukeen's Rest — Chests & bags #11",
+                "sections": [
+                    {
+                        "name": "Waukeen's Rest: Backpack 1 (55, 606)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Waukeen's Rest: Viscera 3 (43, 604)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "waukeen",
+                        "x": 311,
+                        "y": 218,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Waukeen's Rest — Chests & bags #12",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Pile of Bones 10 (99, 574)",
@@ -18846,8 +18837,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 366,
-                        "y": 255,
+                        "x": 374,
+                        "y": 256,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -18868,15 +18859,15 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 62,
-                        "y": 188,
+                        "x": 92,
+                        "y": 195,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Waukeen's Rest — Chests & bags #12",
+                "name": "Waukeen's Rest — Chests & bags #13",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Heavy Chest (-113, 544)",
@@ -18890,15 +18881,15 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 70,
-                        "y": 298,
+                        "x": 100,
+                        "y": 296,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Waukeen's Rest — Chests & bags #13",
+                "name": "Waukeen's Rest — Chests & bags #14",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Gilded Chest 1 (-103, 619)",
@@ -18912,30 +18903,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 85,
-                        "y": 194,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Waukeen's Rest — Chests & bags #14",
-                "sections": [
-                    {
-                        "name": "Waukeen's Rest: Buried Chest 3 (-97, 633)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "waukeen",
-                        "x": 93,
-                        "y": 174,
+                        "x": 113,
+                        "y": 200,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -18956,8 +18925,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 125,
-                        "y": 193,
+                        "x": 151,
+                        "y": 199,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -18965,94 +18934,6 @@
             },
             {
                 "name": "Waukeen's Rest — Chests & bags #16",
-                "sections": [
-                    {
-                        "name": "Waukeen's Rest: Cupboard 10 (-51, 632)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "waukeen",
-                        "x": 158,
-                        "y": 176,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Waukeen's Rest — Chests & bags #17",
-                "sections": [
-                    {
-                        "name": "Waukeen's Rest: Cupboard 2 (-43, 622)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "waukeen",
-                        "x": 168,
-                        "y": 190,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Waukeen's Rest — Chests & bags #18",
-                "sections": [
-                    {
-                        "name": "Waukeen's Rest: Viscera 3 (43, 604)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "waukeen",
-                        "x": 290,
-                        "y": 215,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Waukeen's Rest — Chests & bags #19",
-                "sections": [
-                    {
-                        "name": "Waukeen's Rest: Backpack 1 (55, 606)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "waukeen",
-                        "x": 306,
-                        "y": 213,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Waukeen's Rest — Chests & bags #20",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Skeleton 1 (58, 516)",
@@ -19066,15 +18947,15 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 310,
-                        "y": 339,
+                        "x": 322,
+                        "y": 334,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Waukeen's Rest — Chests & bags #21",
+                "name": "Waukeen's Rest — Chests & bags #17",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Buried Chest 1 (97, 608)",
@@ -19088,15 +18969,15 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 364,
-                        "y": 210,
+                        "x": 372,
+                        "y": 214,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Waukeen's Rest — Chests & bags #22",
+                "name": "Waukeen's Rest — Chests & bags #18",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Pile of Bones 7 (97, 562)",
@@ -19110,7 +18991,7 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 365,
+                        "x": 373,
                         "y": 274,
                         "size": 12,
                         "shape": "diamond"
@@ -19118,7 +18999,7 @@
                 ]
             },
             {
-                "name": "Waukeen's Rest — Chests & bags #23",
+                "name": "Waukeen's Rest — Chests & bags #19",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Pile of Bones 1 (103, 519)",
@@ -19132,15 +19013,15 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 373,
-                        "y": 334,
+                        "x": 381,
+                        "y": 330,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Waukeen's Rest — Chests & bags #24",
+                "name": "Waukeen's Rest — Chests & bags #20",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Backpack 2 (111, 500)",
@@ -19154,15 +19035,15 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 384,
-                        "y": 361,
+                        "x": 391,
+                        "y": 354,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Waukeen's Rest — Chests & bags #25",
+                "name": "Waukeen's Rest — Chests & bags #21",
                 "sections": [
                     {
                         "name": "Waukeen's Rest: Shabby Wardrobe 1 (115, 548)",
@@ -19176,8 +19057,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 390,
-                        "y": 293,
+                        "x": 396,
+                        "y": 292,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -19338,6 +19219,34 @@
                 ]
             },
             {
+                "name": "Locked: Mountain Pass — Mountain pass (Risen Road)",
+                "sections": [
+                    {
+                        "name": "Mountain pass (Risen Road)",
+                        "hosted_item": "gate_mountain_pass",
+                        "item_count": 0
+                    }
+                ],
+                "visibility_rules": [
+                    "block_entrances,show_locks"
+                ],
+                "access_rules": [
+                    "gate_mountain_pass"
+                ],
+                "map_locations": [
+                    {
+                        "map": "waukeen",
+                        "x": 15,
+                        "y": 302,
+                        "size": 14,
+                        "shape": "triangle",
+                        "force_invisibility_rules": [
+                            "gate_mountain_pass"
+                        ]
+                    }
+                ]
+            },
+            {
                 "name": "Locked: Zhentarim Basement — Zhentarim hideout hatch",
                 "sections": [
                     {
@@ -19355,8 +19264,8 @@
                 "map_locations": [
                     {
                         "map": "waukeen",
-                        "x": 52,
-                        "y": 196,
+                        "x": 83,
+                        "y": 202,
                         "size": 14,
                         "shape": "triangle",
                         "force_invisibility_rules": [
@@ -38553,8 +38462,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 236,
-                        "y": 427
+                        "x": 185,
+                        "y": 302
                     }
                 ]
             },
@@ -38571,8 +38480,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 205,
-                        "y": 376
+                        "x": 141,
+                        "y": 254
                     }
                 ]
             },
@@ -38589,8 +38498,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 185,
-                        "y": 355
+                        "x": 157,
+                        "y": 230
                     }
                 ]
             },
@@ -38607,8 +38516,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 170,
-                        "y": 421
+                        "x": 134,
+                        "y": 290
                     }
                 ]
             },
@@ -38625,8 +38534,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 221,
-                        "y": 402
+                        "x": 210,
+                        "y": 254
                     }
                 ]
             },
@@ -38643,8 +38552,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 205,
-                        "y": 427
+                        "x": 188,
+                        "y": 273
                     }
                 ]
             },
@@ -38661,8 +38570,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 191,
-                        "y": 401
+                        "x": 159,
+                        "y": 277
                     }
                 ]
             },
@@ -39110,9 +39019,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 226,
-                        "y": 228
+                        "map": "waukeen",
+                        "x": 72,
+                        "y": 298
                     }
                 ]
             },
@@ -39128,9 +39037,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 230,
-                        "y": 190
+                        "map": "waukeen",
+                        "x": 72,
+                        "y": 258
                     }
                 ]
             },
@@ -39146,9 +39055,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 205,
-                        "y": 207
+                        "map": "waukeen",
+                        "x": 50,
+                        "y": 279
                     }
                 ]
             },
@@ -39164,9 +39073,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 203,
-                        "y": 178
+                        "map": "waukeen",
+                        "x": 44,
+                        "y": 250
                     }
                 ]
             },
@@ -39207,16 +39116,6 @@
                         "name": "Rosymorn Monastery: Rotting Basket 2 (-73, -136)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Rosymorn Monastery: Wooden Barrel 12 (-74, -158)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Rosymorn Monastery: Wooden Barrel 13 (-75, -156)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
                     }
                 ],
                 "visibility_rules": [
@@ -39225,8 +39124,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 220,
-                        "y": 425,
+                        "x": 204,
+                        "y": 309,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -39268,6 +39167,33 @@
                 "name": "Rosymorn Monastery — Clutter #3",
                 "sections": [
                     {
+                        "name": "Rosymorn Monastery: Wooden Barrel 12 (-74, -158)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Rosymorn Monastery: Wooden Barrel 13 (-75, -156)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "monastery",
+                        "x": 200,
+                        "y": 340,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Rosymorn Monastery — Clutter #4",
+                "sections": [
+                    {
                         "name": "Rosymorn Monastery: Burlap Sack 4 (-67, -110)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
@@ -39284,15 +39210,15 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 224,
-                        "y": 399,
+                        "x": 210,
+                        "y": 265,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #4",
+                "name": "Rosymorn Monastery — Clutter #5",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Vase 11 (-49, -136)",
@@ -39311,15 +39237,15 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 241,
-                        "y": 420,
+                        "x": 245,
+                        "y": 305,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #5",
+                "name": "Rosymorn Monastery — Clutter #6",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wooden Crate 9 (-48, -178)",
@@ -39338,35 +39264,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 240,
-                        "y": 453,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Rosymorn Monastery — Clutter #6",
-                "sections": [
-                    {
-                        "name": "Rosymorn Monastery: Wooden Crate 10 (-3, 6)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Rosymorn Monastery: Wooden Crate 4 (12, -0)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "monastery",
-                        "x": 282,
-                        "y": 309,
+                        "x": 242,
+                        "y": 372,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -39387,8 +39286,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 192,
-                        "y": 385,
+                        "x": 148,
+                        "y": 237,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -39409,8 +39308,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 209,
-                        "y": 445,
+                        "x": 181,
+                        "y": 356,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -39431,8 +39330,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 259,
-                        "y": 324,
+                        "x": 280,
+                        "y": 115,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -39440,6 +39339,50 @@
             },
             {
                 "name": "Rosymorn Monastery — Clutter #10",
+                "sections": [
+                    {
+                        "name": "Rosymorn Monastery: Wooden Crate 10 (-3, 6)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "monastery",
+                        "x": 313,
+                        "y": 80,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Rosymorn Monastery — Clutter #11",
+                "sections": [
+                    {
+                        "name": "Rosymorn Monastery: Wooden Crate 4 (12, -0)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "monastery",
+                        "x": 338,
+                        "y": 91,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Rosymorn Monastery — Clutter #12",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wooden Trunk 4 (28, 38)",
@@ -39461,7 +39404,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #11",
+                "name": "Rosymorn Monastery — Clutter #13",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wooden Crate 6 (32, 37)",
@@ -39483,7 +39426,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #12",
+                "name": "Rosymorn Monastery — Clutter #14",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wooden Crate 8 (34, 34)",
@@ -39505,7 +39448,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #13",
+                "name": "Rosymorn Monastery — Clutter #15",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wine Rack 5 (37, 27)",
@@ -39527,7 +39470,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #14",
+                "name": "Rosymorn Monastery — Clutter #16",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wine Rack 10 (40, 34)",
@@ -39574,7 +39517,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #15",
+                "name": "Rosymorn Monastery — Clutter #17",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wine Rack 1 (46, 40)",
@@ -39621,7 +39564,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #16",
+                "name": "Rosymorn Monastery — Clutter #18",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Damaged Vase 1 (99, 53)",
@@ -39668,7 +39611,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #17",
+                "name": "Rosymorn Monastery — Clutter #19",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wine Rack 11 (53, 29)",
@@ -39710,7 +39653,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #18",
+                "name": "Rosymorn Monastery — Clutter #20",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Damaged Vase 3 (69, 56)",
@@ -39742,7 +39685,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #19",
+                "name": "Rosymorn Monastery — Clutter #21",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wooden Barrel 1 (100, 49)",
@@ -39774,7 +39717,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #20",
+                "name": "Rosymorn Monastery — Clutter #22",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wine Rack 6 (41, 46)",
@@ -39801,7 +39744,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #21",
+                "name": "Rosymorn Monastery — Clutter #23",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Vase 12 (88, 59)",
@@ -39828,7 +39771,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #22",
+                "name": "Rosymorn Monastery — Clutter #24",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wooden Barrel 10 (98, 38)",
@@ -39855,7 +39798,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #23",
+                "name": "Rosymorn Monastery — Clutter #25",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Vase 8 (103, 58)",
@@ -39882,7 +39825,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #24",
+                "name": "Rosymorn Monastery — Clutter #26",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Vase 5 (46, 60)",
@@ -39904,7 +39847,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #25",
+                "name": "Rosymorn Monastery — Clutter #27",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wooden Barrel 9 (51, 20)",
@@ -39926,7 +39869,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #26",
+                "name": "Rosymorn Monastery — Clutter #28",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wooden Trunk 3 (61, 22)",
@@ -39948,7 +39891,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #27",
+                "name": "Rosymorn Monastery — Clutter #29",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Vase 4 (61, 59)",
@@ -39970,7 +39913,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #28",
+                "name": "Rosymorn Monastery — Clutter #30",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wooden Crate 7 (64, 31)",
@@ -39992,7 +39935,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #29",
+                "name": "Rosymorn Monastery — Clutter #31",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wooden Crate 3 (66, 22)",
@@ -40014,7 +39957,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #30",
+                "name": "Rosymorn Monastery — Clutter #32",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wicker Basket 1 (79, -5)",
@@ -40036,7 +39979,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #31",
+                "name": "Rosymorn Monastery — Clutter #33",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wooden Crate 2 (80, 58)",
@@ -40058,7 +40001,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #32",
+                "name": "Rosymorn Monastery — Clutter #34",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wicker Basket 2 (83, -10)",
@@ -40080,7 +40023,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #33",
+                "name": "Rosymorn Monastery — Clutter #35",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Damaged Vase 4 (83, 52)",
@@ -40102,7 +40045,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #34",
+                "name": "Rosymorn Monastery — Clutter #36",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wooden Trunk 1 (83, 58)",
@@ -40124,7 +40067,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #35",
+                "name": "Rosymorn Monastery — Clutter #37",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Vase 7 (91, 66)",
@@ -40146,7 +40089,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #36",
+                "name": "Rosymorn Monastery — Clutter #38",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Vase 6 (103, 51)",
@@ -40168,7 +40111,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #37",
+                "name": "Rosymorn Monastery — Clutter #39",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Shelf 2 (109, 41)",
@@ -40190,7 +40133,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #38",
+                "name": "Rosymorn Monastery — Clutter #40",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Shelf 1 (113, 42)",
@@ -40228,11 +40171,6 @@
                         "name": "Rosymorn Monastery: Buried Chest 6 (-6, -29)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Rosymorn Monastery: Collapsed Burrow 1 (1, -7)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
                     }
                 ],
                 "visibility_rules": [
@@ -40241,8 +40179,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 271,
-                        "y": 327,
+                        "x": 300,
+                        "y": 129,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40250,97 +40188,6 @@
             },
             {
                 "name": "Rosymorn Monastery — Chests & bags #2",
-                "sections": [
-                    {
-                        "name": "Rosymorn Monastery: Berry Bush 4 (-102, -104)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Rosymorn Monastery: Bird's Nest 1 (-108, -118)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Rosymorn Monastery: Buried Chest 1 (-118, -134)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "monastery",
-                        "x": 190,
-                        "y": 406,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Rosymorn Monastery — Chests & bags #3",
-                "sections": [
-                    {
-                        "name": "Rosymorn Monastery: Berry Bush 2 (-39, -30)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Rosymorn Monastery: Berry Bush 3 (-51, -34)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Rosymorn Monastery: Bird's nest (-58, -17)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "monastery",
-                        "x": 238,
-                        "y": 333,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Rosymorn Monastery — Chests & bags #4",
-                "sections": [
-                    {
-                        "name": "Rosymorn Monastery: Berry Bush 5 (-82, -144)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Rosymorn Monastery: Bird's Nest 2 (-84, -156)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "monastery",
-                        "x": 211,
-                        "y": 432,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Rosymorn Monastery — Chests & bags #5",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Animal Carcass 2 (-147, -160)",
@@ -40354,8 +40201,74 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 160,
-                        "y": 440,
+                        "x": 84,
+                        "y": 345,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Rosymorn Monastery — Chests & bags #3",
+                "sections": [
+                    {
+                        "name": "Rosymorn Monastery: Buried Chest 1 (-118, -134)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "monastery",
+                        "x": 130,
+                        "y": 304,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Rosymorn Monastery — Chests & bags #4",
+                "sections": [
+                    {
+                        "name": "Rosymorn Monastery: Bird's Nest 1 (-108, -118)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "monastery",
+                        "x": 146,
+                        "y": 278,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Rosymorn Monastery — Chests & bags #5",
+                "sections": [
+                    {
+                        "name": "Rosymorn Monastery: Berry Bush 4 (-102, -104)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "monastery",
+                        "x": 155,
+                        "y": 255,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40363,6 +40276,28 @@
             },
             {
                 "name": "Rosymorn Monastery — Chests & bags #6",
+                "sections": [
+                    {
+                        "name": "Rosymorn Monastery: Bird's Nest 2 (-84, -156)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "monastery",
+                        "x": 184,
+                        "y": 339,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Rosymorn Monastery — Chests & bags #7",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Opulent Chest 1 (-84, -119)",
@@ -40376,15 +40311,37 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 210,
-                        "y": 407,
+                        "x": 184,
+                        "y": 279,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #7",
+                "name": "Rosymorn Monastery — Chests & bags #8",
+                "sections": [
+                    {
+                        "name": "Rosymorn Monastery: Berry Bush 5 (-82, -144)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "monastery",
+                        "x": 188,
+                        "y": 319,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Rosymorn Monastery — Chests & bags #9",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Elegant Chest 1 (-73, -83)",
@@ -40398,15 +40355,59 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 219,
-                        "y": 378,
+                        "x": 202,
+                        "y": 222,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #8",
+                "name": "Rosymorn Monastery — Chests & bags #10",
+                "sections": [
+                    {
+                        "name": "Rosymorn Monastery: Bird's nest (-58, -17)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "monastery",
+                        "x": 226,
+                        "y": 117,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Rosymorn Monastery — Chests & bags #11",
+                "sections": [
+                    {
+                        "name": "Rosymorn Monastery: Berry Bush 3 (-51, -34)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "monastery",
+                        "x": 237,
+                        "y": 144,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Rosymorn Monastery — Chests & bags #12",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Backpack (-43, -135)",
@@ -40420,15 +40421,37 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 243,
-                        "y": 419,
+                        "x": 250,
+                        "y": 305,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #9",
+                "name": "Rosymorn Monastery — Chests & bags #13",
+                "sections": [
+                    {
+                        "name": "Rosymorn Monastery: Berry Bush 2 (-39, -30)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "monastery",
+                        "x": 256,
+                        "y": 138,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Rosymorn Monastery — Chests & bags #14",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Collapsed Burrow 2 (-36, -109)",
@@ -40442,15 +40465,37 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 250,
-                        "y": 399,
+                        "x": 262,
+                        "y": 263,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #10",
+                "name": "Rosymorn Monastery — Chests & bags #15",
+                "sections": [
+                    {
+                        "name": "Rosymorn Monastery: Collapsed Burrow 1 (1, -7)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "monastery",
+                        "x": 320,
+                        "y": 101,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Rosymorn Monastery — Chests & bags #16",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Opulent Chest 3 (28, 37)",
@@ -40472,7 +40517,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #11",
+                "name": "Rosymorn Monastery — Chests & bags #17",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 10 (33, 34)",
@@ -40494,7 +40539,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #12",
+                "name": "Rosymorn Monastery — Chests & bags #18",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Gremishka Nest 1 (37, 33)",
@@ -40516,7 +40561,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #13",
+                "name": "Rosymorn Monastery — Chests & bags #19",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Gremishka Nest 2 (38, 22)",
@@ -40538,7 +40583,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #14",
+                "name": "Rosymorn Monastery — Chests & bags #20",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Gremishka Nest 3 (38, 42)",
@@ -40560,7 +40605,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #15",
+                "name": "Rosymorn Monastery — Chests & bags #21",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Pile of Bones 1 (105, 44)",
@@ -40612,7 +40657,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #16",
+                "name": "Rosymorn Monastery — Chests & bags #22",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Buried Chest 5 (50, 64)",
@@ -40659,7 +40704,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #17",
+                "name": "Rosymorn Monastery — Chests & bags #23",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Opulent Chest 2 (74, 77)",
@@ -40701,7 +40746,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #18",
+                "name": "Rosymorn Monastery — Chests & bags #24",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Pile of Bones 6 (71, 57)",
@@ -40733,7 +40778,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #19",
+                "name": "Rosymorn Monastery — Chests & bags #25",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 28 (72, 65)",
@@ -40765,7 +40810,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #20",
+                "name": "Rosymorn Monastery — Chests & bags #26",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Pile of Bones 5 (47, 63)",
@@ -40792,7 +40837,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #21",
+                "name": "Rosymorn Monastery — Chests & bags #27",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 20 (62, 68)",
@@ -40819,7 +40864,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #22",
+                "name": "Rosymorn Monastery — Chests & bags #28",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 17 (81, 43)",
@@ -40846,7 +40891,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #23",
+                "name": "Rosymorn Monastery — Chests & bags #29",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 5 (97, 67)",
@@ -40873,7 +40918,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #24",
+                "name": "Rosymorn Monastery — Chests & bags #30",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Pouch (98, 18)",
@@ -40900,7 +40945,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #25",
+                "name": "Rosymorn Monastery — Chests & bags #31",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Broken Cabinet 2 (104, 51)",
@@ -40927,7 +40972,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #26",
+                "name": "Rosymorn Monastery — Chests & bags #32",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Buried Chest 3 (50, 57)",
@@ -40949,7 +40994,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #27",
+                "name": "Rosymorn Monastery — Chests & bags #33",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 26 (54, 65)",
@@ -40971,7 +41016,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #28",
+                "name": "Rosymorn Monastery — Chests & bags #34",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 4 (55, 50)",
@@ -40993,7 +41038,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #29",
+                "name": "Rosymorn Monastery — Chests & bags #35",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 19 (56, 59)",
@@ -41015,7 +41060,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #30",
+                "name": "Rosymorn Monastery — Chests & bags #36",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 25 (57, 66)",
@@ -41037,7 +41082,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #31",
+                "name": "Rosymorn Monastery — Chests & bags #37",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 11 (72, 82)",
@@ -41059,7 +41104,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #32",
+                "name": "Rosymorn Monastery — Chests & bags #38",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 34 (73, 76)",
@@ -41081,7 +41126,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #33",
+                "name": "Rosymorn Monastery — Chests & bags #39",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Elegant Chest 2 (77, -7)",
@@ -41103,7 +41148,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #34",
+                "name": "Rosymorn Monastery — Chests & bags #40",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Buried Chest 4 (79, 86)",
@@ -41125,7 +41170,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #35",
+                "name": "Rosymorn Monastery — Chests & bags #41",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 38 (79, 56)",
@@ -41147,7 +41192,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #36",
+                "name": "Rosymorn Monastery — Chests & bags #42",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 6 (87, 56)",
@@ -41169,7 +41214,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #37",
+                "name": "Rosymorn Monastery — Chests & bags #43",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 3 (88, 30)",
@@ -41191,7 +41236,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #38",
+                "name": "Rosymorn Monastery — Chests & bags #44",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 8 (95, 42)",
@@ -41213,7 +41258,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #39",
+                "name": "Rosymorn Monastery — Chests & bags #45",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Broken Cabinet 1 (100, 51)",
@@ -41235,7 +41280,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #40",
+                "name": "Rosymorn Monastery — Chests & bags #46",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Gilded Chest (111, 49)",
@@ -41257,7 +41302,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #41",
+                "name": "Rosymorn Monastery — Chests & bags #47",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Painted Chest (122, 37)",
@@ -41279,7 +41324,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #42",
+                "name": "Rosymorn Monastery — Chests & bags #48",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Buried Chest 2 (125, -7)",
@@ -41301,7 +41346,7 @@
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #43",
+                "name": "Rosymorn Monastery — Chests & bags #49",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 2 (126, 19)",
@@ -41339,41 +41384,13 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 740,
-                        "y": 46,
+                        "map": "monastery_interiors",
+                        "x": 425,
+                        "y": 144,
                         "size": 14,
                         "shape": "triangle",
                         "force_invisibility_rules": [
                             "gate_creche"
-                        ]
-                    }
-                ]
-            },
-            {
-                "name": "Locked: Mountain Pass — Mountain pass (Risen Road)",
-                "sections": [
-                    {
-                        "name": "Mountain pass (Risen Road)",
-                        "hosted_item": "gate_mountain_pass",
-                        "item_count": 0
-                    }
-                ],
-                "visibility_rules": [
-                    "block_entrances,show_locks"
-                ],
-                "access_rules": [
-                    "gate_mountain_pass"
-                ],
-                "map_locations": [
-                    {
-                        "map": "monastery",
-                        "x": 167,
-                        "y": 235,
-                        "size": 14,
-                        "shape": "triangle",
-                        "force_invisibility_rules": [
-                            "gate_mountain_pass"
                         ]
                     }
                 ]
@@ -41396,8 +41413,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 163,
-                        "y": 413,
+                        "x": 90,
+                        "y": 292,
                         "size": 14,
                         "shape": "triangle",
                         "force_invisibility_rules": [

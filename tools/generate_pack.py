@@ -121,6 +121,14 @@ ACT_GROUPS: dict[str, list[str]] = {
 MAP_SPLITS: dict[str, tuple[str, str]] = {
     "lower_city_east": ("lower_city_areas", "Lower City Areas"),
 }
+# KILL_HOST_MAPS: kills that sit outside every zone of their own tab are drawn
+# on this other tab's map. They stay in their own region's location group (same
+# rules, same visibility); follow-tab opens the host tab. The Gith raiders on the
+# Risen Road are Rosymorn checks standing among Waukeen's Rest's Gith Patrol
+# containers, so they pin there rather than on a zone of their own.
+KILL_HOST_MAPS: dict[str, str] = {
+    "monastery": "waukeen",
+}
 # INTERIOR_MAPS: the cellars, basements and sub-levels whose containers sit far
 # from every zone of their own tab. tools/plan_container_zones.py frames them
 # as "<tab>_interiors" in tools/container_zones.json; only container pins go on
@@ -977,6 +985,13 @@ def compute_pin_outputs(pack_root: Path, apworld_path: Path
                                                 overrides=overrides,
                                                 declutter_min_dist=declutter_min).items():
                 pins[n] = {**pin, "map": split[0]}
+        host = KILL_HOST_MAPS.get(slug)
+        if host and host in proj["regions"]:
+            rest = {n: c for n, c in chars.items() if n not in pins}
+            for n, pin in P.compute_region_pins(host, proj["regions"][host], rest,
+                                                overrides=overrides,
+                                                declutter_min_dist=declutter_min).items():
+                pins[n] = {**pin, "map": host}
         if pins:
             npc_pins[slug] = pins
 
@@ -1219,6 +1234,13 @@ def emit_locations_json(
     merged_origin = merged_origin or {}
     extra_regions = extra_regions or {}
     region_to_overworld = _act_overworld_for_region()
+    # Kill pins another tab draws on a map (KILL_HOST_MAPS), so that map's own
+    # container pins steer clear of them.
+    hosted_xy: dict[str, set] = {}
+    for tab, pins in npc_pins.items():
+        for pin in pins.values():
+            if pin.get("map", tab) == KILL_HOST_MAPS.get(tab):
+                hosted_xy.setdefault(pin["map"], set()).add((pin["x"], pin["y"]))
     payload = []
     for slug in REGION_ORDER:
         entries = by_region.get(slug, [])
@@ -1229,7 +1251,7 @@ def emit_locations_json(
         children = []
         kill_grid_idx = 0
         quest_grid_idx = 0
-        used_xy: dict[str, set] = {}
+        used_xy: dict[str, set] = {m: set(v) for m, v in hosted_xy.items()}
         for name, lid in entries:
             safe_name = sanitize_for_code_path(name)
             # Toggle-driven visibility: each AP location's ID range determines
@@ -1274,6 +1296,8 @@ def emit_locations_json(
                 if projection is not None:
                     x, y = projection["x"], projection["y"]
                     pin_map = projection.get("map", slug)
+                    if container_out is not None and pin_map == KILL_HOST_MAPS.get(slug):
+                        container_out.setdefault("host", {})[lid] = REGION_DISPLAY_NAMES[pin_map]
                 else:
                     x, y = grid_pin_position(kill_grid_idx)
                     kill_grid_idx += 1

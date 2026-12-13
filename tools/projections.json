@@ -3608,35 +3608,7 @@
             0,
             32,
             474,
-            218
-          ],
-          "char_building": [
-            null
-          ],
-          "level": "WLD_Main_A",
-          "patch_building": [
-            ""
-          ],
-          "title": "Mountain Trailhead",
-          "world_bbox": [
-            -220.0,
-            530.0,
-            -40.0,
-            680.0
-          ],
-          "world_bbox_base": [
-            -220.0,
-            530.0,
-            -40.0,
-            680.0
-          ]
-        },
-        {
-          "canvas_rect": [
-            0,
-            294,
-            474,
-            218
+            480
           ],
           "char_building": [
             null
@@ -3706,7 +3678,7 @@
           "char_building": [
             "*"
           ],
-          "level": "WLD_Main_A",
+          "level": "CRE_Main_A",
           "patch_building": [
             "*"
           ],
@@ -4747,13 +4719,13 @@
           ],
           "title": "Waukeen's Rest",
           "world_bbox": [
-            -163.2,
+            -190.0,
             461.5,
             175.0,
             665.0
           ],
           "world_bbox_base": [
-            -160.0,
+            -190.0,
             495.0,
             175.0,
             665.0

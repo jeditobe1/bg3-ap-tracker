@@ -196,7 +196,10 @@ REGION_DEFINITIONS = {
     # Tollhouse (x[-6,114]), while the caravan serai the region is named
     # after sits at x[-137,-34] -- entirely west of them. Framing on kills
     # alone clips the inn, which is where the quest checks are. The
-    # override covers the kills, the serai and the Tollhouse.
+    # override covers the kills, the serai and the Tollhouse. It also covers
+    # the 4 Gith raiders at x ~-145, Rosymorn kills that pin here
+    # (generate_pack.KILL_HOST_MAPS), and reaches x -190 for the Mountain Pass
+    # entrance at x -178, so its lock pin sits on it rather than on the edge.
     # The Zhentarim Hideout used to be an inset on this map; since 0.9.1 it is
     # its own tab (zhentarim_basement above), because its containers
     # overlapped the inset.
@@ -207,31 +210,23 @@ REGION_DEFINITIONS = {
                 "title": "Waukeen's Rest",
                 "char_building": ["*"],
                 "patch_building": ["*"],
-                "world_bbox_override": (-160.0, 495.0, 175.0, 665.0),
+                "world_bbox_override": (-190.0, 495.0, 175.0, 665.0),
             },
         ],
     },
-    # Monastery apworld region: three zones, 2-column grid so the dense
-    # monastery interior gets full canvas height while the two sparse
-    # outdoor zones share the left column.
-    #   - Top-left:    Mountain Trailhead (WLD_Main_A, Gith Raiders).
-    #   - Bottom-left: Mountain Pass cliff trail (CRE_Main_A exterior,
-    #                  cultists/undead). Same worldspace as the monastery
-    #                  -- the player walks from trail to monastery without
-    #                  a portal -- but rendered separately so the east-wing
-    #                  monastery mobs aren't shrunk to nothing.
-    #   - Right full:  Rosymorn Monastery (CRE_Main_A interior).
+    # Monastery apworld region: two zones side by side.
+    #   - Left:  Mountain Pass cliff trail (CRE_Main_A exterior,
+    #            cultists/undead). Same worldspace as the monastery
+    #            -- the player walks from trail to monastery without
+    #            a portal -- but rendered separately so the east-wing
+    #            monastery mobs aren't shrunk to nothing.
+    #   - Right: Rosymorn Monastery (CRE_Main_A interior).
+    # The Mountain Trailhead (the Gith raiders on the Risen Road, WLD_Main_A)
+    # was a third zone here until 0.9.10. Its 4 kills now pin on the Waukeen's
+    # Rest map, among the Gith Patrol containers (generate_pack.KILL_HOST_MAPS).
     "monastery": {
         "level": "CRE_Main_A",
         "zones": [
-            {
-                "title": "Mountain Trailhead",
-                "level": "WLD_Main_A",
-                "char_building": [None],
-                "patch_building": [""],
-                "world_bbox_override": (-220.0, 530.0, -40.0, 680.0),
-                "cell": (0, 0, 1, 1),
-            },
             {
                 "title": "Mountain Pass",
                 "char_building": [None],
@@ -242,7 +237,7 @@ REGION_DEFINITIONS = {
                 # this possible without exploding to 20k+ px intermediate
                 # images).
                 "world_bbox_override": (-200.0, -250.0, 50.0, 0.0),
-                "cell": (0, 1, 1, 1),
+                "cell": (0, 0, 1, 2),
             },
             {
                 "title": "Rosymorn Monastery",

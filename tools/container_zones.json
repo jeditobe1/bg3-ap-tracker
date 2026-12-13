@@ -923,12 +923,12 @@
    ]
   },
   "monastery_interiors": {
-   "level": "WLD_Main_A",
+   "level": "CRE_Main_A",
    "auto_grid": true,
    "zones": [
     {
      "title": "Gith Creche",
-     "level": "WLD_Main_A",
+     "level": "CRE_Main_A",
      "char_building": [
       "*"
      ],
@@ -949,7 +949,7 @@
      ],
      "source_tab": "monastery",
      "_containers": 51,
-     "_covered": 48
+     "_covered": 51
     }
    ]
   },
