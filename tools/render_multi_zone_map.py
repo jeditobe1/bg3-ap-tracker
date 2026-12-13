@@ -175,6 +175,44 @@ REGION_DEFINITIONS = {
             },
         ],
     },
+    # Druid Grove: three areas of one level. The planner used to append the
+    # grove itself and the sanctum as a right-hand column beside a full-height
+    # gate, so the 150-odd grove containers got a quarter of the canvas while
+    # the gate, with all 8 kills and 6 containers, got half. Same frames and
+    # routing boxes as that plan; only the titles and cells are new.
+    #   - Left full:    Emerald Grove, the grove itself (tieflings, druids).
+    #   - Top-right:    Grove Gate, the goblin raid at the gate (every kill).
+    #     First, with no routing box, so kills keep landing in it.
+    #   - Bottom-right: Druid Sanctum, the inner grove under the rock
+    #     (WLD_DruidSubs_B), stored far from the surface.
+    "grove": {
+        "level": "WLD_Main_A",
+        "zones": [
+            {
+                "title": "Grove Gate",
+                "char_building": ["*"],
+                "patch_building": ["*"],
+                "world_bbox_override": (146.4, 387.5, 277.7, 457.5),
+                "cell": (1, 0, 1, 1),
+            },
+            {
+                "title": "Emerald Grove",
+                "char_building": ["*"],
+                "patch_building": ["*"],
+                "world_bbox_override": (94.2, 422.0, 390.5, 640.1),
+                "world_bbox_filter": (122.4, 441.2, 362.3, 621.0),
+                "cell": (0, 0, 1, 2),
+            },
+            {
+                "title": "Druid Sanctum",
+                "char_building": ["*"],
+                "patch_building": ["*"],
+                "world_bbox_override": (-502.5, -39.6, -409.8, 55.5),
+                "world_bbox_filter": (-493.5, -30.6, -418.8, 46.5),
+                "cell": (1, 1, 1, 1),
+            },
+        ],
+    },
     # All 5 Zhentarim Basement checks are questsanity, so this zone has no
     # kill chars to frame it -- the bbox comes from the two hideout patch
     # tags instead (Larian spells the basement one "Zhenatrim").

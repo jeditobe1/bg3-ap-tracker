@@ -1181,10 +1181,10 @@
       "zones": [
         {
           "canvas_rect": [
-            0,
+            486,
             32,
             474,
-            480
+            218
           ],
           "char_building": [
             "*"
@@ -1193,7 +1193,7 @@
           "patch_building": [
             "*"
           ],
-          "title": "Druid Grove",
+          "title": "Grove Gate",
           "world_bbox": [
             146.4,
             387.5,
@@ -1209,10 +1209,10 @@
         },
         {
           "canvas_rect": [
-            486,
+            0,
             32,
             474,
-            218
+            480
           ],
           "char_building": [
             "*"
@@ -1221,7 +1221,6 @@
           "patch_building": [
             "*"
           ],
-          "source_tab": "grove",
           "title": "Emerald Grove",
           "world_bbox": [
             94.2,
@@ -1256,8 +1255,7 @@
           "patch_building": [
             "*"
           ],
-          "source_tab": "grove",
-          "title": "Grove Interiors",
+          "title": "Druid Sanctum",
           "world_bbox": [
             -502.5,
             -39.6,

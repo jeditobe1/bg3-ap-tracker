@@ -252,26 +252,6 @@
     }
    ]
   },
-  "grove": {
-   "level": "WLD_Main_A",
-   "zones": [
-    {
-     "title": "Druid Grove",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
-      146.4,
-      387.5,
-      277.7,
-      457.5
-     ]
-    }
-   ]
-  },
   "hag": {
    "level": "WLD_Main_A",
    "zones": [
@@ -314,58 +294,6 @@
   }
  },
  "extra_zones": {
-  "grove": [
-   {
-    "title": "Emerald Grove",
-    "level": "WLD_Main_A",
-    "char_building": [
-     "*"
-    ],
-    "patch_building": [
-     "*"
-    ],
-    "world_bbox_override": [
-     94.2,
-     422.0,
-     390.5,
-     640.1
-    ],
-    "world_bbox_filter": [
-     122.4,
-     441.2,
-     362.3,
-     621.0
-    ],
-    "source_tab": "grove",
-    "_containers": 154,
-    "_covered": 154
-   },
-   {
-    "title": "Grove Interiors",
-    "level": "WLD_Main_A",
-    "char_building": [
-     "*"
-    ],
-    "patch_building": [
-     "*"
-    ],
-    "world_bbox_override": [
-     -502.5,
-     -39.6,
-     -409.8,
-     55.5
-    ],
-    "world_bbox_filter": [
-     -493.5,
-     -30.6,
-     -418.8,
-     46.5
-    ],
-    "source_tab": "grove",
-    "_containers": 102,
-    "_covered": 102
-   }
-  ],
   "waukeen": [
    {
     "title": "Toll House",
