@@ -4603,7 +4603,7 @@
           "title": "Underdark",
           "world_bbox": [
             -188.3,
-            -447.1,
+            -330.7,
             302.0,
             -50.3
           ],
@@ -4626,7 +4626,7 @@
           "canvas_rect": [
             0,
             32,
-            960,
+            474,
             608
           ],
           "char_building": [
@@ -4655,6 +4655,41 @@
             226.9,
             -390.4,
             335.9
+          ]
+        },
+        {
+          "canvas_rect": [
+            486,
+            32,
+            474,
+            608
+          ],
+          "char_building": [
+            "*"
+          ],
+          "level": "WLD_Main_A",
+          "patch_building": [
+            "*"
+          ],
+          "source_tab": "underdark",
+          "title": "Underdark 2",
+          "world_bbox": [
+            130.4,
+            -447.1,
+            179.3,
+            -399.5
+          ],
+          "world_bbox_base": [
+            130.4,
+            -447.1,
+            179.3,
+            -399.5
+          ],
+          "world_bbox_filter": [
+            139.4,
+            -438.1,
+            170.3,
+            -408.5
           ]
         }
       ]

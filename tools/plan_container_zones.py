@@ -76,6 +76,9 @@ LOWER_CITY_TABS = {"lower_city_east"}
 # each). The well cave itself is east of the box.
 INTERIOR_AREAS = {
     "blighted_village": [(-740.0, -440.0, -625.0, -290.0)],   # village cellars
+    # A room of books ~100 units south of the rest: folded in, it stretched
+    # the main map's frame and shrank everything else.
+    "underdark": [(130.0, -445.0, 180.0, -400.0)],
 }
 # Lone containers folded into a zone of their tab's map however far the frame
 # has to stretch, keyed by location name -> zone title.

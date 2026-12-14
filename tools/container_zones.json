@@ -161,8 +161,8 @@
   "underdark": {
    "Underdark": [
     -42.5,
-    -447.1,
-    179.3,
+    -83.0,
+    162.9,
     -50.3
    ]
   },
@@ -816,6 +816,31 @@
      "source_tab": "underdark",
      "_containers": 9,
      "_covered": 9
+    },
+    {
+     "title": "Underdark 2",
+     "level": "WLD_Main_A",
+     "char_building": [
+      "*"
+     ],
+     "patch_building": [
+      "*"
+     ],
+     "world_bbox_override": [
+      130.4,
+      -447.1,
+      179.3,
+      -399.5
+     ],
+     "world_bbox_filter": [
+      139.4,
+      -438.1,
+      170.3,
+      -408.5
+     ],
+     "source_tab": "underdark",
+     "_containers": 13,
+     "_covered": 13
     }
    ]
   },
