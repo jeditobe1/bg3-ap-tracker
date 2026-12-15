@@ -26992,7 +26992,7 @@
                     },
                     {
                         "name": "Chests & bags",
-                        "item_count": 3,
+                        "item_count": 41,
                         "visibility_rules": [
                             "containersanity,show_containers"
                         ],
@@ -27001,7 +27001,7 @@
                     },
                     {
                         "name": "Clutter",
-                        "item_count": 6,
+                        "item_count": 57,
                         "visibility_rules": [
                             "containersanity,show_containers,show_clutter"
                         ],
@@ -27012,43 +27012,13 @@
                 "map_locations": [
                     {
                         "map": "act1_overworld",
-                        "x": 1141,
-                        "y": 1501
+                        "x": 850,
+                        "y": 1379
                     }
                 ]
             },
             {
                 "name": "Riverside: Sunlit Wetlands (Overview)",
-                "sections": [
-                    {
-                        "name": "Chests & bags",
-                        "item_count": 38,
-                        "visibility_rules": [
-                            "containersanity,show_containers"
-                        ],
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Clutter",
-                        "item_count": 51,
-                        "visibility_rules": [
-                            "containersanity,show_containers,show_clutter"
-                        ],
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "act1_overworld",
-                        "x": 845,
-                        "y": 1371
-                    }
-                ]
-            },
-            {
-                "name": "Riverside: Sunlit Wetlands 2 (Overview)",
                 "sections": [
                     {
                         "name": "Chests & bags",
@@ -27072,13 +27042,13 @@
                 "map_locations": [
                     {
                         "map": "act1_overworld",
-                        "x": 1141,
-                        "y": 1438
+                        "x": 850,
+                        "y": 1316
                     }
                 ]
             },
             {
-                "name": "Riverside: Sunlit Wetlands 3 (Overview)",
+                "name": "Riverside: Sunlit Wetlands 2 (Overview)",
                 "sections": [
                     {
                         "name": "Chests & bags",
@@ -27102,8 +27072,8 @@
                 "map_locations": [
                     {
                         "map": "act1_overworld",
-                        "x": 1141,
-                        "y": 1563
+                        "x": 850,
+                        "y": 1441
                     }
                 ]
             },
@@ -27393,8 +27363,8 @@
                 "map_locations": [
                     {
                         "map": "hag",
-                        "x": 159,
-                        "y": 169
+                        "x": 341,
+                        "y": 282
                     }
                 ]
             },
@@ -27411,8 +27381,8 @@
                 "map_locations": [
                     {
                         "map": "hag",
-                        "x": 759,
-                        "y": 414
+                        "x": 748,
+                        "y": 451
                     }
                 ]
             },
@@ -27429,8 +27399,8 @@
                 "map_locations": [
                     {
                         "map": "hag",
-                        "x": 800,
-                        "y": 421
+                        "x": 776,
+                        "y": 457
                     }
                 ]
             },
@@ -27447,8 +27417,8 @@
                 "map_locations": [
                     {
                         "map": "hag",
-                        "x": 731,
-                        "y": 419
+                        "x": 719,
+                        "y": 454
                     }
                 ]
             },
@@ -27465,8 +27435,8 @@
                 "map_locations": [
                     {
                         "map": "hag",
-                        "x": 724,
-                        "y": 391
+                        "x": 715,
+                        "y": 426
                     }
                 ]
             },
@@ -27483,8 +27453,8 @@
                 "map_locations": [
                     {
                         "map": "hag",
-                        "x": 801,
-                        "y": 392
+                        "x": 776,
+                        "y": 428
                     }
                 ]
             },
@@ -27501,128 +27471,13 @@
                 "map_locations": [
                     {
                         "map": "hag",
-                        "x": 768,
-                        "y": 387
+                        "x": 748,
+                        "y": 422
                     }
                 ]
             },
             {
                 "name": "Sunlit Wetlands — Clutter #1",
-                "sections": [
-                    {
-                        "name": "Sunlit Wetlands: Damaged Vase 1 (95, 213)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Sunlit Wetlands: Vase 5 (94, 213)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "hag",
-                        "x": 819,
-                        "y": 377,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Sunlit Wetlands — Clutter #2",
-                "sections": [
-                    {
-                        "name": "Sunlit Wetlands: Damaged Vase 2 (100, 203)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "hag",
-                        "x": 849,
-                        "y": 427,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Sunlit Wetlands — Clutter #3",
-                "sections": [
-                    {
-                        "name": "Sunlit Wetlands: Wooden Barrel 4 (102, 237)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "hag",
-                        "x": 859,
-                        "y": 247,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Sunlit Wetlands — Clutter #4",
-                "sections": [
-                    {
-                        "name": "Sunlit Wetlands: Vase 1 (103, 218)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "hag",
-                        "x": 864,
-                        "y": 351,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Sunlit Wetlands — Clutter #5",
-                "sections": [
-                    {
-                        "name": "Sunlit Wetlands: Wooden Trunk 2 (107, 257)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "hag",
-                        "x": 886,
-                        "y": 145,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Sunlit Wetlands — Clutter #6",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Bottle Rack 1 (-66, 243)",
@@ -27655,6 +27510,38 @@
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
+                        "name": "Sunlit Wetlands: Burlap Sacks 2 (-67, 242)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Sunlit Wetlands: Rotting Basket 2 (-70, 244)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Sunlit Wetlands: Wicker Basket 4 (-70, 245)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "hag",
+                        "x": 206,
+                        "y": 312,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Sunlit Wetlands — Clutter #2",
+                "sections": [
+                    {
                         "name": "Sunlit Wetlands: Burlap Sack 8 (-70, 256)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
@@ -27665,32 +27552,7 @@
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Sunlit Wetlands: Burlap Sacks 2 (-67, 242)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Sunlit Wetlands: Burlap Sacks 3 (-72, 250)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Sunlit Wetlands: Damaged Vase 3 (-60, 249)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Sunlit Wetlands: Open Crate 1 (-57, 245)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Sunlit Wetlands: Rotting Bag 2 (-70, 250)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Sunlit Wetlands: Rotting Basket 2 (-70, 244)",
+                        "name": "Sunlit Wetlands: Rotting Basket 7 (-71, 261)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
@@ -27708,11 +27570,6 @@
                         "name": "Sunlit Wetlands: Wicker Basket 3 (-71, 256)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Sunlit Wetlands: Wicker Basket 4 (-70, 245)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
                     }
                 ],
                 "visibility_rules": [
@@ -27720,22 +27577,17 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 45,
-                        "y": 360,
+                        "map": "hag",
+                        "x": 200,
+                        "y": 268,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Clutter #7",
+                "name": "Sunlit Wetlands — Clutter #3",
                 "sections": [
-                    {
-                        "name": "Sunlit Wetlands: Bottle Rack 2 (-71, 261)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
                     {
                         "name": "Sunlit Wetlands: Bottle Rack 3 (-65, 267)",
                         "chest_unopened_img": "images/items/container_chest.png",
@@ -27765,11 +27617,6 @@
                         "name": "Sunlit Wetlands: Rotting Basket 5 (-65, 266)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Sunlit Wetlands: Rotting Basket 7 (-71, 261)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
                     }
                 ],
                 "visibility_rules": [
@@ -27777,16 +27624,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 47,
-                        "y": 335,
+                        "map": "hag",
+                        "x": 218,
+                        "y": 233,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Clutter #8",
+                "name": "Sunlit Wetlands — Clutter #4",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Burlap Sack 3 (-52, 249)",
@@ -27799,27 +27646,39 @@
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Sunlit Wetlands: Burlap Sacks 1 (-48, 256)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Sunlit Wetlands: Rotting Basket 6 (-55, 242)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
                         "name": "Sunlit Wetlands: Vase 8 (-50, 251)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Sunlit Wetlands: Wicker Basket 5 (-47, 248)",
+                        "name": "Sunlit Wetlands: Wicker Basket 6 (-53, 252)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "hag",
+                        "x": 263,
+                        "y": 285,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Sunlit Wetlands — Clutter #5",
+                "sections": [
+                    {
+                        "name": "Sunlit Wetlands: Open Crate 1 (-57, 245)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Sunlit Wetlands: Wicker Basket 6 (-53, 252)",
+                        "name": "Sunlit Wetlands: Rotting Basket 6 (-55, 242)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
@@ -27834,16 +27693,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 68,
-                        "y": 357,
+                        "map": "hag",
+                        "x": 248,
+                        "y": 312,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Clutter #9",
+                "name": "Sunlit Wetlands — Clutter #6",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Rotting Basket 1 (-48, 268)",
@@ -27866,16 +27725,43 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 72,
-                        "y": 330,
+                        "map": "hag",
+                        "x": 273,
+                        "y": 225,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Clutter #10",
+                "name": "Sunlit Wetlands — Clutter #7",
+                "sections": [
+                    {
+                        "name": "Sunlit Wetlands: Burlap Sacks 3 (-72, 250)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Sunlit Wetlands: Rotting Bag 2 (-70, 250)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "hag",
+                        "x": 195,
+                        "y": 290,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Sunlit Wetlands — Clutter #8",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Wooden Crate 1 (3, 293)",
@@ -27893,9 +27779,58 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 145,
-                        "y": 291,
+                        "map": "hag",
+                        "x": 454,
+                        "y": 130,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Sunlit Wetlands — Clutter #9",
+                "sections": [
+                    {
+                        "name": "Sunlit Wetlands: Damaged Vase 1 (95, 213)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Sunlit Wetlands: Vase 5 (94, 213)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "hag",
+                        "x": 790,
+                        "y": 422,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Sunlit Wetlands — Clutter #10",
+                "sections": [
+                    {
+                        "name": "Sunlit Wetlands: Bottle Rack 2 (-71, 261)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "hag",
+                        "x": 195,
+                        "y": 250,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -27905,12 +27840,7 @@
                 "name": "Sunlit Wetlands — Clutter #11",
                 "sections": [
                     {
-                        "name": "Sunlit Wetlands: Wooden Barrel 2 (65, 246)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Sunlit Wetlands: Wooden Barrel 3 (62, 256)",
+                        "name": "Sunlit Wetlands: Damaged Vase 3 (-60, 249)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     }
@@ -27920,9 +27850,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
+                        "map": "hag",
                         "x": 235,
-                        "y": 355,
+                        "y": 293,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -27930,33 +27860,6 @@
             },
             {
                 "name": "Sunlit Wetlands — Clutter #12",
-                "sections": [
-                    {
-                        "name": "Sunlit Wetlands: Vase 2 (69, 216)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Sunlit Wetlands: Vase 4 (70, 223)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "hag_interiors",
-                        "x": 243,
-                        "y": 400,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Sunlit Wetlands — Clutter #13",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Wicker Basket 2 (-56, 221)",
@@ -27969,9 +27872,31 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 62,
-                        "y": 399,
+                        "map": "hag",
+                        "x": 250,
+                        "y": 393,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Sunlit Wetlands — Clutter #13",
+                "sections": [
+                    {
+                        "name": "Sunlit Wetlands: Burlap Sacks 1 (-48, 256)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "hag",
+                        "x": 276,
+                        "y": 269,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -27979,6 +27904,28 @@
             },
             {
                 "name": "Sunlit Wetlands — Clutter #14",
+                "sections": [
+                    {
+                        "name": "Sunlit Wetlands: Wicker Basket 5 (-47, 248)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "hag",
+                        "x": 281,
+                        "y": 297,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Sunlit Wetlands — Clutter #15",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Wicker Basket 9 (26, 269)",
@@ -27991,16 +27938,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 181,
-                        "y": 329,
+                        "map": "hag",
+                        "x": 541,
+                        "y": 223,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Clutter #15",
+                "name": "Sunlit Wetlands — Clutter #16",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Wooden Trunk 1 (39, 219)",
@@ -28013,16 +27960,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 200,
-                        "y": 402,
+                        "map": "hag",
+                        "x": 587,
+                        "y": 401,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Clutter #16",
+                "name": "Sunlit Wetlands — Clutter #17",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Wicker Basket 8 (41, 262)",
@@ -28035,16 +27982,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 203,
-                        "y": 338,
+                        "map": "hag",
+                        "x": 595,
+                        "y": 245,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Clutter #17",
+                "name": "Sunlit Wetlands — Clutter #18",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Wicker Basket 7 (45, 279)",
@@ -28057,16 +28004,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 209,
-                        "y": 314,
+                        "map": "hag",
+                        "x": 609,
+                        "y": 186,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Clutter #18",
+                "name": "Sunlit Wetlands — Clutter #19",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Vase 3 (51, 217)",
@@ -28079,16 +28026,104 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 217,
-                        "y": 404,
+                        "map": "hag",
+                        "x": 628,
+                        "y": 407,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Clutter #19",
+                "name": "Sunlit Wetlands — Clutter #20",
+                "sections": [
+                    {
+                        "name": "Sunlit Wetlands: Wooden Barrel 3 (62, 256)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "hag",
+                        "x": 668,
+                        "y": 269,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Sunlit Wetlands — Clutter #21",
+                "sections": [
+                    {
+                        "name": "Sunlit Wetlands: Wooden Barrel 2 (65, 246)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "hag",
+                        "x": 679,
+                        "y": 302,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Sunlit Wetlands — Clutter #22",
+                "sections": [
+                    {
+                        "name": "Sunlit Wetlands: Vase 2 (69, 216)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "hag",
+                        "x": 693,
+                        "y": 408,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Sunlit Wetlands — Clutter #23",
+                "sections": [
+                    {
+                        "name": "Sunlit Wetlands: Vase 4 (70, 223)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "hag",
+                        "x": 695,
+                        "y": 385,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Sunlit Wetlands — Clutter #24",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Open Crate 2 (87, 272)",
@@ -28101,16 +28136,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 269,
-                        "y": 324,
+                        "map": "hag",
+                        "x": 756,
+                        "y": 210,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Clutter #20",
+                "name": "Sunlit Wetlands — Clutter #25",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Vase 6 (94, 231)",
@@ -28123,16 +28158,104 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 279,
-                        "y": 383,
+                        "map": "hag",
+                        "x": 782,
+                        "y": 355,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Clutter #21",
+                "name": "Sunlit Wetlands — Clutter #26",
+                "sections": [
+                    {
+                        "name": "Sunlit Wetlands: Damaged Vase 2 (100, 203)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "hag",
+                        "x": 805,
+                        "y": 455,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Sunlit Wetlands — Clutter #27",
+                "sections": [
+                    {
+                        "name": "Sunlit Wetlands: Wooden Barrel 4 (102, 237)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "hag",
+                        "x": 811,
+                        "y": 334,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Sunlit Wetlands — Clutter #28",
+                "sections": [
+                    {
+                        "name": "Sunlit Wetlands: Vase 1 (103, 218)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "hag",
+                        "x": 814,
+                        "y": 404,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Sunlit Wetlands — Clutter #29",
+                "sections": [
+                    {
+                        "name": "Sunlit Wetlands: Wooden Trunk 2 (107, 257)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "hag",
+                        "x": 829,
+                        "y": 266,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Sunlit Wetlands — Clutter #30",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Wicker Basket 1 (-302, 595)",
@@ -28146,15 +28269,15 @@
                 "map_locations": [
                     {
                         "map": "hag_interiors",
-                        "x": 558,
-                        "y": 260,
+                        "x": 355,
+                        "y": 221,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Clutter #22",
+                "name": "Sunlit Wetlands — Clutter #31",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Vase 9 (-413, 603)",
@@ -28168,8 +28291,8 @@
                 "map_locations": [
                     {
                         "map": "hag_interiors",
-                        "x": 793,
-                        "y": 321,
+                        "x": 707,
+                        "y": 313,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -28179,145 +28302,12 @@
                 "name": "Sunlit Wetlands — Chests & bags #1",
                 "sections": [
                     {
-                        "name": "Sunlit Wetlands: Wooden Crevice (86, 213)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "hag",
-                        "x": 772,
-                        "y": 373,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Sunlit Wetlands — Chests & bags #2",
-                "sections": [
-                    {
-                        "name": "Sunlit Wetlands: Wooden Chest 3 (92, 212)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "hag",
-                        "x": 808,
-                        "y": 378,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Sunlit Wetlands — Chests & bags #3",
-                "sections": [
-                    {
-                        "name": "Sunlit Wetlands: Barbed Bulrush 11 (102, 250)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "hag",
-                        "x": 857,
-                        "y": 178,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Sunlit Wetlands — Chests & bags #4",
-                "sections": [
-                    {
-                        "name": "Sunlit Wetlands: Backpack 1 (84, 275)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Sunlit Wetlands: Backpack 2 (88, 274)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Sunlit Wetlands: Backpack 3 (87, 279)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Sunlit Wetlands: Barbed Bulrush 10 (92, 280)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Sunlit Wetlands: Barbed Bulrush 15 (78, 268)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Sunlit Wetlands: Barbed Bulrush 9 (87, 280)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Sunlit Wetlands: Buried Chest 2 (91, 282)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Sunlit Wetlands: Pouch 3 (83, 275)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "hag_interiors",
-                        "x": 268,
-                        "y": 318,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Sunlit Wetlands — Chests & bags #5",
-                "sections": [
-                    {
                         "name": "Sunlit Wetlands: Barbed Bulrush 16 (17, 260)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Sunlit Wetlands: Barbed Bulrush 19 (20, 262)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
                         "name": "Sunlit Wetlands: Barbed Bulrush 20 (12, 264)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Sunlit Wetlands: Barbed Bulrush 4 (10, 271)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
@@ -28337,29 +28327,34 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 164,
-                        "y": 335,
+                        "map": "hag",
+                        "x": 499,
+                        "y": 242,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Chests & bags #6",
+                "name": "Sunlit Wetlands — Chests & bags #2",
                 "sections": [
                     {
-                        "name": "Sunlit Wetlands: Shabby Wardrobe (-72, 256)",
+                        "name": "Sunlit Wetlands: Backpack 3 (87, 279)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Sunlit Wetlands: Wooden Chest 1 (-74, 250)",
+                        "name": "Sunlit Wetlands: Barbed Bulrush 10 (92, 280)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Sunlit Wetlands: Wooden Chest 2 (-68, 242)",
+                        "name": "Sunlit Wetlands: Barbed Bulrush 9 (87, 280)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Sunlit Wetlands: Buried Chest 2 (91, 282)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     }
@@ -28369,24 +28364,51 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 39,
-                        "y": 357,
+                        "map": "hag",
+                        "x": 764,
+                        "y": 182,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Chests & bags #7",
+                "name": "Sunlit Wetlands — Chests & bags #3",
                 "sections": [
                     {
-                        "name": "Sunlit Wetlands: Barbed Bulrush 12 (63, 222)",
+                        "name": "Sunlit Wetlands: Backpack 1 (84, 275)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
                     {
-                        "name": "Sunlit Wetlands: Barbed Bulrush 13 (70, 218)",
+                        "name": "Sunlit Wetlands: Backpack 2 (88, 274)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Sunlit Wetlands: Pouch 3 (83, 275)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "hag",
+                        "x": 750,
+                        "y": 200,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Sunlit Wetlands — Chests & bags #4",
+                "sections": [
+                    {
+                        "name": "Sunlit Wetlands: Barbed Bulrush 12 (63, 222)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
@@ -28401,24 +28423,19 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 240,
-                        "y": 398,
+                        "map": "hag",
+                        "x": 679,
+                        "y": 387,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Chests & bags #8",
+                "name": "Sunlit Wetlands — Chests & bags #5",
                 "sections": [
                     {
-                        "name": "Sunlit Wetlands: Barbed Bulrush 17 (-3, 254)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Sunlit Wetlands: Pile of Bones 5 (0, 249)",
+                        "name": "Sunlit Wetlands: Wooden Chest 1 (-74, 250)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     }
@@ -28428,16 +28445,60 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 141,
-                        "y": 354,
+                        "map": "hag",
+                        "x": 186,
+                        "y": 288,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Chests & bags #9",
+                "name": "Sunlit Wetlands — Chests & bags #6",
+                "sections": [
+                    {
+                        "name": "Sunlit Wetlands: Shabby Wardrobe (-72, 256)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "hag",
+                        "x": 192,
+                        "y": 267,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Sunlit Wetlands — Chests & bags #7",
+                "sections": [
+                    {
+                        "name": "Sunlit Wetlands: Wooden Chest 2 (-68, 242)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "hag",
+                        "x": 204,
+                        "y": 319,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Sunlit Wetlands — Chests & bags #8",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Crude Chest (-65, 267)",
@@ -28450,16 +28511,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 49,
-                        "y": 332,
+                        "map": "hag",
+                        "x": 217,
+                        "y": 228,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Chests & bags #10",
+                "name": "Sunlit Wetlands — Chests & bags #9",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Pile of Bones 7 (-34, 278)",
@@ -28472,16 +28533,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 94,
-                        "y": 316,
+                        "map": "hag",
+                        "x": 328,
+                        "y": 190,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Chests & bags #11",
+                "name": "Sunlit Wetlands — Chests & bags #10",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Backpack 4 (-24, 238)",
@@ -28494,16 +28555,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 107,
-                        "y": 374,
+                        "map": "hag",
+                        "x": 361,
+                        "y": 333,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Chests & bags #12",
+                "name": "Sunlit Wetlands — Chests & bags #11",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Barbed Bulrush 7 (-12, 289)",
@@ -28516,16 +28577,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 125,
-                        "y": 300,
+                        "map": "hag",
+                        "x": 404,
+                        "y": 150,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Chests & bags #13",
+                "name": "Sunlit Wetlands — Chests & bags #12",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Traveller's Chest (-10, 307)",
@@ -28538,9 +28599,31 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 128,
-                        "y": 273,
+                        "map": "hag",
+                        "x": 413,
+                        "y": 85,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Sunlit Wetlands — Chests & bags #13",
+                "sections": [
+                    {
+                        "name": "Sunlit Wetlands: Barbed Bulrush 17 (-3, 254)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "hag",
+                        "x": 436,
+                        "y": 274,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -28548,6 +28631,28 @@
             },
             {
                 "name": "Sunlit Wetlands — Chests & bags #14",
+                "sections": [
+                    {
+                        "name": "Sunlit Wetlands: Pile of Bones 5 (0, 249)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "hag",
+                        "x": 449,
+                        "y": 292,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Sunlit Wetlands — Chests & bags #15",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Barbed Bulrush 6 (1, 232)",
@@ -28560,16 +28665,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 144,
-                        "y": 382,
+                        "map": "hag",
+                        "x": 450,
+                        "y": 352,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Chests & bags #15",
+                "name": "Sunlit Wetlands — Chests & bags #16",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Buried Chest 1 (2, 217)",
@@ -28582,16 +28687,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 146,
-                        "y": 404,
+                        "map": "hag",
+                        "x": 456,
+                        "y": 407,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Chests & bags #16",
+                "name": "Sunlit Wetlands — Chests & bags #17",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Barbed Bulrush 5 (7, 295)",
@@ -28604,16 +28709,38 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 152,
-                        "y": 291,
+                        "map": "hag",
+                        "x": 471,
+                        "y": 129,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Chests & bags #17",
+                "name": "Sunlit Wetlands — Chests & bags #18",
+                "sections": [
+                    {
+                        "name": "Sunlit Wetlands: Barbed Bulrush 4 (10, 271)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "hag",
+                        "x": 485,
+                        "y": 213,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Sunlit Wetlands — Chests & bags #19",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Barbed Bulrush 8 (15, 230)",
@@ -28626,16 +28753,38 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 165,
-                        "y": 385,
+                        "map": "hag",
+                        "x": 501,
+                        "y": 359,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Chests & bags #18",
+                "name": "Sunlit Wetlands — Chests & bags #20",
+                "sections": [
+                    {
+                        "name": "Sunlit Wetlands: Barbed Bulrush 19 (20, 262)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "hag",
+                        "x": 518,
+                        "y": 245,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Sunlit Wetlands — Chests & bags #21",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Barbed Bulrush 3 (23, 251)",
@@ -28648,16 +28797,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 176,
-                        "y": 355,
+                        "map": "hag",
+                        "x": 530,
+                        "y": 286,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Chests & bags #19",
+                "name": "Sunlit Wetlands — Chests & bags #22",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Barbed Bulrush 18 (31, 269)",
@@ -28670,16 +28819,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 187,
-                        "y": 329,
+                        "map": "hag",
+                        "x": 557,
+                        "y": 222,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Chests & bags #20",
+                "name": "Sunlit Wetlands — Chests & bags #23",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Barbed Bulrush 2 (39, 254)",
@@ -28692,16 +28841,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 200,
-                        "y": 350,
+                        "map": "hag",
+                        "x": 587,
+                        "y": 273,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Chests & bags #21",
+                "name": "Sunlit Wetlands — Chests & bags #24",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Pile of Bones 6 (49, 277)",
@@ -28714,16 +28863,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 213,
-                        "y": 317,
+                        "map": "hag",
+                        "x": 621,
+                        "y": 192,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Chests & bags #22",
+                "name": "Sunlit Wetlands — Chests & bags #25",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Barbed Bulrush 14 (56, 251)",
@@ -28736,16 +28885,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 224,
-                        "y": 355,
+                        "map": "hag",
+                        "x": 647,
+                        "y": 285,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Chests & bags #23",
+                "name": "Sunlit Wetlands — Chests & bags #26",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Barbed Bulrush 21 (69, 274)",
@@ -28758,16 +28907,38 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 243,
-                        "y": 322,
+                        "map": "hag",
+                        "x": 694,
+                        "y": 205,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Chests & bags #24",
+                "name": "Sunlit Wetlands — Chests & bags #27",
+                "sections": [
+                    {
+                        "name": "Sunlit Wetlands: Barbed Bulrush 13 (70, 218)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "hag",
+                        "x": 696,
+                        "y": 401,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Sunlit Wetlands — Chests & bags #28",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Barbed Bulrush 1 (72, 290)",
@@ -28780,16 +28951,104 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 248,
-                        "y": 298,
+                        "map": "hag",
+                        "x": 704,
+                        "y": 146,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Chests & bags #25",
+                "name": "Sunlit Wetlands — Chests & bags #29",
+                "sections": [
+                    {
+                        "name": "Sunlit Wetlands: Barbed Bulrush 15 (78, 268)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "hag",
+                        "x": 724,
+                        "y": 224,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Sunlit Wetlands — Chests & bags #30",
+                "sections": [
+                    {
+                        "name": "Sunlit Wetlands: Wooden Crevice (86, 213)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "hag",
+                        "x": 762,
+                        "y": 419,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Sunlit Wetlands — Chests & bags #31",
+                "sections": [
+                    {
+                        "name": "Sunlit Wetlands: Wooden Chest 3 (92, 212)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "hag",
+                        "x": 777,
+                        "y": 414,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Sunlit Wetlands — Chests & bags #32",
+                "sections": [
+                    {
+                        "name": "Sunlit Wetlands: Barbed Bulrush 11 (102, 250)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "hag",
+                        "x": 809,
+                        "y": 288,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Sunlit Wetlands — Chests & bags #33",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Pile of Bones 2 (-364, 587)",
@@ -28803,15 +29062,15 @@
                 "map_locations": [
                     {
                         "map": "hag_interiors",
-                        "x": 370,
-                        "y": 283,
+                        "x": 69,
+                        "y": 255,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Chests & bags #26",
+                "name": "Sunlit Wetlands — Chests & bags #34",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Pile of Bones 3 (-350, 594)",
@@ -28825,15 +29084,15 @@
                 "map_locations": [
                     {
                         "map": "hag_interiors",
-                        "x": 410,
-                        "y": 262,
+                        "x": 131,
+                        "y": 223,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Chests & bags #27",
+                "name": "Sunlit Wetlands — Chests & bags #35",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Wicker Chest 1 (-324, 568)",
@@ -28847,15 +29106,15 @@
                 "map_locations": [
                     {
                         "map": "hag_interiors",
-                        "x": 490,
-                        "y": 341,
+                        "x": 253,
+                        "y": 343,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Chests & bags #28",
+                "name": "Sunlit Wetlands — Chests & bags #36",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Pile of Bones 4 (-309, 571)",
@@ -28869,15 +29128,15 @@
                 "map_locations": [
                     {
                         "map": "hag_interiors",
-                        "x": 535,
-                        "y": 333,
+                        "x": 321,
+                        "y": 331,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Chests & bags #29",
+                "name": "Sunlit Wetlands — Chests & bags #37",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Pouch 1 (-306, 544)",
@@ -28891,15 +29150,15 @@
                 "map_locations": [
                     {
                         "map": "hag_interiors",
-                        "x": 546,
-                        "y": 416,
+                        "x": 338,
+                        "y": 457,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Chests & bags #30",
+                "name": "Sunlit Wetlands — Chests & bags #38",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Pouch 2 (-297, 596)",
@@ -28913,15 +29172,15 @@
                 "map_locations": [
                     {
                         "map": "hag_interiors",
-                        "x": 572,
-                        "y": 256,
+                        "x": 376,
+                        "y": 215,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Chests & bags #31",
+                "name": "Sunlit Wetlands — Chests & bags #39",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Pile of Bones 1 (-291, 594)",
@@ -28935,15 +29194,15 @@
                 "map_locations": [
                     {
                         "map": "hag_interiors",
-                        "x": 590,
-                        "y": 262,
+                        "x": 404,
+                        "y": 224,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Chests & bags #32",
+                "name": "Sunlit Wetlands — Chests & bags #40",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Heavy Chest (-414, 604)",
@@ -28957,15 +29216,15 @@
                 "map_locations": [
                     {
                         "map": "hag_interiors",
-                        "x": 789,
-                        "y": 311,
+                        "x": 701,
+                        "y": 297,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Sunlit Wetlands — Chests & bags #33",
+                "name": "Sunlit Wetlands — Chests & bags #41",
                 "sections": [
                     {
                         "name": "Sunlit Wetlands: Wicker Chest 2 (-411, 598)",
@@ -28979,8 +29238,8 @@
                 "map_locations": [
                     {
                         "map": "hag_interiors",
-                        "x": 819,
-                        "y": 361,
+                        "x": 745,
+                        "y": 375,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -29003,9 +29262,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "hag_interiors",
-                        "x": 29,
-                        "y": 322,
+                        "map": "hag",
+                        "x": 169,
+                        "y": 204,
                         "size": 14,
                         "shape": "triangle",
                         "force_invisibility_rules": [

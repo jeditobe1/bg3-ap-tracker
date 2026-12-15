@@ -252,26 +252,6 @@
     }
    ]
   },
-  "hag": {
-   "level": "WLD_Main_A",
-   "zones": [
-    {
-     "title": "Riverside",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
-      -54.2,
-      187.3,
-      115.4,
-      277.8
-     ]
-    }
-   ]
-  },
   "underdark": {
    "level": "WLD_Main_A",
    "zones": [
@@ -721,31 +701,6 @@
       "*"
      ],
      "world_bbox_override": [
-      -98.4,
-      205.7,
-      116.5,
-      322.2
-     ],
-     "world_bbox_filter": [
-      -79.6,
-      214.7,
-      97.7,
-      313.2
-     ],
-     "source_tab": "hag",
-     "_containers": 45,
-     "_covered": 45
-    },
-    {
-     "title": "Sunlit Wetlands 2",
-     "level": "WLD_Main_A",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
       -378.7,
       528.5,
       -276.3,
@@ -762,7 +717,7 @@
      "_covered": 8
     },
     {
-     "title": "Sunlit Wetlands 3",
+     "title": "Sunlit Wetlands 2",
      "level": "WLD_Main_A",
      "char_building": [
       "*"

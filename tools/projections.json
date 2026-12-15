@@ -1590,16 +1590,16 @@
           ],
           "title": "Riverside",
           "world_bbox": [
-            -54.2,
+            -98.4,
             187.3,
-            115.4,
-            277.8
+            116.5,
+            322.2
           ],
           "world_bbox_base": [
-            -54.2,
+            -98.4,
             187.3,
-            115.4,
-            277.8
+            116.5,
+            322.2
           ]
         }
       ]
@@ -1614,7 +1614,7 @@
           "canvas_rect": [
             0,
             32,
-            312,
+            474,
             608
           ],
           "char_building": [
@@ -1626,41 +1626,6 @@
           ],
           "source_tab": "hag",
           "title": "Sunlit Wetlands",
-          "world_bbox": [
-            -98.4,
-            205.7,
-            116.5,
-            322.2
-          ],
-          "world_bbox_base": [
-            -98.4,
-            205.7,
-            116.5,
-            322.2
-          ],
-          "world_bbox_filter": [
-            -79.6,
-            214.7,
-            97.7,
-            313.2
-          ]
-        },
-        {
-          "canvas_rect": [
-            324,
-            32,
-            312,
-            608
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "WLD_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "hag",
-          "title": "Sunlit Wetlands 2",
           "world_bbox": [
             -378.7,
             528.5,
@@ -1682,9 +1647,9 @@
         },
         {
           "canvas_rect": [
-            648,
+            486,
             32,
-            312,
+            474,
             608
           ],
           "char_building": [
@@ -1695,7 +1660,7 @@
             "*"
           ],
           "source_tab": "hag",
-          "title": "Sunlit Wetlands 3",
+          "title": "Sunlit Wetlands 2",
           "world_bbox": [
             -428.7,
             583.4,

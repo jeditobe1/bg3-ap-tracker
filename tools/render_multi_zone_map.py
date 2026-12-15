@@ -213,6 +213,21 @@ REGION_DEFINITIONS = {
             },
         ],
     },
+    # The kill-framed Riverside frame stopped short of the wetlands around it,
+    # so the planner put 45 surface containers on the Interiors map in a zone
+    # that overlapped this one: the same ground on two maps, its checks split
+    # between them. One frame takes in both.
+    "hag": {
+        "level": "WLD_Main_A",
+        "zones": [
+            {
+                "title": "Riverside",
+                "char_building": ["*"],
+                "patch_building": ["*"],
+                "world_bbox_override": (-98.4, 187.3, 116.5, 322.2),
+            },
+        ],
+    },
     # All 5 Zhentarim Basement checks are questsanity, so this zone has no
     # kill chars to frame it -- the bbox comes from the two hideout patch
     # tags instead (Larian spells the basement one "Zhenatrim").
