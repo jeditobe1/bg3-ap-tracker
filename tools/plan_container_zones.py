@@ -107,6 +107,10 @@ TITLE_AREAS = {
         ((26.0, 50.0, 108.0, 96.0), "Tiefling Hideout"),
         ((-466.0, -219.0, -407.0, -165.0), "Underground Passage"),
     ],
+    "underdark": [
+        ((-450.0, 217.0, -381.0, 345.0), "Festering Cove"),
+        ((130.0, -448.0, 180.0, -399.0), "Arcane Tower Basement"),
+    ],
 }
 
 

@@ -723,7 +723,7 @@
    "auto_grid": true,
    "zones": [
     {
-     "title": "Underdark",
+     "title": "Festering Cove",
      "level": "WLD_Main_A",
      "char_building": [
       "*"
@@ -748,7 +748,7 @@
      "_covered": 9
     },
     {
-     "title": "Underdark 2",
+     "title": "Arcane Tower Basement",
      "level": "WLD_Main_A",
      "char_building": [
       "*"
