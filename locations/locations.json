@@ -1145,9 +1145,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "grove_interiors",
-                        "x": 580,
-                        "y": 443,
+                        "map": "grove",
+                        "x": 711,
+                        "y": 169,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -3203,10 +3203,35 @@
                         "name": "Grove: Kill Za'krug"
                     },
                     {
+                        "ref": "Ravaged Beach/Beach — Chests & bags #1 (on Druid Grove)/Beach: Buried Chest (202, 387)",
+                        "name": "Beach: Buried Chest (202, 387)"
+                    },
+                    {
                         "name": "Chests & bags",
+                        "item_count": 2,
+                        "visibility_rules": [
+                            "containersanity,show_containers"
+                        ],
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Chests & bags (Goblin Camp)",
                         "item_count": 1,
                         "visibility_rules": [
                             "containersanity,show_containers"
+                        ],
+                        "access_rules": [
+                            "level_fragment:8,gate_goblin_camp"
+                        ],
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Clutter",
+                        "item_count": 3,
+                        "visibility_rules": [
+                            "containersanity,show_containers,show_clutter"
                         ],
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
@@ -3227,8 +3252,8 @@
                 "map_locations": [
                     {
                         "map": "act1_overworld",
-                        "x": 1544,
-                        "y": 766
+                        "x": 1524,
+                        "y": 811
                     }
                 ]
             },
@@ -3269,7 +3294,7 @@
                 ]
             },
             {
-                "name": "Druid Grove: Emerald Grove (interior) (Overview)",
+                "name": "Druid Grove: Tiefling Leaders (Overview)",
                 "sections": [
                     {
                         "name": "Chests & bags (Goblin Camp)",
@@ -3305,7 +3330,7 @@
                 ]
             },
             {
-                "name": "Druid Grove: Emerald Grove 2 (Overview)",
+                "name": "Druid Grove: Hidden Vault (Overview)",
                 "sections": [
                     {
                         "name": "Clutter (Goblin Camp)",
@@ -3329,7 +3354,7 @@
                 ]
             },
             {
-                "name": "Druid Grove: Emerald Grove 3 (Overview)",
+                "name": "Druid Grove: Tiefling Hideout (Overview)",
                 "sections": [
                     {
                         "name": "Chests & bags (Goblin Camp)",
@@ -3365,7 +3390,7 @@
                 ]
             },
             {
-                "name": "Druid Grove: Grove Interiors (Overview)",
+                "name": "Druid Grove: Underground Passage (Overview)",
                 "sections": [
                     {
                         "name": "Chests & bags (Goblin Camp)",
@@ -3397,52 +3422,6 @@
                         "map": "act1_overworld",
                         "x": 1475,
                         "y": 364
-                    }
-                ]
-            },
-            {
-                "name": "Druid Grove: Emerald Grove 4 (Overview)",
-                "sections": [
-                    {
-                        "ref": "Ravaged Beach/Beach — Chests & bags #1 (on Druid Grove)/Beach: Buried Chest (202, 387)",
-                        "name": "Beach: Buried Chest (202, 387)"
-                    },
-                    {
-                        "name": "Chests & bags",
-                        "item_count": 1,
-                        "visibility_rules": [
-                            "containersanity,show_containers"
-                        ],
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Chests & bags (Goblin Camp)",
-                        "item_count": 1,
-                        "visibility_rules": [
-                            "containersanity,show_containers"
-                        ],
-                        "access_rules": [
-                            "level_fragment:8,gate_goblin_camp"
-                        ],
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Clutter",
-                        "item_count": 3,
-                        "visibility_rules": [
-                            "containersanity,show_containers,show_clutter"
-                        ],
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "act1_overworld",
-                        "x": 1393,
-                        "y": 973
                     }
                 ]
             },
@@ -4341,8 +4320,8 @@
                 "map_locations": [
                     {
                         "map": "grove",
-                        "x": 730,
-                        "y": 163
+                        "x": 742,
+                        "y": 115
                     }
                 ]
             },
@@ -4359,8 +4338,8 @@
                 "map_locations": [
                     {
                         "map": "grove",
-                        "x": 758,
-                        "y": 158
+                        "x": 768,
+                        "y": 128
                     }
                 ]
             },
@@ -4377,8 +4356,8 @@
                 "map_locations": [
                     {
                         "map": "grove",
-                        "x": 722,
-                        "y": 135
+                        "x": 723,
+                        "y": 93
                     }
                 ]
             },
@@ -4395,8 +4374,8 @@
                 "map_locations": [
                     {
                         "map": "grove",
-                        "x": 737,
-                        "y": 110
+                        "x": 735,
+                        "y": 66
                     }
                 ]
             },
@@ -4413,8 +4392,8 @@
                 "map_locations": [
                     {
                         "map": "grove",
-                        "x": 697,
-                        "y": 151
+                        "x": 702,
+                        "y": 113
                     }
                 ]
             },
@@ -4431,8 +4410,8 @@
                 "map_locations": [
                     {
                         "map": "grove",
-                        "x": 706,
-                        "y": 180
+                        "x": 721,
+                        "y": 135
                     }
                 ]
             },
@@ -4450,7 +4429,7 @@
                     {
                         "map": "grove",
                         "x": 697,
-                        "y": 121
+                        "y": 81
                     }
                 ]
             },
@@ -4467,13 +4446,40 @@
                 "map_locations": [
                     {
                         "map": "grove",
-                        "x": 759,
-                        "y": 129
+                        "x": 760,
+                        "y": 82
                     }
                 ]
             },
             {
                 "name": "Emerald Grove — Clutter #1",
+                "sections": [
+                    {
+                        "name": "Emerald Grove: Wooden Barrel 1 (157, 361)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Emerald Grove: Wooden Barrel 41 (160, 368)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "grove",
+                        "x": 625,
+                        "y": 211,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Emerald Grove — Clutter #2",
                 "sections": [
                     {
                         "name": "Emerald Grove: Wooden Barrel 2 (149, 369)",
@@ -4486,53 +4492,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "grove_interiors",
-                        "x": 380,
-                        "y": 509,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Emerald Grove — Clutter #2",
-                "sections": [
-                    {
-                        "name": "Emerald Grove: Wooden Barrel 1 (157, 361)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "grove_interiors",
-                        "x": 411,
-                        "y": 538,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Emerald Grove — Clutter #3",
-                "sections": [
-                    {
-                        "name": "Emerald Grove: Wooden Barrel 41 (160, 368)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "grove_interiors",
-                        "x": 419,
-                        "y": 512,
+                        "map": "grove",
+                        "x": 607,
+                        "y": 203,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -4652,6 +4614,28 @@
                 "name": "Emerald Grove — Chests & bags #6",
                 "sections": [
                     {
+                        "name": "Emerald Grove: Heavy Chest 1 (166, 357)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "grove",
+                        "x": 641,
+                        "y": 227,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Emerald Grove — Chests & bags #7",
+                "sections": [
+                    {
                         "name": "Emerald Grove: Backpack 7 (167, 420)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
@@ -4663,37 +4647,15 @@
                 "map_locations": [
                     {
                         "map": "grove",
-                        "x": 584,
-                        "y": 149,
+                        "x": 642,
+                        "y": 105,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Emerald Grove — Chests & bags #7",
-                "sections": [
-                    {
-                        "name": "Emerald Grove: Heavy Chest 1 (166, 357)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "grove_interiors",
-                        "x": 445,
-                        "y": 555,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Emerald Grove — Clutter #4",
+                "name": "Emerald Grove — Clutter #3",
                 "sections": [
                     {
                         "name": "Emerald Grove: Bottle Rack 5 (204, 583)",
@@ -4803,7 +4765,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #5",
+                "name": "Emerald Grove — Clutter #4",
                 "sections": [
                     {
                         "name": "Emerald Grove: Bottle Rack 7 (214, 574)",
@@ -4908,7 +4870,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #6",
+                "name": "Emerald Grove — Clutter #5",
                 "sections": [
                     {
                         "name": "Emerald Grove: Open Crate 1 (-437, -1)",
@@ -5008,7 +4970,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #7",
+                "name": "Emerald Grove — Clutter #6",
                 "sections": [
                     {
                         "name": "Emerald Grove: Open Crate 10 (208, 496)",
@@ -5098,7 +5060,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #8",
+                "name": "Emerald Grove — Clutter #7",
                 "sections": [
                     {
                         "name": "Emerald Grove: Damaged Vase 3 (179, 550)",
@@ -5183,7 +5145,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #9",
+                "name": "Emerald Grove — Clutter #8",
                 "sections": [
                     {
                         "name": "Emerald Grove: Open Crate 6 (184, 473)",
@@ -5248,7 +5210,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #10",
+                "name": "Emerald Grove — Clutter #9",
                 "sections": [
                     {
                         "name": "Emerald Grove: Bottle Rack 1 (-440, -10)",
@@ -5313,7 +5275,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #11",
+                "name": "Emerald Grove — Clutter #10",
                 "sections": [
                     {
                         "name": "Emerald Grove: Damaged Vase 5 (205, 515)",
@@ -5373,7 +5335,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #12",
+                "name": "Emerald Grove — Clutter #11",
                 "sections": [
                     {
                         "name": "Emerald Grove: Open Crate 15 (162, 555)",
@@ -5428,7 +5390,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #13",
+                "name": "Emerald Grove — Clutter #12",
                 "sections": [
                     {
                         "name": "Emerald Grove: Burlap Sack 4 (-465, 1)",
@@ -5478,7 +5440,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #14",
+                "name": "Emerald Grove — Clutter #13",
                 "sections": [
                     {
                         "name": "Emerald Grove: Burlap Sack 13 (177, 612)",
@@ -5523,7 +5485,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #15",
+                "name": "Emerald Grove — Clutter #14",
                 "sections": [
                     {
                         "name": "Emerald Grove: Open Crate 13 (187, 575)",
@@ -5568,7 +5530,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #16",
+                "name": "Emerald Grove — Clutter #15",
                 "sections": [
                     {
                         "name": "Emerald Grove: Wooden Crate 19 (180, 440)",
@@ -5602,8 +5564,8 @@
                 "map_locations": [
                     {
                         "map": "grove",
-                        "x": 624,
-                        "y": 87,
+                        "x": 668,
+                        "y": 66,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -5613,7 +5575,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #17",
+                "name": "Emerald Grove — Clutter #16",
                 "sections": [
                     {
                         "name": "Emerald Grove: Burlap Sack 14 (219, 607)",
@@ -5653,7 +5615,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #18",
+                "name": "Emerald Grove — Clutter #17",
                 "sections": [
                     {
                         "name": "Emerald Grove: Bottle Rack 4 (-472, -7)",
@@ -5693,7 +5655,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #19",
+                "name": "Emerald Grove — Clutter #18",
                 "sections": [
                     {
                         "name": "Emerald Grove: Vase 20 (-451, -20)",
@@ -5733,7 +5695,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #20",
+                "name": "Emerald Grove — Clutter #19",
                 "sections": [
                     {
                         "name": "Emerald Grove: Vase 10 (-448, 6)",
@@ -5773,7 +5735,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #21",
+                "name": "Emerald Grove — Clutter #20",
                 "sections": [
                     {
                         "name": "Emerald Grove: Wooden Barrel 35 (200, 557)",
@@ -5808,7 +5770,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #22",
+                "name": "Emerald Grove — Clutter #21",
                 "sections": [
                     {
                         "name": "Emerald Grove: Open Crate 25 (223, 504)",
@@ -5843,7 +5805,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #23",
+                "name": "Emerald Grove — Clutter #22",
                 "sections": [
                     {
                         "name": "Emerald Grove: Vase 47 (238, 487)",
@@ -5878,7 +5840,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #24",
+                "name": "Emerald Grove — Clutter #23",
                 "sections": [
                     {
                         "name": "Emerald Grove: Bottle Rack 3 (-450, -6)",
@@ -5913,7 +5875,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #25",
+                "name": "Emerald Grove — Clutter #24",
                 "sections": [
                     {
                         "name": "Emerald Grove: Vase 17 (-430, -6)",
@@ -5948,7 +5910,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #26",
+                "name": "Emerald Grove — Clutter #25",
                 "sections": [
                     {
                         "name": "Emerald Grove: Wooden Barrel 28 (162, 540)",
@@ -5978,7 +5940,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #27",
+                "name": "Emerald Grove — Clutter #26",
                 "sections": [
                     {
                         "name": "Emerald Grove: Wooden Crate 21 (187, 444)",
@@ -6008,7 +5970,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #28",
+                "name": "Emerald Grove — Clutter #27",
                 "sections": [
                     {
                         "name": "Emerald Grove: Vase 29 (223, 524)",
@@ -6038,7 +6000,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #29",
+                "name": "Emerald Grove — Clutter #28",
                 "sections": [
                     {
                         "name": "Emerald Grove: Wooden Crate 18 (232, 547)",
@@ -6068,7 +6030,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #30",
+                "name": "Emerald Grove — Clutter #29",
                 "sections": [
                     {
                         "name": "Emerald Grove: Damaged Vase 2 (265, 528)",
@@ -6098,7 +6060,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #31",
+                "name": "Emerald Grove — Clutter #30",
                 "sections": [
                     {
                         "name": "Emerald Grove: Vase 48 (284, 494)",
@@ -6128,7 +6090,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #32",
+                "name": "Emerald Grove — Clutter #31",
                 "sections": [
                     {
                         "name": "Emerald Grove: Bottle Rack 2 (-477, -14)",
@@ -6158,7 +6120,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #33",
+                "name": "Emerald Grove — Clutter #32",
                 "sections": [
                     {
                         "name": "Emerald Grove: Wicker Basket 14 (-470, -17)",
@@ -6188,7 +6150,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #34",
+                "name": "Emerald Grove — Clutter #33",
                 "sections": [
                     {
                         "name": "Emerald Grove: Vase 14 (-446, 13)",
@@ -6218,7 +6180,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #35",
+                "name": "Emerald Grove — Clutter #34",
                 "sections": [
                     {
                         "name": "Emerald Grove: Wooden Barrel 34 (175, 563)",
@@ -6243,7 +6205,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #36",
+                "name": "Emerald Grove — Clutter #35",
                 "sections": [
                     {
                         "name": "Emerald Grove: Wooden Trunk 6 (190, 557)",
@@ -6268,7 +6230,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #37",
+                "name": "Emerald Grove — Clutter #36",
                 "sections": [
                     {
                         "name": "Emerald Grove: Wooden Barrel 37 (215, 584)",
@@ -6293,7 +6255,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #38",
+                "name": "Emerald Grove — Clutter #37",
                 "sections": [
                     {
                         "name": "Emerald Grove: Haystack (216, 534)",
@@ -6318,7 +6280,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #39",
+                "name": "Emerald Grove — Clutter #38",
                 "sections": [
                     {
                         "name": "Emerald Grove: Open Crate 12 (252, 554)",
@@ -6343,7 +6305,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #40",
+                "name": "Emerald Grove — Clutter #39",
                 "sections": [
                     {
                         "name": "Emerald Grove: Bucket of Fish (267, 515)",
@@ -6368,7 +6330,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #41",
+                "name": "Emerald Grove — Clutter #40",
                 "sections": [
                     {
                         "name": "Emerald Grove: Vase 8 (-463, -3)",
@@ -6393,7 +6355,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #42",
+                "name": "Emerald Grove — Clutter #41",
                 "sections": [
                     {
                         "name": "Emerald Grove: Wicker Basket 11 (-462, -19)",
@@ -6418,7 +6380,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #43",
+                "name": "Emerald Grove — Clutter #42",
                 "sections": [
                     {
                         "name": "Emerald Grove: Vase 4 (-444, 38)",
@@ -6443,7 +6405,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #44",
+                "name": "Emerald Grove — Clutter #43",
                 "sections": [
                     {
                         "name": "Emerald Grove: Vase 15 (-442, 7)",
@@ -6468,7 +6430,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #45",
+                "name": "Emerald Grove — Clutter #44",
                 "sections": [
                     {
                         "name": "Emerald Grove: Vase 9 (-434, 14)",
@@ -6493,7 +6455,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #46",
+                "name": "Emerald Grove — Clutter #45",
                 "sections": [
                     {
                         "name": "Emerald Grove: Wicker Basket 16 (-431, 4)",
@@ -6518,7 +6480,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #47",
+                "name": "Emerald Grove — Clutter #46",
                 "sections": [
                     {
                         "name": "Emerald Grove: Burlap Sack 10 (-66, 62)",
@@ -6598,7 +6560,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #48",
+                "name": "Emerald Grove — Clutter #47",
                 "sections": [
                     {
                         "name": "Emerald Grove: Row of Books 1 (-60, 67)",
@@ -6658,7 +6620,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #49",
+                "name": "Emerald Grove — Clutter #48",
                 "sections": [
                     {
                         "name": "Emerald Grove: Wooden Barrel 3 (-428, -196)",
@@ -6718,7 +6680,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #50",
+                "name": "Emerald Grove — Clutter #49",
                 "sections": [
                     {
                         "name": "Emerald Grove: Burlap Sack 7 (-61, 53)",
@@ -6758,7 +6720,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #51",
+                "name": "Emerald Grove — Clutter #50",
                 "sections": [
                     {
                         "name": "Emerald Grove: Row of Books 3 (-57, 76)",
@@ -6798,7 +6760,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #52",
+                "name": "Emerald Grove — Clutter #51",
                 "sections": [
                     {
                         "name": "Emerald Grove: Vase 55 (175, 84)",
@@ -6838,7 +6800,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #53",
+                "name": "Emerald Grove — Clutter #52",
                 "sections": [
                     {
                         "name": "Emerald Grove: Burlap Sack 1 (-44, 81)",
@@ -6873,7 +6835,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #54",
+                "name": "Emerald Grove — Clutter #53",
                 "sections": [
                     {
                         "name": "Emerald Grove: Wooden Crate 12 (176, 80)",
@@ -6908,7 +6870,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #55",
+                "name": "Emerald Grove — Clutter #54",
                 "sections": [
                     {
                         "name": "Emerald Grove: Vase 58 (184, 85)",
@@ -6943,7 +6905,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #56",
+                "name": "Emerald Grove — Clutter #55",
                 "sections": [
                     {
                         "name": "Emerald Grove: Vase 56 (186, 80)",
@@ -6978,7 +6940,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #57",
+                "name": "Emerald Grove — Clutter #56",
                 "sections": [
                     {
                         "name": "Emerald Grove: Burlap Sack 2 (-48, 80)",
@@ -7008,7 +6970,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #58",
+                "name": "Emerald Grove — Clutter #57",
                 "sections": [
                     {
                         "name": "Emerald Grove: Wooden Crate 30 (79, 80)",
@@ -7038,7 +7000,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #59",
+                "name": "Emerald Grove — Clutter #58",
                 "sections": [
                     {
                         "name": "Emerald Grove: Vase 38 (-56, 68)",
@@ -7063,7 +7025,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #60",
+                "name": "Emerald Grove — Clutter #59",
                 "sections": [
                     {
                         "name": "Emerald Grove: Vase 65 (175, 83)",
@@ -7088,7 +7050,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #61",
+                "name": "Emerald Grove — Clutter #60",
                 "sections": [
                     {
                         "name": "Emerald Grove: Wooden Trunk 15 (184, 83)",
@@ -7113,7 +7075,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #62",
+                "name": "Emerald Grove — Clutter #61",
                 "sections": [
                     {
                         "name": "Emerald Grove: Wooden Barrel 39 (87, 73)",
@@ -7138,7 +7100,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #63",
+                "name": "Emerald Grove — Clutter #62",
                 "sections": [
                     {
                         "name": "Emerald Grove: Wooden Barrel 40 (91, 77)",
@@ -7163,7 +7125,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Clutter #64",
+                "name": "Emerald Grove — Clutter #63",
                 "sections": [
                     {
                         "name": "Emerald Grove: Wooden Crate 29 (92, 69)",
@@ -7896,6 +7858,31 @@
                 "name": "Emerald Grove — Chests & bags #29",
                 "sections": [
                     {
+                        "name": "Emerald Grove: Skeleton (153, 366)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "grove",
+                        "x": 614,
+                        "y": 210,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ],
+                "access_rules": [
+                    "level_fragment:8,gate_goblin_camp"
+                ]
+            },
+            {
+                "name": "Emerald Grove — Chests & bags #30",
+                "sections": [
+                    {
                         "name": "Emerald Grove: Wicker Chest 3 (-473, -13)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
@@ -7918,7 +7905,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Chests & bags #30",
+                "name": "Emerald Grove — Chests & bags #31",
                 "sections": [
                     {
                         "name": "Emerald Grove: Stone Tablets 22 (-469, 6)",
@@ -7943,7 +7930,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Chests & bags #31",
+                "name": "Emerald Grove — Chests & bags #32",
                 "sections": [
                     {
                         "name": "Emerald Grove: Stone Tablets 20 (-463, 0)",
@@ -7968,7 +7955,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Chests & bags #32",
+                "name": "Emerald Grove — Chests & bags #33",
                 "sections": [
                     {
                         "name": "Emerald Grove: Backpack 4 (-462, -20)",
@@ -7993,7 +7980,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Chests & bags #33",
+                "name": "Emerald Grove — Chests & bags #34",
                 "sections": [
                     {
                         "name": "Emerald Grove: Storage Chest 1 (-454, -25)",
@@ -8018,7 +8005,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Chests & bags #34",
+                "name": "Emerald Grove — Chests & bags #35",
                 "sections": [
                     {
                         "name": "Emerald Grove: Wicker Chest 4 (-453, -11)",
@@ -8043,7 +8030,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Chests & bags #35",
+                "name": "Emerald Grove — Chests & bags #36",
                 "sections": [
                     {
                         "name": "Emerald Grove: Stone Tablets 1 (-444, 25)",
@@ -8068,7 +8055,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Chests & bags #36",
+                "name": "Emerald Grove — Chests & bags #37",
                 "sections": [
                     {
                         "name": "Emerald Grove: Wooden Chest 1 (-444, -12)",
@@ -8093,7 +8080,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Chests & bags #37",
+                "name": "Emerald Grove — Chests & bags #38",
                 "sections": [
                     {
                         "name": "Emerald Grove: Pouch 4 (92, 74)",
@@ -8123,7 +8110,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Chests & bags #38",
+                "name": "Emerald Grove — Chests & bags #39",
                 "sections": [
                     {
                         "name": "Emerald Grove: Buried Chest 2 (-451, -180)",
@@ -8148,7 +8135,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Chests & bags #39",
+                "name": "Emerald Grove — Chests & bags #40",
                 "sections": [
                     {
                         "name": "Emerald Grove: Wooden Chest 5 (-57, 65)",
@@ -8173,7 +8160,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Chests & bags #40",
+                "name": "Emerald Grove — Chests & bags #41",
                 "sections": [
                     {
                         "name": "Emerald Grove: Backpack 1 (-47, 78)",
@@ -8198,7 +8185,7 @@
                 ]
             },
             {
-                "name": "Emerald Grove — Chests & bags #41",
+                "name": "Emerald Grove — Chests & bags #42",
                 "sections": [
                     {
                         "name": "Emerald Grove: Heavy Chest 5 (-422, -204)",
@@ -8214,31 +8201,6 @@
                         "map": "grove_interiors",
                         "x": 231,
                         "y": 562,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ],
-                "access_rules": [
-                    "level_fragment:8,gate_goblin_camp"
-                ]
-            },
-            {
-                "name": "Emerald Grove — Chests & bags #42",
-                "sections": [
-                    {
-                        "name": "Emerald Grove: Skeleton (153, 366)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "grove_interiors",
-                        "x": 393,
-                        "y": 522,
                         "size": 12,
                         "shape": "diamond"
                     }

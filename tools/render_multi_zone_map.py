@@ -192,7 +192,8 @@ REGION_DEFINITIONS = {
                 "title": "Grove Gate",
                 "char_building": ["*"],
                 "patch_building": ["*"],
-                "world_bbox_override": (146.4, 387.5, 277.7, 457.5),
+                # South to z 345 for the containers on the road outside the gate.
+                "world_bbox_override": (140.0, 345.0, 277.7, 457.5),
                 "cell": (1, 0, 1, 1),
             },
             {

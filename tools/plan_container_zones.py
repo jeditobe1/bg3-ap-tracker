@@ -90,14 +90,31 @@ FOLD_INTO = {
 # Titles for zones whose level name doesn't read well. Keyed by (tab, level).
 TITLE_OVERRIDES = {
     ("rivington", "BGO_WyrmsCrossing_C"): "Rivington",
-    ("grove", "WLD_RangerCamp_I"): "Emerald Grove",
-    ("grove", "WLD_DruidSubs_B"): "Grove Interiors",
     ("iron_throne", "CTY_DockWarehouseBasement_A"): "Dock Warehouse",
     ("cazador", "CTY_CazSideRooms_A"): "Side Rooms",
     ("last_light", "SCL_VillageSubs_E"): "Inn Cellar",
     ("blighted_village", "WLD_VillageSubs_C"): "Village Cellars",
     ("crypt", "WLD_Main_A"): "Crypt Entrance",       # the surface outside the crypt
 }
+
+
+# Titles by place, for islands that share a level: {tab: [(world box, title)]}.
+# An island whose centre is in the box takes the title, ahead of the above.
+TITLE_AREAS = {
+    "grove": [
+        ((-81.0, 38.0, -28.0, 96.0), "Tiefling Leaders"),
+        ((160.0, 64.0, 201.0, 100.0), "Hidden Vault"),
+        ((26.0, 50.0, 108.0, 96.0), "Tiefling Hideout"),
+        ((-466.0, -219.0, -407.0, -165.0), "Underground Passage"),
+    ],
+}
+
+
+def area_title(tab: str, isl) -> str | None:
+    b = extent(isl)
+    cx, cz = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
+    return next((t for a, t in TITLE_AREAS.get(tab, ())
+                 if a[0] <= cx <= a[2] and a[1] <= cz <= a[3]), None)
 
 
 def level_title(level: str) -> str:
@@ -289,7 +306,7 @@ def main(argv=None) -> int:
                 continue
             dom = Counter(r["level"] for r in isl).most_common(1)[0][0]
             prefix = Counter(r["prefix"] for r in isl).most_common(1)[0][0]
-            title = TITLE_OVERRIDES.get((tab, dom))
+            title = area_title(tab, isl) or TITLE_OVERRIDES.get((tab, dom))
             if title is None:
                 title = prefix if prefix not in (G.REGION_DISPLAY_NAMES[tab], "Lower City East",
                                                   "Lower City Central", "Lower City West") else level_title(dom)

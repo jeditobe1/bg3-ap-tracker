@@ -474,7 +474,7 @@
    "auto_grid": true,
    "zones": [
     {
-     "title": "Emerald Grove",
+     "title": "Tiefling Leaders",
      "level": "WLD_Main_A",
      "char_building": [
       "*"
@@ -499,7 +499,7 @@
      "_covered": 36
     },
     {
-     "title": "Emerald Grove 2",
+     "title": "Hidden Vault",
      "level": "WLD_Main_A",
      "char_building": [
       "*"
@@ -524,7 +524,7 @@
      "_covered": 15
     },
     {
-     "title": "Emerald Grove 3",
+     "title": "Tiefling Hideout",
      "level": "WLD_Main_A",
      "char_building": [
       "*"
@@ -549,7 +549,7 @@
      "_covered": 10
     },
     {
-     "title": "Grove Interiors",
+     "title": "Underground Passage",
      "level": "WLD_Main_A",
      "char_building": [
       "*"
@@ -572,31 +572,6 @@
      "source_tab": "grove",
      "_containers": 10,
      "_covered": 10
-    },
-    {
-     "title": "Emerald Grove 4",
-     "level": "WLD_Main_A",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
-      134.2,
-      342.0,
-      217.5,
-      401.7
-     ],
-     "world_bbox_filter": [
-      143.2,
-      351.0,
-      208.5,
-      392.7
-     ],
-     "source_tab": "grove",
-     "_containers": 6,
-     "_covered": 6
     }
    ]
   },

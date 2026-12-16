@@ -1195,14 +1195,14 @@
           ],
           "title": "Grove Gate",
           "world_bbox": [
-            146.4,
-            387.5,
+            140.0,
+            345.0,
             277.7,
             457.5
           ],
           "world_bbox_base": [
-            146.4,
-            387.5,
+            140.0,
+            345.0,
             277.7,
             457.5
           ]
@@ -1298,7 +1298,7 @@
             "*"
           ],
           "source_tab": "grove",
-          "title": "Emerald Grove",
+          "title": "Tiefling Leaders",
           "world_bbox": [
             -80.8,
             37.6,
@@ -1333,7 +1333,7 @@
             "*"
           ],
           "source_tab": "grove",
-          "title": "Emerald Grove 2",
+          "title": "Hidden Vault",
           "world_bbox": [
             159.8,
             63.6,
@@ -1368,7 +1368,7 @@
             "*"
           ],
           "source_tab": "grove",
-          "title": "Emerald Grove 3",
+          "title": "Tiefling Hideout",
           "world_bbox": [
             25.8,
             49.8,
@@ -1403,7 +1403,7 @@
             "*"
           ],
           "source_tab": "grove",
-          "title": "Grove Interiors",
+          "title": "Underground Passage",
           "world_bbox": [
             -465.8,
             -218.6,
@@ -1421,41 +1421,6 @@
             -209.6,
             -416.0,
             -173.7
-          ]
-        },
-        {
-          "canvas_rect": [
-            324,
-            358,
-            312,
-            282
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "WLD_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "grove",
-          "title": "Emerald Grove 4",
-          "world_bbox": [
-            134.2,
-            342.0,
-            217.5,
-            401.7
-          ],
-          "world_bbox_base": [
-            134.2,
-            342.0,
-            217.5,
-            401.7
-          ],
-          "world_bbox_filter": [
-            143.2,
-            351.0,
-            208.5,
-            392.7
           ]
         }
       ]
