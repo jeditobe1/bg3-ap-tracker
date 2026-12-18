@@ -114,10 +114,10 @@
         "img": "images/maps/monastery.png"
     },
     {
-        "name": "monastery_interiors",
+        "name": "monastery_grounds",
         "location_size": 16,
         "location_border_thickness": 2,
-        "img": "images/maps/monastery_interiors.png"
+        "img": "images/maps/monastery_grounds.png"
     },
     {
         "name": "creche",

@@ -38197,52 +38197,6 @@
         "name": "Rosymorn Monastery",
         "children": [
             {
-                "name": "Rosymorn Monastery (Overview)",
-                "sections": [
-                    {
-                        "name": "Kills",
-                        "item_count": 24,
-                        "visibility_rules": [
-                            "killsanity,show_kills"
-                        ]
-                    },
-                    {
-                        "name": "Quests",
-                        "item_count": 13,
-                        "visibility_rules": [
-                            "questsanity,show_quests"
-                        ],
-                        "chest_unopened_img": "images/items/quest_marker_unopened.png",
-                        "chest_opened_img": "images/items/quest_marker_opened.png"
-                    },
-                    {
-                        "name": "Chests & bags",
-                        "item_count": 5,
-                        "visibility_rules": [
-                            "containersanity,show_containers"
-                        ],
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Clutter",
-                        "item_count": 7,
-                        "visibility_rules": [
-                            "containersanity,show_containers,show_clutter"
-                        ],
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "act1_overworld",
-                        "x": 357,
-                        "y": 306
-                    }
-                ]
-            },
-            {
                 "name": "Rosymorn Monastery: Mountain Pass (Overview)",
                 "sections": [
                     {
@@ -38274,6 +38228,15 @@
                         "name": "Monastery: Kill Ghoul 4"
                     },
                     {
+                        "name": "Quests",
+                        "item_count": 13,
+                        "visibility_rules": [
+                            "questsanity,show_quests"
+                        ],
+                        "chest_unopened_img": "images/items/quest_marker_unopened.png",
+                        "chest_opened_img": "images/items/quest_marker_opened.png"
+                    },
+                    {
                         "name": "Chests & bags",
                         "item_count": 17,
                         "visibility_rules": [
@@ -38296,16 +38259,23 @@
                     {
                         "map": "act1_overworld",
                         "x": 357,
-                        "y": 243
+                        "y": 306
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery: Gith Creche (Overview)",
+                "name": "Rosymorn Monastery (interior) (Overview)",
                 "sections": [
                     {
+                        "name": "Kills",
+                        "item_count": 24,
+                        "visibility_rules": [
+                            "killsanity,show_kills"
+                        ]
+                    },
+                    {
                         "name": "Chests & bags",
-                        "item_count": 54,
+                        "item_count": 59,
                         "visibility_rules": [
                             "containersanity,show_containers"
                         ],
@@ -38314,7 +38284,7 @@
                     },
                     {
                         "name": "Clutter",
-                        "item_count": 52,
+                        "item_count": 59,
                         "visibility_rules": [
                             "containersanity,show_containers,show_clutter"
                         ],
@@ -38326,7 +38296,7 @@
                     {
                         "map": "act1_overworld",
                         "x": 357,
-                        "y": 368
+                        "y": 243
                     }
                 ]
             },
@@ -38616,8 +38586,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 185,
-                        "y": 302
+                        "x": 482,
+                        "y": 306
                     }
                 ]
             },
@@ -38634,8 +38604,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 141,
-                        "y": 254
+                        "x": 440,
+                        "y": 252
                     }
                 ]
             },
@@ -38652,8 +38622,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 157,
-                        "y": 230
+                        "x": 456,
+                        "y": 228
                     }
                 ]
             },
@@ -38670,8 +38640,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 134,
-                        "y": 290
+                        "x": 439,
+                        "y": 289
                     }
                 ]
             },
@@ -38688,8 +38658,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 210,
-                        "y": 254
+                        "x": 503,
+                        "y": 252
                     }
                 ]
             },
@@ -38706,8 +38676,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 188,
-                        "y": 273
+                        "x": 490,
+                        "y": 278
                     }
                 ]
             },
@@ -38724,8 +38694,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 159,
-                        "y": 277
+                        "x": 462,
+                        "y": 272
                     }
                 ]
             },
@@ -38741,9 +38711,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 775,
-                        "y": 245
+                        "map": "monastery_grounds",
+                        "x": 487,
+                        "y": 293
                     }
                 ]
             },
@@ -38759,9 +38729,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 738,
-                        "y": 242
+                        "map": "monastery_grounds",
+                        "x": 453,
+                        "y": 290
                     }
                 ]
             },
@@ -38777,9 +38747,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 574,
-                        "y": 200
+                        "map": "monastery_grounds",
+                        "x": 298,
+                        "y": 246
                     }
                 ]
             },
@@ -38795,9 +38765,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 582,
-                        "y": 228
+                        "map": "monastery_grounds",
+                        "x": 310,
+                        "y": 272
                     }
                 ]
             },
@@ -38813,9 +38783,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 551,
-                        "y": 274
+                        "map": "monastery_grounds",
+                        "x": 286,
+                        "y": 318
                     }
                 ]
             },
@@ -38831,9 +38801,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 533,
-                        "y": 322
+                        "map": "monastery_grounds",
+                        "x": 256,
+                        "y": 362
                     }
                 ]
             },
@@ -38849,9 +38819,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 535,
-                        "y": 232
+                        "map": "monastery_grounds",
+                        "x": 259,
+                        "y": 282
                     }
                 ]
             },
@@ -38867,9 +38837,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 526,
-                        "y": 259
+                        "map": "monastery_grounds",
+                        "x": 258,
+                        "y": 311
                     }
                 ]
             },
@@ -38885,9 +38855,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 528,
-                        "y": 292
+                        "map": "monastery_grounds",
+                        "x": 243,
+                        "y": 336
                     }
                 ]
             },
@@ -38903,9 +38873,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 565,
-                        "y": 357
+                        "map": "monastery_grounds",
+                        "x": 297,
+                        "y": 401
                     }
                 ]
             },
@@ -38921,9 +38891,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 569,
-                        "y": 328
+                        "map": "monastery_grounds",
+                        "x": 283,
+                        "y": 375
                     }
                 ]
             },
@@ -38939,9 +38909,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 892,
-                        "y": 215
+                        "map": "monastery_grounds",
+                        "x": 596,
+                        "y": 265
                     }
                 ]
             },
@@ -38957,9 +38927,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 602,
-                        "y": 250
+                        "map": "monastery_grounds",
+                        "x": 328,
+                        "y": 295
                     }
                 ]
             },
@@ -38975,9 +38945,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 631,
-                        "y": 330
+                        "map": "monastery_grounds",
+                        "x": 346,
+                        "y": 370
                     }
                 ]
             },
@@ -38993,9 +38963,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 606,
-                        "y": 314
+                        "map": "monastery_grounds",
+                        "x": 333,
+                        "y": 345
                     }
                 ]
             },
@@ -39011,9 +38981,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 555,
-                        "y": 303
+                        "map": "monastery_grounds",
+                        "x": 281,
+                        "y": 346
                     }
                 ]
             },
@@ -39029,9 +38999,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 595,
-                        "y": 341
+                        "map": "monastery_grounds",
+                        "x": 321,
+                        "y": 384
                     }
                 ]
             },
@@ -39047,9 +39017,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 583,
-                        "y": 297
+                        "map": "monastery_grounds",
+                        "x": 307,
+                        "y": 359
                     }
                 ]
             },
@@ -39065,9 +39035,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 602,
-                        "y": 191
+                        "map": "monastery_grounds",
+                        "x": 327,
+                        "y": 241
                     }
                 ]
             },
@@ -39083,9 +39053,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 629,
-                        "y": 241
+                        "map": "monastery_grounds",
+                        "x": 356,
+                        "y": 288
                     }
                 ]
             },
@@ -39101,9 +39071,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 579,
-                        "y": 268
+                        "map": "monastery_grounds",
+                        "x": 315,
+                        "y": 322
                     }
                 ]
             },
@@ -39119,9 +39089,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 625,
-                        "y": 292
+                        "map": "monastery_grounds",
+                        "x": 361,
+                        "y": 339
                     }
                 ]
             },
@@ -39137,9 +39107,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 560,
-                        "y": 246
+                        "map": "monastery_grounds",
+                        "x": 287,
+                        "y": 289
                     }
                 ]
             },
@@ -39155,9 +39125,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 621,
-                        "y": 213
+                        "map": "monastery_grounds",
+                        "x": 349,
+                        "y": 260
                     }
                 ]
             },
@@ -39278,8 +39248,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 204,
-                        "y": 309,
+                        "x": 507,
+                        "y": 313,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -39287,38 +39257,6 @@
             },
             {
                 "name": "Rosymorn Monastery — Clutter #2",
-                "sections": [
-                    {
-                        "name": "Rosymorn Monastery: Damaged Vase 2 (26, 34)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Rosymorn Monastery: Vase 1 (26, 33)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Rosymorn Monastery: Vase 2 (27, 31)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "monastery",
-                        "x": 497,
-                        "y": 279,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Rosymorn Monastery — Clutter #3",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wooden Barrel 12 (-74, -158)",
@@ -39337,15 +39275,15 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 200,
-                        "y": 340,
+                        "x": 503,
+                        "y": 347,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #4",
+                "name": "Rosymorn Monastery — Clutter #3",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Burlap Sack 4 (-67, -110)",
@@ -39364,15 +39302,15 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 210,
-                        "y": 268,
+                        "x": 517,
+                        "y": 264,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #5",
+                "name": "Rosymorn Monastery — Clutter #4",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Vase 11 (-49, -136)",
@@ -39391,15 +39329,15 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 245,
-                        "y": 305,
+                        "x": 553,
+                        "y": 309,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #6",
+                "name": "Rosymorn Monastery — Clutter #5",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wooden Crate 9 (-48, -178)",
@@ -39418,15 +39356,15 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 242,
-                        "y": 372,
+                        "x": 550,
+                        "y": 383,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #7",
+                "name": "Rosymorn Monastery — Clutter #6",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Burlap Sack 1 (-107, -92)",
@@ -39440,15 +39378,15 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 143,
-                        "y": 237,
+                        "x": 442,
+                        "y": 233,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #8",
+                "name": "Rosymorn Monastery — Clutter #7",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wooden Barrel 11 (-86, -167)",
@@ -39462,15 +39400,15 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 181,
-                        "y": 356,
+                        "x": 482,
+                        "y": 365,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #9",
+                "name": "Rosymorn Monastery — Clutter #8",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Open Crate 2 (-24, -16)",
@@ -39484,15 +39422,15 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 280,
-                        "y": 115,
+                        "x": 593,
+                        "y": 98,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #10",
+                "name": "Rosymorn Monastery — Clutter #9",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wooden Crate 10 (-3, 6)",
@@ -39506,15 +39444,15 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 313,
-                        "y": 80,
+                        "x": 629,
+                        "y": 59,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #11",
+                "name": "Rosymorn Monastery — Clutter #10",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wooden Crate 4 (12, -0)",
@@ -39528,103 +39466,15 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 338,
-                        "y": 91,
+                        "x": 656,
+                        "y": 70,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #12",
-                "sections": [
-                    {
-                        "name": "Rosymorn Monastery: Wooden Trunk 4 (28, 38)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "monastery",
-                        "x": 507,
-                        "y": 251,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Rosymorn Monastery — Clutter #13",
-                "sections": [
-                    {
-                        "name": "Rosymorn Monastery: Wooden Crate 6 (32, 37)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "monastery",
-                        "x": 540,
-                        "y": 255,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Rosymorn Monastery — Clutter #14",
-                "sections": [
-                    {
-                        "name": "Rosymorn Monastery: Wooden Crate 8 (34, 34)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "monastery",
-                        "x": 534,
-                        "y": 273,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Rosymorn Monastery — Clutter #15",
-                "sections": [
-                    {
-                        "name": "Rosymorn Monastery: Wine Rack 5 (37, 27)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers,show_clutter"
-                ],
-                "map_locations": [
-                    {
-                        "map": "monastery",
-                        "x": 550,
-                        "y": 317,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Rosymorn Monastery — Clutter #16",
+                "name": "Rosymorn Monastery — Clutter #11",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wine Rack 10 (40, 34)",
@@ -39662,16 +39512,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 269,
-                        "y": 368,
+                        "map": "monastery_grounds",
+                        "x": 301,
+                        "y": 320,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #17",
+                "name": "Rosymorn Monastery — Clutter #12",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wine Rack 1 (46, 40)",
@@ -39709,16 +39559,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 285,
-                        "y": 345,
+                        "map": "monastery_grounds",
+                        "x": 314,
+                        "y": 298,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #18",
+                "name": "Rosymorn Monastery — Clutter #13",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Damaged Vase 1 (99, 53)",
@@ -39756,16 +39606,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 548,
-                        "y": 267,
+                        "map": "monastery_grounds",
+                        "x": 570,
+                        "y": 224,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #19",
+                "name": "Rosymorn Monastery — Clutter #14",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wine Rack 11 (53, 29)",
@@ -39798,16 +39648,48 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 317,
-                        "y": 384,
+                        "map": "monastery_grounds",
+                        "x": 347,
+                        "y": 336,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #20",
+                "name": "Rosymorn Monastery — Clutter #15",
+                "sections": [
+                    {
+                        "name": "Rosymorn Monastery: Damaged Vase 2 (26, 34)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Rosymorn Monastery: Vase 1 (26, 33)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Rosymorn Monastery: Vase 2 (27, 31)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "monastery_grounds",
+                        "x": 229,
+                        "y": 324,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Rosymorn Monastery — Clutter #16",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Damaged Vase 3 (69, 56)",
@@ -39830,16 +39712,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 406,
-                        "y": 266,
+                        "map": "monastery_grounds",
+                        "x": 436,
+                        "y": 224,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #21",
+                "name": "Rosymorn Monastery — Clutter #17",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wooden Barrel 1 (100, 49)",
@@ -39862,16 +39744,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 548,
-                        "y": 296,
+                        "map": "monastery_grounds",
+                        "x": 570,
+                        "y": 252,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #22",
+                "name": "Rosymorn Monastery — Clutter #18",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wine Rack 6 (41, 46)",
@@ -39889,16 +39771,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 263,
-                        "y": 303,
+                        "map": "monastery_grounds",
+                        "x": 284,
+                        "y": 259,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #23",
+                "name": "Rosymorn Monastery — Clutter #19",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Vase 12 (88, 59)",
@@ -39916,16 +39798,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 494,
-                        "y": 241,
+                        "map": "monastery_grounds",
+                        "x": 519,
+                        "y": 200,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #24",
+                "name": "Rosymorn Monastery — Clutter #20",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Wooden Barrel 10 (98, 38)",
@@ -39943,16 +39825,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 541,
-                        "y": 346,
+                        "map": "monastery_grounds",
+                        "x": 563,
+                        "y": 300,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Clutter #25",
+                "name": "Rosymorn Monastery — Clutter #21",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Vase 8 (103, 58)",
@@ -39970,9 +39852,97 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 561,
-                        "y": 249,
+                        "map": "monastery_grounds",
+                        "x": 583,
+                        "y": 208,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Rosymorn Monastery — Clutter #22",
+                "sections": [
+                    {
+                        "name": "Rosymorn Monastery: Wooden Trunk 4 (28, 38)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "monastery_grounds",
+                        "x": 238,
+                        "y": 298,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Rosymorn Monastery — Clutter #23",
+                "sections": [
+                    {
+                        "name": "Rosymorn Monastery: Wooden Crate 6 (32, 37)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "monastery_grounds",
+                        "x": 257,
+                        "y": 297,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Rosymorn Monastery — Clutter #24",
+                "sections": [
+                    {
+                        "name": "Rosymorn Monastery: Wooden Crate 8 (34, 34)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "monastery_grounds",
+                        "x": 263,
+                        "y": 325,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Rosymorn Monastery — Clutter #25",
+                "sections": [
+                    {
+                        "name": "Rosymorn Monastery: Wine Rack 5 (37, 27)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers,show_clutter"
+                ],
+                "map_locations": [
+                    {
+                        "map": "monastery_grounds",
+                        "x": 278,
+                        "y": 360,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -39992,9 +39962,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 285,
-                        "y": 238,
+                        "map": "monastery_grounds",
+                        "x": 321,
+                        "y": 198,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40014,9 +39984,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 309,
-                        "y": 432,
+                        "map": "monastery_grounds",
+                        "x": 344,
+                        "y": 384,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40036,9 +40006,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 357,
-                        "y": 426,
+                        "map": "monastery_grounds",
+                        "x": 389,
+                        "y": 375,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40058,9 +40028,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 359,
-                        "y": 242,
+                        "map": "monastery_grounds",
+                        "x": 391,
+                        "y": 201,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40080,9 +40050,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 376,
-                        "y": 381,
+                        "map": "monastery_grounds",
+                        "x": 407,
+                        "y": 333,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40102,9 +40072,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 386,
-                        "y": 423,
+                        "map": "monastery_grounds",
+                        "x": 417,
+                        "y": 372,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40124,9 +40094,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 447,
-                        "y": 556,
+                        "map": "monastery_grounds",
+                        "x": 475,
+                        "y": 498,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40146,9 +40116,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 451,
-                        "y": 246,
+                        "map": "monastery_grounds",
+                        "x": 478,
+                        "y": 205,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40168,9 +40138,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 466,
-                        "y": 582,
+                        "map": "monastery_grounds",
+                        "x": 493,
+                        "y": 523,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40190,9 +40160,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 467,
-                        "y": 278,
+                        "map": "monastery_grounds",
+                        "x": 494,
+                        "y": 235,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40212,9 +40182,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 468,
-                        "y": 245,
+                        "map": "monastery_grounds",
+                        "x": 495,
+                        "y": 204,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40234,9 +40204,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 505,
-                        "y": 207,
+                        "map": "monastery_grounds",
+                        "x": 530,
+                        "y": 168,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40256,9 +40226,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 564,
-                        "y": 279,
+                        "map": "monastery_grounds",
+                        "x": 586,
+                        "y": 236,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40278,9 +40248,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 594,
-                        "y": 331,
+                        "map": "monastery_grounds",
+                        "x": 614,
+                        "y": 285,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40300,9 +40270,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 614,
-                        "y": 327,
+                        "map": "monastery_grounds",
+                        "x": 633,
+                        "y": 281,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40313,11 +40283,6 @@
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Animal Carcass 1 (-14, -27)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Rosymorn Monastery: Berry Bush 1 (-15, -18)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     },
@@ -40333,8 +40298,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 300,
-                        "y": 129,
+                        "x": 617,
+                        "y": 119,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40355,8 +40320,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 84,
-                        "y": 345,
+                        "x": 375,
+                        "y": 353,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40377,8 +40342,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 130,
-                        "y": 304,
+                        "x": 425,
+                        "y": 307,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40399,8 +40364,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 120,
-                        "y": 278,
+                        "x": 443,
+                        "y": 275,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40421,8 +40386,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 155,
-                        "y": 255,
+                        "x": 454,
+                        "y": 253,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40443,8 +40408,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 184,
-                        "y": 339,
+                        "x": 485,
+                        "y": 346,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40465,8 +40430,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 184,
-                        "y": 287,
+                        "x": 476,
+                        "y": 280,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40487,8 +40452,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 188,
-                        "y": 319,
+                        "x": 490,
+                        "y": 325,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40509,8 +40474,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 202,
-                        "y": 222,
+                        "x": 505,
+                        "y": 217,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40531,8 +40496,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 226,
-                        "y": 117,
+                        "x": 532,
+                        "y": 100,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40553,8 +40518,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 237,
-                        "y": 144,
+                        "x": 545,
+                        "y": 130,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40575,8 +40540,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 250,
-                        "y": 305,
+                        "x": 559,
+                        "y": 308,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40597,8 +40562,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 256,
-                        "y": 138,
+                        "x": 566,
+                        "y": 123,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40619,8 +40584,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 262,
-                        "y": 263,
+                        "x": 572,
+                        "y": 262,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40628,6 +40593,28 @@
             },
             {
                 "name": "Rosymorn Monastery — Chests & bags #15",
+                "sections": [
+                    {
+                        "name": "Rosymorn Monastery: Berry Bush 1 (-15, -18)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "monastery",
+                        "x": 608,
+                        "y": 102,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Rosymorn Monastery — Chests & bags #16",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Collapsed Burrow 1 (1, -7)",
@@ -40641,30 +40628,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 320,
-                        "y": 101,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Rosymorn Monastery — Chests & bags #16",
-                "sections": [
-                    {
-                        "name": "Rosymorn Monastery: Opulent Chest 3 (28, 37)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "monastery",
-                        "x": 508,
-                        "y": 258,
+                        "x": 636,
+                        "y": 82,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40674,7 +40639,37 @@
                 "name": "Rosymorn Monastery — Chests & bags #17",
                 "sections": [
                     {
-                        "name": "Rosymorn Monastery: Skeleton 10 (33, 34)",
+                        "name": "Rosymorn Monastery: Buried Chest 5 (50, 64)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Rosymorn Monastery: Pile of Bones 5 (47, 63)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Rosymorn Monastery: Skeleton 21 (52, 66)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Rosymorn Monastery: Skeleton 23 (53, 63)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Rosymorn Monastery: Skeleton 29 (48, 64)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Rosymorn Monastery: Skeleton 30 (52, 61)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    },
+                    {
+                        "name": "Rosymorn Monastery: Skeleton 31 (49, 64)",
                         "chest_unopened_img": "images/items/container_chest.png",
                         "chest_opened_img": "images/items/container_chest_opened.png"
                     }
@@ -40684,9 +40679,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery",
-                        "x": 531,
-                        "y": 273,
+                        "map": "monastery_grounds",
+                        "x": 340,
+                        "y": 180,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -40694,72 +40689,6 @@
             },
             {
                 "name": "Rosymorn Monastery — Chests & bags #18",
-                "sections": [
-                    {
-                        "name": "Rosymorn Monastery: Gremishka Nest 1 (37, 33)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "monastery",
-                        "x": 537,
-                        "y": 274,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Rosymorn Monastery — Chests & bags #19",
-                "sections": [
-                    {
-                        "name": "Rosymorn Monastery: Gremishka Nest 2 (38, 22)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "monastery",
-                        "x": 553,
-                        "y": 332,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Rosymorn Monastery — Chests & bags #20",
-                "sections": [
-                    {
-                        "name": "Rosymorn Monastery: Gremishka Nest 3 (38, 42)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "monastery",
-                        "x": 558,
-                        "y": 229,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Rosymorn Monastery — Chests & bags #21",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Pile of Bones 1 (105, 44)",
@@ -40802,63 +40731,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 574,
-                        "y": 310,
+                        "map": "monastery_grounds",
+                        "x": 582,
+                        "y": 265,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #22",
-                "sections": [
-                    {
-                        "name": "Rosymorn Monastery: Buried Chest 5 (50, 64)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Rosymorn Monastery: Skeleton 21 (52, 66)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Rosymorn Monastery: Skeleton 23 (53, 63)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Rosymorn Monastery: Skeleton 29 (48, 64)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Rosymorn Monastery: Skeleton 30 (52, 61)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Rosymorn Monastery: Skeleton 31 (49, 64)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "monastery_interiors",
-                        "x": 307,
-                        "y": 219,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Rosymorn Monastery — Chests & bags #23",
+                "name": "Rosymorn Monastery — Chests & bags #19",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Opulent Chest 2 (74, 77)",
@@ -40891,16 +40773,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 429,
-                        "y": 140,
+                        "map": "monastery_grounds",
+                        "x": 458,
+                        "y": 104,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #24",
+                "name": "Rosymorn Monastery — Chests & bags #20",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Pile of Bones 6 (71, 57)",
@@ -40923,16 +40805,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 412,
-                        "y": 255,
+                        "map": "monastery_grounds",
+                        "x": 442,
+                        "y": 213,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #25",
+                "name": "Rosymorn Monastery — Chests & bags #21",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 28 (72, 65)",
@@ -40955,43 +40837,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 419,
-                        "y": 205,
+                        "map": "monastery_grounds",
+                        "x": 448,
+                        "y": 166,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #26",
-                "sections": [
-                    {
-                        "name": "Rosymorn Monastery: Pile of Bones 5 (47, 63)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    },
-                    {
-                        "name": "Rosymorn Monastery: Skeleton 36 (45, 63)",
-                        "chest_unopened_img": "images/items/container_chest.png",
-                        "chest_opened_img": "images/items/container_chest_opened.png"
-                    }
-                ],
-                "visibility_rules": [
-                    "containersanity,show_containers"
-                ],
-                "map_locations": [
-                    {
-                        "map": "monastery_interiors",
-                        "x": 285,
-                        "y": 223,
-                        "size": 12,
-                        "shape": "diamond"
-                    }
-                ]
-            },
-            {
-                "name": "Rosymorn Monastery — Chests & bags #27",
+                "name": "Rosymorn Monastery — Chests & bags #22",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 20 (62, 68)",
@@ -41009,16 +40864,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 360,
-                        "y": 196,
+                        "map": "monastery_grounds",
+                        "x": 392,
+                        "y": 158,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #28",
+                "name": "Rosymorn Monastery — Chests & bags #23",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 17 (81, 43)",
@@ -41036,16 +40891,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 458,
-                        "y": 318,
+                        "map": "monastery_grounds",
+                        "x": 485,
+                        "y": 273,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #29",
+                "name": "Rosymorn Monastery — Chests & bags #24",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 5 (97, 67)",
@@ -41063,16 +40918,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 531,
-                        "y": 198,
+                        "map": "monastery_grounds",
+                        "x": 555,
+                        "y": 160,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #30",
+                "name": "Rosymorn Monastery — Chests & bags #25",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Pouch (98, 18)",
@@ -41090,16 +40945,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 544,
-                        "y": 440,
+                        "map": "monastery_grounds",
+                        "x": 567,
+                        "y": 389,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #31",
+                "name": "Rosymorn Monastery — Chests & bags #26",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Broken Cabinet 2 (104, 51)",
@@ -41117,9 +40972,119 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 574,
-                        "y": 283,
+                        "map": "monastery_grounds",
+                        "x": 595,
+                        "y": 239,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Rosymorn Monastery — Chests & bags #27",
+                "sections": [
+                    {
+                        "name": "Rosymorn Monastery: Opulent Chest 3 (28, 37)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "monastery_grounds",
+                        "x": 239,
+                        "y": 305,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Rosymorn Monastery — Chests & bags #28",
+                "sections": [
+                    {
+                        "name": "Rosymorn Monastery: Skeleton 10 (33, 34)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "monastery_grounds",
+                        "x": 261,
+                        "y": 325,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Rosymorn Monastery — Chests & bags #29",
+                "sections": [
+                    {
+                        "name": "Rosymorn Monastery: Gremishka Nest 1 (37, 33)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "monastery_grounds",
+                        "x": 272,
+                        "y": 320,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Rosymorn Monastery — Chests & bags #30",
+                "sections": [
+                    {
+                        "name": "Rosymorn Monastery: Gremishka Nest 2 (38, 22)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "monastery_grounds",
+                        "x": 281,
+                        "y": 361,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Rosymorn Monastery — Chests & bags #31",
+                "sections": [
+                    {
+                        "name": "Rosymorn Monastery: Gremishka Nest 3 (38, 42)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "monastery_grounds",
+                        "x": 285,
+                        "y": 275,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -41127,6 +41092,28 @@
             },
             {
                 "name": "Rosymorn Monastery — Chests & bags #32",
+                "sections": [
+                    {
+                        "name": "Rosymorn Monastery: Skeleton 36 (45, 63)",
+                        "chest_unopened_img": "images/items/container_chest.png",
+                        "chest_opened_img": "images/items/container_chest_opened.png"
+                    }
+                ],
+                "visibility_rules": [
+                    "containersanity,show_containers"
+                ],
+                "map_locations": [
+                    {
+                        "map": "monastery_grounds",
+                        "x": 317,
+                        "y": 183,
+                        "size": 12,
+                        "shape": "diamond"
+                    }
+                ]
+            },
+            {
+                "name": "Rosymorn Monastery — Chests & bags #33",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Buried Chest 3 (50, 57)",
@@ -41139,16 +41126,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 302,
-                        "y": 252,
+                        "map": "monastery_grounds",
+                        "x": 337,
+                        "y": 210,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #33",
+                "name": "Rosymorn Monastery — Chests & bags #34",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 26 (54, 65)",
@@ -41161,16 +41148,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 322,
-                        "y": 214,
+                        "map": "monastery_grounds",
+                        "x": 356,
+                        "y": 174,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #34",
+                "name": "Rosymorn Monastery — Chests & bags #35",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 4 (55, 50)",
@@ -41183,16 +41170,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 330,
-                        "y": 287,
+                        "map": "monastery_grounds",
+                        "x": 364,
+                        "y": 244,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #35",
+                "name": "Rosymorn Monastery — Chests & bags #36",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 19 (56, 59)",
@@ -41205,16 +41192,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 334,
-                        "y": 241,
+                        "map": "monastery_grounds",
+                        "x": 367,
+                        "y": 200,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #36",
+                "name": "Rosymorn Monastery — Chests & bags #37",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 25 (57, 66)",
@@ -41227,16 +41214,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 339,
-                        "y": 206,
+                        "map": "monastery_grounds",
+                        "x": 373,
+                        "y": 167,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #37",
+                "name": "Rosymorn Monastery — Chests & bags #38",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 11 (72, 82)",
@@ -41249,16 +41236,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 414,
-                        "y": 128,
+                        "map": "monastery_grounds",
+                        "x": 443,
+                        "y": 93,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #38",
+                "name": "Rosymorn Monastery — Chests & bags #39",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 34 (73, 76)",
@@ -41271,16 +41258,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 419,
-                        "y": 155,
+                        "map": "monastery_grounds",
+                        "x": 448,
+                        "y": 119,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #39",
+                "name": "Rosymorn Monastery — Chests & bags #40",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Elegant Chest 2 (77, -7)",
@@ -41293,16 +41280,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 437,
-                        "y": 565,
+                        "map": "monastery_grounds",
+                        "x": 465,
+                        "y": 507,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #40",
+                "name": "Rosymorn Monastery — Chests & bags #41",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Buried Chest 4 (79, 86)",
@@ -41315,16 +41302,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 446,
-                        "y": 106,
+                        "map": "monastery_grounds",
+                        "x": 473,
+                        "y": 72,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #41",
+                "name": "Rosymorn Monastery — Chests & bags #42",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 38 (79, 56)",
@@ -41337,16 +41324,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 449,
-                        "y": 259,
+                        "map": "monastery_grounds",
+                        "x": 477,
+                        "y": 217,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #42",
+                "name": "Rosymorn Monastery — Chests & bags #43",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 6 (87, 56)",
@@ -41359,16 +41346,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 485,
-                        "y": 257,
+                        "map": "monastery_grounds",
+                        "x": 511,
+                        "y": 215,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #43",
+                "name": "Rosymorn Monastery — Chests & bags #44",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 3 (88, 30)",
@@ -41381,16 +41368,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 491,
-                        "y": 383,
+                        "map": "monastery_grounds",
+                        "x": 516,
+                        "y": 334,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #44",
+                "name": "Rosymorn Monastery — Chests & bags #45",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 8 (95, 42)",
@@ -41403,16 +41390,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 527,
-                        "y": 326,
+                        "map": "monastery_grounds",
+                        "x": 551,
+                        "y": 280,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #45",
+                "name": "Rosymorn Monastery — Chests & bags #46",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Broken Cabinet 1 (100, 51)",
@@ -41425,16 +41412,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 551,
-                        "y": 279,
+                        "map": "monastery_grounds",
+                        "x": 573,
+                        "y": 236,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #46",
+                "name": "Rosymorn Monastery — Chests & bags #47",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Gilded Chest (111, 49)",
@@ -41447,16 +41434,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 606,
-                        "y": 293,
+                        "map": "monastery_grounds",
+                        "x": 625,
+                        "y": 249,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #47",
+                "name": "Rosymorn Monastery — Chests & bags #48",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Painted Chest (122, 37)",
@@ -41469,16 +41456,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 658,
-                        "y": 350,
+                        "map": "monastery_grounds",
+                        "x": 674,
+                        "y": 303,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #48",
+                "name": "Rosymorn Monastery — Chests & bags #49",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Buried Chest 2 (125, -7)",
@@ -41491,16 +41478,16 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 675,
-                        "y": 566,
+                        "map": "monastery_grounds",
+                        "x": 691,
+                        "y": 508,
                         "size": 12,
                         "shape": "diamond"
                     }
                 ]
             },
             {
-                "name": "Rosymorn Monastery — Chests & bags #49",
+                "name": "Rosymorn Monastery — Chests & bags #50",
                 "sections": [
                     {
                         "name": "Rosymorn Monastery: Skeleton 2 (126, 19)",
@@ -41513,9 +41500,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 679,
-                        "y": 438,
+                        "map": "monastery_grounds",
+                        "x": 695,
+                        "y": 387,
                         "size": 12,
                         "shape": "diamond"
                     }
@@ -41538,9 +41525,9 @@
                 ],
                 "map_locations": [
                     {
-                        "map": "monastery_interiors",
-                        "x": 425,
-                        "y": 144,
+                        "map": "monastery_grounds",
+                        "x": 454,
+                        "y": 109,
                         "size": 14,
                         "shape": "triangle",
                         "force_invisibility_rules": [
@@ -41567,8 +41554,8 @@
                 "map_locations": [
                     {
                         "map": "monastery",
-                        "x": 90,
-                        "y": 292,
+                        "x": 381,
+                        "y": 295,
                         "size": 14,
                         "shape": "triangle",
                         "force_invisibility_rules": [
@@ -41591,7 +41578,7 @@
         ]
     },
     {
-        "name": "Rosymorn Monastery Interiors",
+        "name": "Rosymorn Monastery Grounds",
         "children": []
     },
     {

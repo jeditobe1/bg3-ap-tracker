@@ -268,13 +268,16 @@ REGION_DEFINITIONS = {
             },
         ],
     },
-    # Monastery apworld region: two zones side by side.
-    #   - Left:  Mountain Pass cliff trail (CRE_Main_A exterior,
-    #            cultists/undead). Same worldspace as the monastery
-    #            -- the player walks from trail to monastery without
-    #            a portal -- but rendered separately so the east-wing
-    #            monastery mobs aren't shrunk to nothing.
-    #   - Right: Rosymorn Monastery (CRE_Main_A interior).
+    # Monastery apworld region, two maps (generate_pack.MAP_SPLITS):
+    #   - monastery: the Mountain Pass cliff trail (CRE_Main_A exterior,
+    #     undead), the tab's first sub-tab because the player walks it first.
+    #   - monastery_grounds: Rosymorn Monastery itself, the second sub-tab.
+    # Same worldspace, no portal between them. Until 0.9.17 the monastery was
+    # a small panel beside the cliffs, and the containers past its edge went
+    # to a "Rosymorn Monastery Interiors" map that showed the same buildings
+    # again, so its checks were split between two views of one place. The
+    # frames now meet at x ~18 (the south gate): the road below the gate stays
+    # on the cliffs, everything inside the walls goes on the monastery map.
     # The Mountain Trailhead (the Gith raiders on the Risen Road, WLD_Main_A)
     # was a third zone here until 0.9.10. Its 4 kills now pin on the Waukeen's
     # Rest map, among the Gith Patrol containers (generate_pack.KILL_HOST_MAPS).
@@ -285,24 +288,30 @@ REGION_DEFINITIONS = {
                 "title": "Mountain Pass",
                 "char_building": [None],
                 "patch_building": [""],
-                # Cultists span ~25 world units; widen to 250 so the
-                # mega-patch backdrop renders at a useful scale (the
-                # crop-source-before-resize logic in render_zone makes
+                # Undead span ~40 world units; the frame takes the whole
+                # trail so the mega-patch backdrop renders at a useful scale
+                # (the crop-source-before-resize logic in render_zone makes
                 # this possible without exploding to 20k+ px intermediate
                 # images).
-                "world_bbox_override": (-200.0, -250.0, 50.0, 0.0),
-                "cell": (0, 0, 1, 2),
+                "world_bbox_override": (-200.0, -250.0, 25.0, 5.0),
+                "world_bbox_filter": (-200.0, -250.0, 18.0, 5.0),
             },
+        ],
+    },
+    "monastery_grounds": {
+        "level": "CRE_Main_A",
+        "quest_panel": False,   # its quests stay on the tab's first map
+        "zones": [
             {
                 "title": "Rosymorn Monastery",
                 "char_building": ["Monastary"],
-                # Pull both the exterior backdrop ("") and Monastary
-                # interior patches. render_zone draws the exterior on
-                # TOP of same-floor interior patches, so the rendered
-                # view shows the natural worldmap building (roofs +
-                # courtyard exterior) rather than a floor-N cutaway.
+                # Both the exterior backdrop ("") and the Monastary patches:
+                # render_zone draws the exterior on TOP of same-floor
+                # interior patches, so the view shows the natural worldmap
+                # building (roofs + courtyard) rather than a cutaway.
                 "patch_building": ["", "Monastary"],
-                "cell": (1, 0, 1, 2),
+                "world_bbox_override": (15.0, -35.0, 145.0, 95.0),
+                "world_bbox_filter": (18.0, -35.0, 145.0, 95.0),
             },
         ],
     },

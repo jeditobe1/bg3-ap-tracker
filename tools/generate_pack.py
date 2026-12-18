@@ -120,7 +120,19 @@ ACT_GROUPS: dict[str, list[str]] = {
 # and containers both go on them.
 MAP_SPLITS: dict[str, tuple[str, str]] = {
     "lower_city_east": ("lower_city_areas", "Lower City Areas"),
+    # The cliffs come first on the way in, so they keep the tab's own map and
+    # the monastery is the second sub-tab (render_multi_zone_map.py).
+    "monastery": ("monastery_grounds", "Rosymorn Monastery Grounds"),
 }
+# Sub-tab titles that differ from the map's display name. The monastery's
+# second sub-tab shares the area's title, so the follow-tab option's
+# ActivateTab(<area>) brings it forward along with the area.
+SPLIT_TAB_TITLES: dict[str, str] = {"monastery_grounds": "Rosymorn Monastery"}
+# A tab whose first sub-tab shows only part of the area gets its own title.
+# Checks pinned on that map then name it as their sub-tab, so follow-tab
+# opens it after the area (which would otherwise bring the split map forward:
+# see SPLIT_TAB_TITLES).
+FIRST_SUBTAB_TITLES: dict[str, str] = {"monastery": "Mountain Pass"}
 # KILL_HOST_MAPS: kills that sit outside every zone of their own tab are drawn
 # on this other tab's map. They stay in their own region's location group (same
 # rules, same visibility); follow-tab opens the host tab. The Gith raiders on the
@@ -167,7 +179,7 @@ INTERIOR_MAPS: dict[str, tuple[str, str]] = _load_interior_maps()
 # Every secondary map, per parent tab: (map slug, display name, sub-tab title).
 SUB_MAPS: dict[str, list[tuple[str, str, str]]] = {}
 for _parent, (_slug, _name) in MAP_SPLITS.items():
-    SUB_MAPS.setdefault(_parent, []).append((_slug, _name, _name))
+    SUB_MAPS.setdefault(_parent, []).append((_slug, _name, SPLIT_TAB_TITLES.get(_slug, _name)))
 for _parent, (_slug, _name) in INTERIOR_MAPS.items():
     SUB_MAPS.setdefault(_parent, []).append((_slug, _name, _name))
 for _parent, _subs in SUB_MAPS.items():
@@ -177,6 +189,9 @@ for _parent, _subs in SUB_MAPS.items():
         REGION_DISPLAY_NAMES[_slug] = _name
 SUB_MAP_PARENT: dict[str, str] = {s: p for p, subs in SUB_MAPS.items() for s, _n, _t in subs}
 SUB_MAP_TITLE: dict[str, str] = {s: t for subs in SUB_MAPS.values() for s, _n, t in subs}
+# The sub-tab each map is shown on, for follow-tab: secondary maps, plus a
+# tab's own map where FIRST_SUBTAB_TITLES names its sub-tab.
+MAP_SUBTAB: dict[str, str] = {**SUB_MAP_TITLE, **FIRST_SUBTAB_TITLES}
 # Tabs with no apworld region of their own.
 MAP_ONLY_TABS: set[str] = set(SUB_MAP_PARENT)
 # Interiors maps grow past 960px to fit their zones; their pins keep the
@@ -1178,8 +1193,8 @@ def _container_children(slug, display, rows, used_xy, quest_slots, out, kill_xy=
             out.setdefault("pairs", []).append((lid, f"@{code_region}/{code_name}/{sname}"))
             if child_name in hosted:
                 out.setdefault("host", {})[lid] = display
-            if kid_map[code_name] in SUB_MAP_TITLE:
-                out.setdefault("subtab", {})[lid] = SUB_MAP_TITLE[kid_map[code_name]]
+            if kid_map[code_name] in MAP_SUBTAB:
+                out.setdefault("subtab", {})[lid] = MAP_SUBTAB[kid_map[code_name]]
         agg = out.setdefault("stats", {})
         for k, v in stats.items():
             agg[k] = max(agg.get(k, 0), v) if k == "max" else agg.get(k, 0) + v
@@ -1321,8 +1336,8 @@ def emit_locations_json(
                 # tools/container_pins.py). PopTracker has no circle.
                 child["map_locations"][0]["shape"] = "trapezoid"
             used_xy.setdefault(child["map_locations"][0]["map"], set()).add((x, y))
-            if container_out is not None and child["map_locations"][0]["map"] in SUB_MAP_TITLE:
-                container_out.setdefault("subtab", {})[lid] = SUB_MAP_TITLE[child["map_locations"][0]["map"]]
+            if container_out is not None and child["map_locations"][0]["map"] in MAP_SUBTAB:
+                container_out.setdefault("subtab", {})[lid] = MAP_SUBTAB[child["map_locations"][0]["map"]]
             children.append(child)
         region_entry: dict = {
             "name": display,
@@ -1503,7 +1518,8 @@ def emit_regions_layout() -> dict:
                 content = {"type": "map", "maps": [slug]}
                 if slug in SUB_MAPS:
                     content = {"type": "tabbed", "tabs": [
-                        {"title": REGION_DISPLAY_NAMES[slug], "content": content},
+                        {"title": FIRST_SUBTAB_TITLES.get(slug, REGION_DISPLAY_NAMES[slug]),
+                         "content": content},
                         *({"title": title, "content": {"type": "map", "maps": [sub]}}
                           for sub, _name, title in SUB_MAPS[slug]),
                     ]}

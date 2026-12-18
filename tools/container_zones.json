@@ -131,8 +131,8 @@
   "monastery": {
    "Mountain Pass": [
     -18.3,
-    -25.0,
-    97.8,
+    -8.6,
+    11.7,
     21.4
    ]
   },
@@ -802,37 +802,6 @@
      "source_tab": "grymforge",
      "_containers": 12,
      "_covered": 12
-    }
-   ]
-  },
-  "monastery_interiors": {
-   "level": "CRE_Main_A",
-   "auto_grid": true,
-   "zones": [
-    {
-     "title": "Gith Creche",
-     "level": "CRE_Main_A",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
-      30.2,
-      -21.7,
-      140.9,
-      101.4
-     ],
-     "world_bbox_filter": [
-      39.2,
-      -12.7,
-      131.9,
-      92.4
-     ],
-     "source_tab": "monastery",
-     "_containers": 51,
-     "_covered": 51
     }
    ]
   },

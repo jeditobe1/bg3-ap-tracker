@@ -248,7 +248,7 @@
                                 "type": "tabbed",
                                 "tabs": [
                                     {
-                                        "title": "Rosymorn Monastery",
+                                        "title": "Mountain Pass",
                                         "content": {
                                             "type": "map",
                                             "maps": [
@@ -257,11 +257,11 @@
                                         }
                                     },
                                     {
-                                        "title": "Rosymorn Monastery Interiors",
+                                        "title": "Rosymorn Monastery",
                                         "content": {
                                             "type": "map",
                                             "maps": [
-                                                "monastery_interiors"
+                                                "monastery_grounds"
                                             ]
                                         }
                                     }

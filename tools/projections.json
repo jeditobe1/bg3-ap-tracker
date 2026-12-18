@@ -3535,7 +3535,7 @@
           "canvas_rect": [
             0,
             32,
-            474,
+            960,
             480
           ],
           "char_building": [
@@ -3549,48 +3549,25 @@
           "world_bbox": [
             -200.0,
             -250.0,
-            97.8,
+            25.0,
             21.4
           ],
           "world_bbox_base": [
             -200.0,
             -250.0,
-            50.0,
-            0.0
-          ]
-        },
-        {
-          "canvas_rect": [
-            486,
-            32,
-            474,
-            480
+            25.0,
+            5.0
           ],
-          "char_building": [
-            "Monastary"
-          ],
-          "level": "CRE_Main_A",
-          "patch_building": [
-            "",
-            "Monastary"
-          ],
-          "title": "Rosymorn Monastery",
-          "world_bbox": [
-            24.1290464,
-            15.777711999999998,
-            118.1600156,
-            51.941532
-          ],
-          "world_bbox_base": [
-            24.1290464,
-            15.777711999999998,
-            118.1600156,
-            51.941532
+          "world_bbox_filter": [
+            -200.0,
+            -250.0,
+            18.0,
+            5.0
           ]
         }
       ]
     },
-    "monastery_interiors": {
+    "monastery_grounds": {
       "canvas": [
         960,
         640
@@ -3604,31 +3581,31 @@
             608
           ],
           "char_building": [
-            "*"
+            "Monastary"
           ],
           "level": "CRE_Main_A",
           "patch_building": [
-            "*"
+            "",
+            "Monastary"
           ],
-          "source_tab": "monastery",
-          "title": "Gith Creche",
+          "title": "Rosymorn Monastery",
           "world_bbox": [
-            30.2,
-            -21.7,
-            140.9,
-            101.4
+            15.0,
+            -35.0,
+            145.0,
+            95.0
           ],
           "world_bbox_base": [
-            30.2,
-            -21.7,
-            140.9,
-            101.4
+            15.0,
+            -35.0,
+            145.0,
+            95.0
           ],
           "world_bbox_filter": [
-            39.2,
-            -12.7,
-            131.9,
-            92.4
+            18.0,
+            -35.0,
+            145.0,
+            95.0
           ]
         }
       ]
