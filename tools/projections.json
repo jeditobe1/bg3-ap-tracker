@@ -329,16 +329,16 @@
           ],
           "title": "Ritual Room",
           "world_bbox": [
-            -1971.6,
-            907.4,
-            -1881.6,
-            997.4
+            -2005.0,
+            820.0,
+            -1880.0,
+            999.0
           ],
           "world_bbox_base": [
-            -1971.6,
-            907.4,
-            -1881.6,
-            997.4
+            -2005.0,
+            820.0,
+            -1880.0,
+            999.0
           ],
           "world_bbox_filter": [
             -1953.1,
@@ -380,49 +380,6 @@
             1045.0,
             -707.2,
             1091.2
-          ]
-        }
-      ]
-    },
-    "cazador_interiors": {
-      "canvas": [
-        960,
-        640
-      ],
-      "zones": [
-        {
-          "canvas_rect": [
-            0,
-            32,
-            960,
-            608
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "CTY_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "cazador",
-          "title": "UC Cazador Chapel",
-          "world_bbox": [
-            -2002.9,
-            822.1,
-            -1908.7,
-            902.0
-          ],
-          "world_bbox_base": [
-            -2002.9,
-            822.1,
-            -1908.7,
-            902.0
-          ],
-          "world_bbox_filter": [
-            -1993.9,
-            831.1,
-            -1917.7,
-            893.0
           ]
         }
       ]
@@ -566,23 +523,29 @@
             "CursedForestTower",
             "WaterlocksKiln"
           ],
-          "title": "Cursed Forest",
+          "title": "Cursed Lands South",
           "world_bbox": [
-            -79.787656,
-            -20.3930198,
-            102.005396,
-            147.0239033
+            -72.0,
+            -130.0,
+            178.0,
+            80.0
           ],
           "world_bbox_base": [
-            -79.787656,
-            -20.3930198,
-            102.005396,
-            147.0239033
+            -72.0,
+            -130.0,
+            178.0,
+            80.0
+          ],
+          "world_bbox_filter": [
+            -300.0,
+            -300.0,
+            300.0,
+            78.0
           ]
         }
       ]
     },
-    "east_act2_interiors": {
+    "east_act2_north": {
       "canvas": [
         960,
         640
@@ -592,140 +555,38 @@
           "canvas_rect": [
             0,
             32,
-            312,
-            282
+            960,
+            608
           ],
           "char_building": [
-            "*"
+            null,
+            "CursedForestTower",
+            "WaterlocksKiln"
           ],
           "level": "SCL_Main_A",
           "patch_building": [
-            "*"
+            "",
+            "CursedForestTower",
+            "WaterlocksKiln"
           ],
-          "source_tab": "east_act2",
-          "title": "East Act 2",
+          "title": "Cursed Lands North",
           "world_bbox": [
-            64.6,
-            -115.6,
-            182.2,
-            15.2
+            5.0,
+            72.0,
+            178.0,
+            198.0
           ],
           "world_bbox_base": [
-            64.6,
-            -115.6,
-            182.2,
-            15.2
+            5.0,
+            72.0,
+            178.0,
+            198.0
           ],
           "world_bbox_filter": [
-            73.6,
-            -106.5,
-            173.2,
-            6.1
-          ]
-        },
-        {
-          "canvas_rect": [
-            324,
-            32,
-            312,
-            282
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "SCL_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "east_act2",
-          "title": "East Act 2 2",
-          "world_bbox": [
-            -77.4,
-            -132.6,
-            62.0,
-            -11.1
-          ],
-          "world_bbox_base": [
-            -77.4,
-            -132.6,
-            62.0,
-            -11.1
-          ],
-          "world_bbox_filter": [
-            -67.3,
-            -123.6,
-            51.9,
-            -20.1
-          ]
-        },
-        {
-          "canvas_rect": [
-            648,
-            32,
-            312,
-            282
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "SCL_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "east_act2",
-          "title": "East Act 2 3",
-          "world_bbox": [
-            8.9,
-            132.6,
-            153.2,
-            200.8
-          ],
-          "world_bbox_base": [
-            8.9,
-            132.6,
-            153.2,
-            200.8
-          ],
-          "world_bbox_filter": [
-            19.5,
-            141.6,
-            142.5,
-            191.8
-          ]
-        },
-        {
-          "canvas_rect": [
-            0,
-            358,
-            312,
-            282
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "SCL_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "east_act2",
-          "title": "East Act 2 4",
-          "world_bbox": [
-            90.1,
-            45.3,
-            156.3,
-            119.5
-          ],
-          "world_bbox_base": [
-            90.1,
-            45.3,
-            156.3,
-            119.5
-          ],
-          "world_bbox_filter": [
-            99.1,
-            54.3,
-            147.3,
-            110.5
+            -300.0,
+            78.0,
+            300.0,
+            400.0
           ]
         }
       ]
@@ -860,40 +721,6 @@
           "patch_building": [
             "*"
           ],
-          "title": "Intellect Devourers",
-          "world_bbox": [
-            -972.1,
-            3716.5,
-            -882.1,
-            3806.5
-          ],
-          "world_bbox_base": [
-            -972.1,
-            3716.5,
-            -882.1,
-            3806.5
-          ],
-          "world_bbox_filter": [
-            -949.6,
-            3741.6,
-            -904.6,
-            3781.4
-          ]
-        },
-        {
-          "canvas_rect": [
-            648,
-            32,
-            312,
-            218
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "END_Main",
-          "patch_building": [
-            "*"
-          ],
           "title": "Arcanists",
           "world_bbox": [
             5514.0,
@@ -918,7 +745,7 @@
           "canvas_rect": [
             324,
             294,
-            312,
+            636,
             218
           ],
           "char_building": [
@@ -951,7 +778,7 @@
         {
           "canvas_rect": [
             648,
-            294,
+            32,
             312,
             218
           ],
@@ -984,7 +811,7 @@
         }
       ]
     },
-    "endgame_interiors": {
+    "endgame_morphic_pool": {
       "canvas": [
         960,
         640
@@ -994,7 +821,7 @@
           "canvas_rect": [
             0,
             32,
-            474,
+            960,
             608
           ],
           "char_building": [
@@ -1004,60 +831,24 @@
           "patch_building": [
             "*"
           ],
-          "source_tab": "endgame",
-          "title": "Netherbrain",
+          "title": "Morphic Pool",
           "world_bbox": [
-            -979.3,
-            3666.3,
-            -875.0,
-            3731.3
+            -981.0,
+            3664.0,
+            -873.0,
+            3844.0
           ],
           "world_bbox_base": [
-            -979.3,
-            3666.3,
-            -875.0,
-            3731.3
+            -981.0,
+            3664.0,
+            -873.0,
+            3844.0
           ],
           "world_bbox_filter": [
-            -970.3,
-            3675.3,
-            -884.0,
-            3722.3
-          ]
-        },
-        {
-          "canvas_rect": [
-            486,
-            32,
-            474,
-            608
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "END_Main",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "endgame",
-          "title": "Netherbrain 2",
-          "world_bbox": [
-            -925.0,
-            3797.8,
-            -880.5,
-            3841.6
-          ],
-          "world_bbox_base": [
-            -925.0,
-            3797.8,
-            -880.5,
-            3841.6
-          ],
-          "world_bbox_filter": [
-            -916.0,
-            3806.8,
-            -889.5,
-            3832.6
+            -949.6,
+            3741.6,
+            -904.6,
+            3781.4
           ]
         }
       ]
@@ -1669,16 +1460,16 @@
           ],
           "title": "House of Grief",
           "world_bbox": [
-            -446.6,
-            -1715.1,
-            -322.1,
-            -1606.0
+            -486.0,
+            -1717.0,
+            -278.0,
+            -1572.0
           ],
           "world_bbox_base": [
-            -446.6,
-            -1696.0,
-            -322.1,
-            -1606.0
+            -486.0,
+            -1717.0,
+            -278.0,
+            -1572.0
           ],
           "world_bbox_filter": [
             -431.0,
@@ -1699,113 +1490,8 @@
           "canvas_rect": [
             0,
             32,
-            312,
-            282
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "CTY_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "house_of_grief",
-          "title": "Sharran Grotto",
-          "world_bbox": [
-            -350.7,
-            -1625.5,
-            -279.7,
-            -1576.2
-          ],
-          "world_bbox_base": [
-            -350.7,
-            -1625.5,
-            -279.7,
-            -1576.2
-          ],
-          "world_bbox_filter": [
-            -341.7,
-            -1616.5,
-            -288.7,
-            -1585.2
-          ]
-        },
-        {
-          "canvas_rect": [
-            324,
-            32,
-            312,
-            282
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "CTY_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "house_of_grief",
-          "title": "Sharran Grotto 2",
-          "world_bbox": [
-            -484.0,
-            -1689.5,
-            -433.2,
-            -1623.1
-          ],
-          "world_bbox_base": [
-            -484.0,
-            -1689.5,
-            -433.2,
-            -1623.1
-          ],
-          "world_bbox_filter": [
-            -475.0,
-            -1680.5,
-            -442.2,
-            -1632.1
-          ]
-        },
-        {
-          "canvas_rect": [
-            648,
-            32,
-            312,
-            282
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "CTY_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "house_of_grief",
-          "title": "Sharran Grotto 3",
-          "world_bbox": [
-            -422.1,
-            -1619.7,
-            -381.2,
-            -1574.4
-          ],
-          "world_bbox_base": [
-            -422.1,
-            -1619.7,
-            -381.2,
-            -1574.4
-          ],
-          "world_bbox_filter": [
-            -413.1,
-            -1610.7,
-            -390.2,
-            -1583.4
-          ]
-        },
-        {
-          "canvas_rect": [
-            0,
-            358,
-            312,
-            282
+            960,
+            608
           ],
           "char_building": [
             "*"
@@ -2191,16 +1877,16 @@
           ],
           "title": "Murder Tribunal",
           "world_bbox": [
-            -1316.3,
-            435.4,
-            -1226.3,
-            548.6
+            -1350.0,
+            435.0,
+            -1226.0,
+            569.0
           ],
           "world_bbox_base": [
-            -1316.3,
-            458.6,
-            -1226.3,
-            548.6
+            -1350.0,
+            435.0,
+            -1226.0,
+            569.0
           ],
           "world_bbox_filter": [
             -1304.0,
@@ -3220,41 +2906,6 @@
           "source_tab": "lower_city_east",
           "title": "Murder Tribunal",
           "world_bbox": [
-            -1346.4,
-            484.6,
-            -1301.7,
-            564.6
-          ],
-          "world_bbox_base": [
-            -1346.4,
-            484.6,
-            -1301.7,
-            564.6
-          ],
-          "world_bbox_filter": [
-            -1337.4,
-            493.6,
-            -1310.7,
-            555.6
-          ]
-        },
-        {
-          "canvas_rect": [
-            1446,
-            611,
-            229,
-            149
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "CTY_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "lower_city_east",
-          "title": "Murder Tribunal 2",
-          "world_bbox": [
             43.8,
             957.6,
             124.7,
@@ -3671,65 +3322,22 @@
           ],
           "title": "Towers Dungeon",
           "world_bbox": [
-            489.8,
-            -713.6,
-            656.5,
-            -585.7
+            488.0,
+            -716.0,
+            658.0,
+            -548.0
           ],
           "world_bbox_base": [
-            568.86244,
-            -654.7900000000001,
-            569.2624400000001,
-            -654.39
+            488.0,
+            -716.0,
+            658.0,
+            -548.0
           ],
           "world_bbox_filter": [
             500.0,
             -700.0,
             700.0,
             -600.0
-          ]
-        }
-      ]
-    },
-    "moonrise_interiors": {
-      "canvas": [
-        960,
-        640
-      ],
-      "zones": [
-        {
-          "canvas_rect": [
-            0,
-            32,
-            960,
-            608
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "SCL_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "moonrise",
-          "title": "Moonrise Towers Prison",
-          "world_bbox": [
-            551.0,
-            -614.5,
-            617.1,
-            -551.9
-          ],
-          "world_bbox_base": [
-            551.0,
-            -614.5,
-            617.1,
-            -551.9
-          ],
-          "world_bbox_filter": [
-            560.0,
-            -605.5,
-            608.1,
-            -560.9
           ]
         }
       ]
@@ -3822,18 +3430,18 @@
           "patch_building": [
             "*"
           ],
-          "title": "Outskirts",
+          "title": "Open Hand Temple",
           "world_bbox": [
-            18.1,
-            -1073.4,
-            108.1,
-            -983.4
+            -20.0,
+            -1075.0,
+            110.0,
+            -965.0
           ],
           "world_bbox_base": [
-            18.1,
-            -1073.4,
-            108.1,
-            -983.4
+            -20.0,
+            -1075.0,
+            110.0,
+            -965.0
           ],
           "world_bbox_filter": [
             50.5,
@@ -3889,42 +3497,7 @@
           "canvas_rect": [
             0,
             32,
-            231,
-            282
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "BGO_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "rivington",
-          "title": "Open Hand Temple",
-          "world_bbox": [
-            -17.5,
-            -1041.9,
-            32.6,
-            -966.7
-          ],
-          "world_bbox_base": [
-            -17.5,
-            -1041.9,
-            32.6,
-            -966.7
-          ],
-          "world_bbox_filter": [
-            -8.5,
-            -1032.9,
-            23.6,
-            -975.7
-          ]
-        },
-        {
-          "canvas_rect": [
-            243,
-            32,
-            231,
+            312,
             282
           ],
           "char_building": [
@@ -3957,9 +3530,9 @@
         },
         {
           "canvas_rect": [
-            486,
+            324,
             32,
-            231,
+            312,
             282
           ],
           "char_building": [
@@ -3992,9 +3565,9 @@
         },
         {
           "canvas_rect": [
-            729,
+            648,
             32,
-            231,
+            312,
             282
           ],
           "char_building": [
@@ -4029,7 +3602,7 @@
           "canvas_rect": [
             0,
             358,
-            231,
+            312,
             282
           ],
           "char_building": [
@@ -4062,9 +3635,9 @@
         },
         {
           "canvas_rect": [
-            243,
+            324,
             358,
-            231,
+            312,
             282
           ],
           "char_building": [
@@ -4097,9 +3670,9 @@
         },
         {
           "canvas_rect": [
-            486,
+            648,
             358,
-            231,
+            312,
             282
           ],
           "char_building": [
@@ -4770,24 +4343,24 @@
           "patch_building": [
             ""
           ],
-          "title": "Town Basement",
+          "title": "Mason's Guild Basement",
           "world_bbox": [
-            74.4,
-            -773.3,
-            154.9,
-            -686.6
+            74.0,
+            -775.0,
+            165.0,
+            -662.0
           ],
           "world_bbox_base": [
-            90.2,
-            -755.3,
-            121.8,
-            -748.2
+            74.0,
+            -775.0,
+            165.0,
+            -662.0
           ],
           "world_bbox_filter": [
             60.0,
             -800.0,
             200.0,
-            -700.0
+            -650.0
           ]
         },
         {
@@ -4808,16 +4381,16 @@
           ],
           "title": "HoH Morgue",
           "world_bbox": [
-            -13.2,
-            -1014.9,
-            104.5,
-            -922.9569799999999
+            -15.0,
+            -1030.0,
+            110.0,
+            -920.0
           ],
           "world_bbox_base": [
-            27.6573332,
-            -997.97234,
-            68.5526128,
-            -922.9569799999999
+            -15.0,
+            -1030.0,
+            110.0,
+            -920.0
           ],
           "world_bbox_filter": [
             0.0,
@@ -4838,8 +4411,8 @@
           "canvas_rect": [
             0,
             32,
-            312,
-            282
+            474,
+            608
           ],
           "char_building": [
             "*"
@@ -4871,80 +4444,10 @@
         },
         {
           "canvas_rect": [
-            324,
+            486,
             32,
-            312,
-            282
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "SCL_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "west_act2",
-          "title": "House of Healing Morgue",
-          "world_bbox": [
-            28.5,
-            -1027.0,
-            107.2,
-            -985.6
-          ],
-          "world_bbox_base": [
-            28.5,
-            -1027.0,
-            107.2,
-            -985.6
-          ],
-          "world_bbox_filter": [
-            37.5,
-            -1018.0,
-            98.2,
-            -994.6
-          ]
-        },
-        {
-          "canvas_rect": [
-            648,
-            32,
-            312,
-            282
-          ],
-          "char_building": [
-            "*"
-          ],
-          "level": "SCL_Main_A",
-          "patch_building": [
-            "*"
-          ],
-          "source_tab": "west_act2",
-          "title": "Mason's Guild Basement",
-          "world_bbox": [
-            87.8,
-            -714.3,
-            162.2,
-            -664.7
-          ],
-          "world_bbox_base": [
-            87.8,
-            -714.3,
-            162.2,
-            -664.7
-          ],
-          "world_bbox_filter": [
-            96.8,
-            -705.3,
-            153.2,
-            -673.7
-          ]
-        },
-        {
-          "canvas_rect": [
-            0,
-            358,
-            312,
-            282
+            474,
+            608
           ],
           "char_building": [
             "*"

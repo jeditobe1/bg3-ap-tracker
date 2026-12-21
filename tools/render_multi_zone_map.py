@@ -356,7 +356,17 @@ REGION_DEFINITIONS = {
             },
         ],
     },
-    # East Act 2 (Reithwin Cursed Forest) on SCL_Main_A. Single zone.
+    # East Act 2 (Reithwin Cursed Forest) on SCL_Main_A, two maps
+    # (generate_pack.MAP_SPLITS), split at z 78 where both the kills and the
+    # containers have a gap:
+    #   - east_act2 (first sub-tab): the south, with the mastiffs, meazels,
+    #     the shambling-mound clearing and Kar'niss's caravan, and most of
+    #     the containers.
+    #   - east_act2_north: the shadow birds and needle blights to the north.
+    # Until 0.9.18 the tab was one frame sized to the kills, and the
+    # containers around it went to an Interiors map of four surface zones,
+    # one of them drawn on the main map too. Every SCL_RuinsBattlefield_G
+    # container is surface ground over SCL_Main_A, not an interior.
     # Kar'niss + caravan are a triggered patrol-fight in this same
     # forest area; their cached coords are at quest-trigger spawn
     # points elsewhere on SCL but they're overridden up via
@@ -366,10 +376,24 @@ REGION_DEFINITIONS = {
         "level": "SCL_Main_A",
         "zones": [
             {
-                "title": "Cursed Forest",
+                "title": "Cursed Lands South",
                 "char_building": [None, "CursedForestTower", "WaterlocksKiln"],
                 "patch_building": ["", "CursedForestTower", "WaterlocksKiln"],
-                "cell": (0, 0, 1, 1),
+                "world_bbox_override": (-72.0, -130.0, 178.0, 80.0),
+                "world_bbox_filter": (-300.0, -300.0, 300.0, 78.0),
+            },
+        ],
+    },
+    "east_act2_north": {
+        "level": "SCL_Main_A",
+        "quest_panel": False,   # its quests stay on the tab's first map
+        "zones": [
+            {
+                "title": "Cursed Lands North",
+                "char_building": [None, "CursedForestTower", "WaterlocksKiln"],
+                "patch_building": ["", "CursedForestTower", "WaterlocksKiln"],
+                "world_bbox_override": (5.0, 72.0, 178.0, 198.0),
+                "world_bbox_filter": (-300.0, 78.0, 300.0, 400.0),
             },
         ],
     },
@@ -395,21 +419,29 @@ REGION_DEFINITIONS = {
                 "cell": (0, 0, 1, 2),
             },
             {
-                "title": "Town Basement",
+                # Was "Town Basement". Every container in it is a "Mason's
+                # Guild Basement" check, and apworld v0.7.1 moved its kills to
+                # the Reithwin's Mason's Guild child region, so no chars route
+                # here any more. Until 0.9.18 the frame was the bbox those
+                # kills last rendered with, and the rooms north of it were a
+                # "Mason's Guild Basement" zone on the Interiors map, overlapping
+                # this panel. The frame now takes both.
+                "title": "Mason's Guild Basement",
                 "char_building": [None],
                 "patch_building": [""],
-                "world_bbox_filter": (60, -800, 200, -700),
-                # apworld v0.7.1 moved this zone's kills to a child region, so no
-                # chars route here any more; the override is the bbox it last
-                # rendered with (as goblin_camp's Shattered Sanctum does).
-                "world_bbox_override": (90.2, -755.3, 121.8, -748.2),
+                "world_bbox_filter": (60, -800, 200, -650),
+                "world_bbox_override": (74.0, -775.0, 165.0, -662.0),
                 "cell": (1, 0, 1, 1),
             },
             {
+                # The frame takes the whole morgue: until 0.9.18 its south
+                # rooms were a "House of Healing Morgue" zone on the Interiors
+                # map, drawn on this panel too.
                 "title": "HoH Morgue",
                 "char_building": [None, "AcidPit"],
                 "patch_building": ["", "AcidPit"],
                 "world_bbox_filter": (0, -1000, 100, -900),
+                "world_bbox_override": (-15.0, -1030.0, 110.0, -920.0),
                 "cell": (1, 1, 1, 1),
             },
         ],
@@ -431,10 +463,14 @@ REGION_DEFINITIONS = {
                 "cell": (0, 0, 1, 1),
             },
             {
+                # The frame takes the prison dock to the north: until 0.9.18
+                # it was a "Moonrise Towers Prison" zone on the Interiors map,
+                # and the top of this panel drew it too.
                 "title": "Towers Dungeon",
                 "char_building": ["Dungeon"],
                 "patch_building": ["Dungeon", ""],
                 "world_bbox_filter": (500, -700, 700, -600),
+                "world_bbox_override": (488.0, -716.0, 658.0, -548.0),
                 "cell": (1, 0, 1, 1),
             },
         ],
@@ -574,11 +610,14 @@ ACT3_REGION_DEFINITIONS = {
                 "cell": (1, 0, 1, 1),
             },
             {
-                "title": 'Outskirts',  # 3 kills
+                # Was "Outskirts". Its containers are all "Open Hand Temple"
+                # checks; until 0.9.18 the temple's west rooms were a zone on
+                # the Interiors map, drawn at the left of this panel too.
+                "title": 'Open Hand Temple',  # 3 kills
                 "level": "BGO_Main_A",
                 "char_building": ["*"],
                 "patch_building": ["*"],
-                "world_bbox_override": (18.1, -1073.4, 108.1, -983.4),
+                "world_bbox_override": (-20.0, -1075.0, 110.0, -965.0),
                 "world_bbox_filter": (50.5, -1041.2, 75.7, -1015.7),
                 "cell": (1, 1, 1, 1),
             },
@@ -652,7 +691,9 @@ ACT3_REGION_DEFINITIONS = {
                 "level": "CTY_Main_A",
                 "char_building": ["*"],
                 "patch_building": ["*"],
-                "world_bbox_override": (-1316.3, 458.6, -1226.3, 548.6),
+                # Reaches west over the tribunal's west wing, which until
+                # 0.9.18 was a second "Murder Tribunal" on the Interiors map.
+                "world_bbox_override": (-1350.0, 435.0, -1226.0, 569.0),
                 "world_bbox_filter": (-1304.0, 491.0, -1238.5, 516.2),
                 "cell": (1, 0, 1, 1),
             },
@@ -795,7 +836,9 @@ ACT3_REGION_DEFINITIONS = {
                 "level": "CTY_Main_A",
                 "char_building": ["*"],
                 "patch_building": ["*"],
-                "world_bbox_override": (-1971.6, 907.4, -1881.6, 997.4),
+                # Reaches south over the chapel, which until 0.9.18 was a
+                # "UC Cazador Chapel" zone on the Interiors map.
+                "world_bbox_override": (-2005.0, 820.0, -1880.0, 999.0),
                 "world_bbox_filter": (-1953.1, 933.0, -1900.2, 971.9),
                 "cell": (1, 0, 1, 1),
             },
@@ -841,7 +884,10 @@ ACT3_REGION_DEFINITIONS = {
                 "level": "CTY_Main_A",
                 "char_building": ["*"],
                 "patch_building": ["*"],
-                "world_bbox_override": (-446.6, -1696.0, -322.1, -1606.0),
+                # Takes the three Sharran grottos around the kills. Until
+                # 0.9.18 they were zones on the Interiors map, while this map
+                # drew the same rooms.
+                "world_bbox_override": (-486.0, -1717.0, -278.0, -1572.0),
                 "world_bbox_filter": (-431.0, -1672.7, -337.8, -1629.3),
             },
         ],
@@ -872,22 +918,13 @@ ACT3_REGION_DEFINITIONS = {
                 "cell": (0, 0, 1, 2),
             },
             {
-                "title": 'Intellect Devourers',  # 22 kills
-                "level": "END_Main",
-                "char_building": ["*"],
-                "patch_building": ["*"],
-                "world_bbox_override": (-972.1, 3716.5, -882.1, 3806.5),
-                "world_bbox_filter": (-949.6, 3741.6, -904.6, 3781.4),
-                "cell": (1, 0, 1, 1),
-            },
-            {
                 "title": 'Arcanists',  # 5 kills
                 "level": "END_Main",
                 "char_building": ["*"],
                 "patch_building": ["*"],
                 "world_bbox_override": (5514.0, 434.1, 5604.0, 524.1),
                 "world_bbox_filter": (5538.9, 449.8, 5579.1, 508.3),
-                "cell": (2, 0, 1, 1),
+                "cell": (1, 0, 1, 1),
             },
             {
                 "title": 'Lower City Invasion',  # 6 kills
@@ -896,7 +933,7 @@ ACT3_REGION_DEFINITIONS = {
                 "patch_building": ["*"],
                 "world_bbox_override": (-314.0, -95.1, 241.1, 38.6),
                 "world_bbox_filter": (-209.7, -77.6, 136.8, 21.1),
-                "cell": (1, 1, 1, 1),
+                "cell": (1, 1, 2, 1),
             },
             {
                 "title": 'Netherbrain',  # 1 kills
@@ -905,7 +942,26 @@ ACT3_REGION_DEFINITIONS = {
                 "patch_building": ["*"],
                 "world_bbox_override": (170.0, 4214.0, 260.0, 4304.0),
                 "world_bbox_filter": (205.0, 4249.0, 225.0, 4269.0),
-                "cell": (2, 1, 1, 1),
+                "cell": (2, 0, 1, 1),
+            },
+        ],
+    },
+    # The Morphic Pool (BGO_MorphicPool_A containers, the intellect devourer
+    # fight), the Endgame tab's second sub-tab (generate_pack.MAP_SPLITS).
+    # Until 0.9.18 the devourers were a small panel on the Endgame map and the
+    # pool around them two "Netherbrain" zones on its Interiors map, one of
+    # them the same ground as the panel. Too tall for a panel: its own map.
+    "endgame_morphic_pool": {
+        "level": "END_Main",
+        "quest_panel": False,   # its quests stay on the tab's first map
+        "zones": [
+            {
+                "title": 'Morphic Pool',  # 22 kills
+                "level": "END_Main",
+                "char_building": ["*"],
+                "patch_building": ["*"],
+                "world_bbox_override": (-981.0, 3664.0, -873.0, 3844.0),
+                "world_bbox_filter": (-949.6, 3741.6, -904.6, 3781.4),
             },
         ],
     },

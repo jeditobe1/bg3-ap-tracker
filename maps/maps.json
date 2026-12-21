@@ -132,10 +132,10 @@
         "img": "images/maps/east_act2.png"
     },
     {
-        "name": "east_act2_interiors",
+        "name": "east_act2_north",
         "location_size": 16,
         "location_border_thickness": 2,
-        "img": "images/maps/east_act2_interiors.png"
+        "img": "images/maps/east_act2_north.png"
     },
     {
         "name": "west_act2",
@@ -160,12 +160,6 @@
         "location_size": 16,
         "location_border_thickness": 2,
         "img": "images/maps/moonrise.png"
-    },
-    {
-        "name": "moonrise_interiors",
-        "location_size": 16,
-        "location_border_thickness": 2,
-        "img": "images/maps/moonrise_interiors.png"
     },
     {
         "name": "shar_gauntlet",
@@ -264,12 +258,6 @@
         "img": "images/maps/cazador.png"
     },
     {
-        "name": "cazador_interiors",
-        "location_size": 16,
-        "location_border_thickness": 2,
-        "img": "images/maps/cazador_interiors.png"
-    },
-    {
         "name": "steel_watch_foundry",
         "location_size": 16,
         "location_border_thickness": 2,
@@ -300,10 +288,10 @@
         "img": "images/maps/endgame.png"
     },
     {
-        "name": "endgame_interiors",
+        "name": "endgame_morphic_pool",
         "location_size": 16,
         "location_border_thickness": 2,
-        "img": "images/maps/endgame_interiors.png"
+        "img": "images/maps/endgame_morphic_pool.png"
     },
     {
         "name": "act1_overworld",

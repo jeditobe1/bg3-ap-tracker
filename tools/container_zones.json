@@ -60,14 +60,6 @@
     492.0
    ]
   },
-  "house_of_grief": {
-   "House of Grief": [
-    -394.8,
-    -1715.1,
-    -361.9,
-    -1683.6
-   ]
-  },
   "house_of_hope": {
    "House of Hope": [
     -6561.4,
@@ -94,14 +86,6 @@
     -733.5,
     46.6,
     -694.8
-   ]
-  },
-  "lower_city_areas": {
-   "Murder Tribunal": [
-    -1279.4,
-    435.4,
-    -1238.9,
-    473.0
    ]
   },
   "lower_city_east": {
@@ -142,12 +126,6 @@
     -241.0,
     -92.8,
     -108.3
-   ],
-   "Towers Dungeon": [
-    489.8,
-    -713.6,
-    656.5,
-    -585.7
    ]
   },
   "shar_gauntlet": {
@@ -172,20 +150,6 @@
     461.5,
     -124.9,
     496.3
-   ]
-  },
-  "west_act2": {
-   "HoH Morgue": [
-    -13.2,
-    -1014.9,
-    104.5,
-    -954.5
-   ],
-   "Town Basement": [
-    74.4,
-    -773.3,
-    154.9,
-    -686.6
    ]
   },
   "wyrms_crossing": {
@@ -805,112 +769,6 @@
     }
    ]
   },
-  "east_act2_interiors": {
-   "level": "SCL_Main_A",
-   "auto_grid": true,
-   "zones": [
-    {
-     "title": "East Act 2",
-     "level": "SCL_Main_A",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
-      64.6,
-      -115.6,
-      182.2,
-      15.2
-     ],
-     "world_bbox_filter": [
-      73.6,
-      -106.5,
-      173.2,
-      6.1
-     ],
-     "source_tab": "east_act2",
-     "_containers": 51,
-     "_covered": 51
-    },
-    {
-     "title": "East Act 2 2",
-     "level": "SCL_Main_A",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
-      -77.4,
-      -132.6,
-      62.0,
-      -11.1
-     ],
-     "world_bbox_filter": [
-      -67.3,
-      -123.6,
-      51.9,
-      -20.1
-     ],
-     "source_tab": "east_act2",
-     "_containers": 51,
-     "_covered": 51
-    },
-    {
-     "title": "East Act 2 3",
-     "level": "SCL_Main_A",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
-      8.9,
-      132.6,
-      153.2,
-      200.8
-     ],
-     "world_bbox_filter": [
-      19.5,
-      141.6,
-      142.5,
-      191.8
-     ],
-     "source_tab": "east_act2",
-     "_containers": 23,
-     "_covered": 23
-    },
-    {
-     "title": "East Act 2 4",
-     "level": "SCL_Main_A",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
-      90.1,
-      45.3,
-      156.3,
-      119.5
-     ],
-     "world_bbox_filter": [
-      99.1,
-      54.3,
-      147.3,
-      110.5
-     ],
-     "source_tab": "east_act2",
-     "_containers": 7,
-     "_covered": 7
-    }
-   ]
-  },
   "west_act2_interiors": {
    "level": "SCL_Main_A",
    "auto_grid": true,
@@ -941,56 +799,6 @@
      "_covered": 57
     },
     {
-     "title": "House of Healing Morgue",
-     "level": "SCL_Main_A",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
-      28.5,
-      -1027.0,
-      107.2,
-      -985.6
-     ],
-     "world_bbox_filter": [
-      37.5,
-      -1018.0,
-      98.2,
-      -994.6
-     ],
-     "source_tab": "west_act2",
-     "_containers": 28,
-     "_covered": 28
-    },
-    {
-     "title": "Mason's Guild Basement",
-     "level": "SCL_Main_A",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
-      87.8,
-      -714.3,
-      162.2,
-      -664.7
-     ],
-     "world_bbox_filter": [
-      96.8,
-      -705.3,
-      153.2,
-      -673.7
-     ],
-     "source_tab": "west_act2",
-     "_containers": 21,
-     "_covered": 21
-    },
-    {
      "title": "Reithwin Town Shrine",
      "level": "SCL_Main_A",
      "char_building": [
@@ -1017,66 +825,10 @@
     }
    ]
   },
-  "moonrise_interiors": {
-   "level": "SCL_Main_A",
-   "auto_grid": true,
-   "zones": [
-    {
-     "title": "Moonrise Towers Prison",
-     "level": "SCL_Main_A",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
-      551.0,
-      -614.5,
-      617.1,
-      -551.9
-     ],
-     "world_bbox_filter": [
-      560.0,
-      -605.5,
-      608.1,
-      -560.9
-     ],
-     "source_tab": "moonrise",
-     "_containers": 23,
-     "_covered": 23
-    }
-   ]
-  },
   "rivington_interiors": {
    "level": "BGO_Main_A",
    "auto_grid": true,
    "zones": [
-    {
-     "title": "Open Hand Temple",
-     "level": "BGO_Main_A",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
-      -17.5,
-      -1041.9,
-      32.6,
-      -966.7
-     ],
-     "world_bbox_filter": [
-      -8.5,
-      -1032.9,
-      23.6,
-      -975.7
-     ],
-     "source_tab": "rivington",
-     "_containers": 40,
-     "_covered": 40
-    },
     {
      "title": "Smugglers Cave Basement",
      "level": "BGO_Main_A",
@@ -1924,31 +1676,6 @@
       "*"
      ],
      "world_bbox_override": [
-      -1346.4,
-      484.6,
-      -1301.7,
-      564.6
-     ],
-     "world_bbox_filter": [
-      -1337.4,
-      493.6,
-      -1310.7,
-      555.6
-     ],
-     "source_tab": "lower_city_east",
-     "_containers": 10,
-     "_covered": 10
-    },
-    {
-     "title": "Murder Tribunal 2",
-     "level": "CTY_Main_A",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
       43.8,
       957.6,
       124.7,
@@ -2022,116 +1749,10 @@
     }
    ]
   },
-  "cazador_interiors": {
-   "level": "CTY_Main_A",
-   "auto_grid": true,
-   "zones": [
-    {
-     "title": "UC Cazador Chapel",
-     "level": "CTY_Main_A",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
-      -2002.9,
-      822.1,
-      -1908.7,
-      902.0
-     ],
-     "world_bbox_filter": [
-      -1993.9,
-      831.1,
-      -1917.7,
-      893.0
-     ],
-     "source_tab": "cazador",
-     "_containers": 28,
-     "_covered": 28
-    }
-   ]
-  },
   "house_of_grief_interiors": {
    "level": "CTY_Main_A",
    "auto_grid": true,
    "zones": [
-    {
-     "title": "Sharran Grotto",
-     "level": "CTY_Main_A",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
-      -350.7,
-      -1625.5,
-      -279.7,
-      -1576.2
-     ],
-     "world_bbox_filter": [
-      -341.7,
-      -1616.5,
-      -288.7,
-      -1585.2
-     ],
-     "source_tab": "house_of_grief",
-     "_containers": 19,
-     "_covered": 19
-    },
-    {
-     "title": "Sharran Grotto 2",
-     "level": "CTY_Main_A",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
-      -484.0,
-      -1689.5,
-      -433.2,
-      -1623.1
-     ],
-     "world_bbox_filter": [
-      -475.0,
-      -1680.5,
-      -442.2,
-      -1632.1
-     ],
-     "source_tab": "house_of_grief",
-     "_containers": 17,
-     "_covered": 17
-    },
-    {
-     "title": "Sharran Grotto 3",
-     "level": "CTY_Main_A",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
-      -422.1,
-      -1619.7,
-      -381.2,
-      -1574.4
-     ],
-     "world_bbox_filter": [
-      -413.1,
-      -1610.7,
-      -390.2,
-      -1583.4
-     ],
-     "source_tab": "house_of_grief",
-     "_containers": 13,
-     "_covered": 13
-    },
     {
      "title": "House of Grief",
      "level": "CTY_Main_A",
@@ -2156,62 +1777,6 @@
      "source_tab": "house_of_grief",
      "_containers": 4,
      "_covered": 4
-    }
-   ]
-  },
-  "endgame_interiors": {
-   "level": "END_Main",
-   "auto_grid": true,
-   "zones": [
-    {
-     "title": "Netherbrain",
-     "level": "END_Main",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
-      -979.3,
-      3666.3,
-      -875.0,
-      3731.3
-     ],
-     "world_bbox_filter": [
-      -970.3,
-      3675.3,
-      -884.0,
-      3722.3
-     ],
-     "source_tab": "endgame",
-     "_containers": 20,
-     "_covered": 20
-    },
-    {
-     "title": "Netherbrain 2",
-     "level": "END_Main",
-     "char_building": [
-      "*"
-     ],
-     "patch_building": [
-      "*"
-     ],
-     "world_bbox_override": [
-      -925.0,
-      3797.8,
-      -880.5,
-      3841.6
-     ],
-     "world_bbox_filter": [
-      -916.0,
-      3806.8,
-      -889.5,
-      3832.6
-     ],
-     "source_tab": "endgame",
-     "_containers": 16,
-     "_covered": 16
     }
    ]
   }

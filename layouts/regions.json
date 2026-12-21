@@ -300,7 +300,7 @@
                                 "type": "tabbed",
                                 "tabs": [
                                     {
-                                        "title": "Shadow-Cursed Lands (East)",
+                                        "title": "Cursed Lands South",
                                         "content": {
                                             "type": "map",
                                             "maps": [
@@ -309,11 +309,11 @@
                                         }
                                     },
                                     {
-                                        "title": "Shadow-Cursed Lands (East) Interiors",
+                                        "title": "Cursed Lands North",
                                         "content": {
                                             "type": "map",
                                             "maps": [
-                                                "east_act2_interiors"
+                                                "east_act2_north"
                                             ]
                                         }
                                     }
@@ -358,26 +358,9 @@
                         {
                             "title": "Moonrise Towers",
                             "content": {
-                                "type": "tabbed",
-                                "tabs": [
-                                    {
-                                        "title": "Moonrise Towers",
-                                        "content": {
-                                            "type": "map",
-                                            "maps": [
-                                                "moonrise"
-                                            ]
-                                        }
-                                    },
-                                    {
-                                        "title": "Moonrise Towers Interiors",
-                                        "content": {
-                                            "type": "map",
-                                            "maps": [
-                                                "moonrise_interiors"
-                                            ]
-                                        }
-                                    }
+                                "type": "map",
+                                "maps": [
+                                    "moonrise"
                                 ]
                             }
                         },
@@ -568,26 +551,9 @@
                         {
                             "title": "Cazador's Palace",
                             "content": {
-                                "type": "tabbed",
-                                "tabs": [
-                                    {
-                                        "title": "Cazador's Palace",
-                                        "content": {
-                                            "type": "map",
-                                            "maps": [
-                                                "cazador"
-                                            ]
-                                        }
-                                    },
-                                    {
-                                        "title": "Cazador's Palace Interiors",
-                                        "content": {
-                                            "type": "map",
-                                            "maps": [
-                                                "cazador_interiors"
-                                            ]
-                                        }
-                                    }
+                                "type": "map",
+                                "maps": [
+                                    "cazador"
                                 ]
                             }
                         },
@@ -650,11 +616,11 @@
                                         }
                                     },
                                     {
-                                        "title": "Endgame Interiors",
+                                        "title": "Morphic Pool",
                                         "content": {
                                             "type": "map",
                                             "maps": [
-                                                "endgame_interiors"
+                                                "endgame_morphic_pool"
                                             ]
                                         }
                                     }

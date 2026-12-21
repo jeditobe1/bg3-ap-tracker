@@ -12,7 +12,7 @@ Containersanity's 10,575 container checks are tracked as clustered map pins — 
 
 Also works as the [Universal Tracker](https://github.com/FarisTheAncient/Archipelago/tree/tracker) map tab — UT prompts for the pack zip the first time it loads a BG3 slot.
 
-Region maps render real BG3 worldmap textures composited from the game atlas. Each region has its own map with kill pins projected from in-world NPC positions, plus per-act overworld maps with one pin per area: every zone of a region's maps, its Interiors included (the Druid Grove alone has the grove, the gate, the sanctum and its interior islands). An area on the surface is pinned where its checks are; a cellar or cave stored off the surface sits beside its region's pin. Multi-zone regions (Goblin Camp, Grymforge, Blighted Village, Creche, Nautiloid, Last Light Inn, Moonrise Towers, West Act 2) are split into named sub-cells (e.g. Reithwin Town vs Town Basement vs HoH Morgue). Rosymorn Monastery has two sub-tabs instead: the Mountain Pass cliff trail first, then the monastery itself.
+Region maps render real BG3 worldmap textures composited from the game atlas. Each region has its own map with kill pins projected from in-world NPC positions, plus per-act overworld maps with one pin per area: every zone of a region's maps, its Interiors included (the Druid Grove alone has the grove, the gate, the sanctum and its interior islands). An area on the surface is pinned where its checks are; a cellar or cave stored off the surface sits beside its region's pin. Multi-zone regions (Goblin Camp, Grymforge, Blighted Village, Creche, Nautiloid, Last Light Inn, Moonrise Towers, West Act 2) are split into named sub-cells (e.g. Reithwin Town vs Mason's Guild Basement vs HoH Morgue). Areas too big for one map have two sub-tabs instead: Rosymorn Monastery (the Mountain Pass cliff trail first, then the monastery itself), Shadow-Cursed Lands (East) (Cursed Lands South, then North) and Endgame (then the Morphic Pool).
 
 ## Compatibility
 
@@ -105,7 +105,7 @@ Cellars, basements and other sub-levels sit far from their area on the game's ma
 ## Known limitations / planned work
 
 - **A few sub-cells render dim** — some regions with sparse Granite virtual-texture coverage in the source game (e.g. cliff-trail strips) composite to a darker backdrop. The pins still place correctly.
-- **Region display names are first-pass** — some sub-cell labels (e.g. "Town Basement", "HoH Morgue") are working names; a maintainer naming pass is planned.
+- **Region display names are first-pass** — some sub-cell labels (e.g. "HoH Morgue", "Cursed Lands North") are working names; a maintainer naming pass is planned.
 - **PopTracker tabs are not visibility-aware** — when a goal hides a region's contents, the tab itself stays visible (just empty). PopTracker doesn't support hiding tabs at runtime per Lua state.
 - **Five Act 3 bosses are placed approximately** — Gortash, Orin, Raphael, Cazador and Korrilla are global characters the game stores once, at a holding spot in an Act 1 or Act 2 level, and moves in by script, so there is no real Act 3 position to read. Each is pinned at the centre of the encounter it belongs to (Wyrm's Rock, the Temple of Bhaal, the House of Hope, Cazador's ritual room).
 - **Lower City Central's small zone renders black** — the game has no minimap art at that spot. Its five pins are still placed and clickable.

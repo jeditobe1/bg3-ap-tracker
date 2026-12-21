@@ -123,6 +123,9 @@ MAP_SPLITS: dict[str, tuple[str, str]] = {
     # The cliffs come first on the way in, so they keep the tab's own map and
     # the monastery is the second sub-tab (render_multi_zone_map.py).
     "monastery": ("monastery_grounds", "Rosymorn Monastery Grounds"),
+    # Too tall for one map at a readable scale: split north and south.
+    "east_act2": ("east_act2_north", "Cursed Lands North"),
+    "endgame": ("endgame_morphic_pool", "Morphic Pool"),
 }
 # Sub-tab titles that differ from the map's display name. The monastery's
 # second sub-tab shares the area's title, so the follow-tab option's
@@ -132,7 +135,8 @@ SPLIT_TAB_TITLES: dict[str, str] = {"monastery_grounds": "Rosymorn Monastery"}
 # Checks pinned on that map then name it as their sub-tab, so follow-tab
 # opens it after the area (which would otherwise bring the split map forward:
 # see SPLIT_TAB_TITLES).
-FIRST_SUBTAB_TITLES: dict[str, str] = {"monastery": "Mountain Pass"}
+FIRST_SUBTAB_TITLES: dict[str, str] = {"monastery": "Mountain Pass",
+                                      "east_act2": "Cursed Lands South"}
 # KILL_HOST_MAPS: kills that sit outside every zone of their own tab are drawn
 # on this other tab's map. They stay in their own region's location group (same
 # rules, same visibility); follow-tab opens the host tab. The Gith raiders on the
