@@ -295,11 +295,101 @@ local function follow_tab_to_location(location_id)
     if sub then Tracker:UiHint("ActivateTab", sub) end
 end
 
+-- Hint highlighting: a hinted check in this world glows on its map pin and
+-- list entry, coloured by the hint's status (priority, unspecified, no
+-- priority, avoid). The server keeps this slot's hints in data storage under
+-- "_read_hints_<team>_<slot>". Section.Highlight needs PopTracker 0.32+;
+-- older versions skip all of this.
+local HINT_STATUS_TO_HIGHLIGHT = {}
+if Highlight then
+    HINT_STATUS_TO_HIGHLIGHT = {
+        [0]  = Highlight.Unspecified,
+        [10] = Highlight.NoPriority,
+        [20] = Highlight.Avoid,
+        [30] = Highlight.Priority,
+        [40] = Highlight.None,  -- found
+    }
+end
+-- When one count line folds several hinted checks, the strongest wins.
+local HIGHLIGHT_RANK = {}
+if Highlight then
+    HIGHLIGHT_RANK = {
+        [Highlight.None] = 0, [Highlight.Avoid] = 1, [Highlight.NoPriority] = 2,
+        [Highlight.Unspecified] = 3, [Highlight.Priority] = 4,
+    }
+end
+local HINT_HIGHLIGHT = {}  -- location id -> Highlight value, from the last hint list
+local HIGHLIGHTED = {}     -- section codes we have set, so a refresh can reset them
+
+local function hints_key()
+    return string.format("_read_hints_%s_%s",
+        tostring(Archipelago.TeamNumber), tostring(Archipelago.PlayerNumber))
+end
+
+local function set_highlight(code, value)
+    local s = Tracker:FindObjectForCode(code)
+    if s and s.Highlight ~= nil then
+        s.Highlight = value
+        HIGHLIGHTED[code] = true
+    end
+end
+
+local function apply_hint_highlights()
+    if not Highlight then return end
+    for code in pairs(HIGHLIGHTED) do
+        local s = Tracker:FindObjectForCode(code)
+        if s then s.Highlight = Highlight.None end
+    end
+    HIGHLIGHTED = {}
+    local checked = {}
+    if Archipelago.CheckedLocations then
+        for _, lid in ipairs(Archipelago.CheckedLocations) do checked[lid] = true end
+    end
+    local aggregate_best = {}
+    for lid, hl in pairs(HINT_HIGHLIGHT) do
+        if not checked[lid] and hl ~= Highlight.None then
+            local code = AP_LOCATION_ID_TO_SECTION[lid]
+            if code then set_highlight(code, hl) end
+            local agg = AP_LOCATION_ID_TO_AGGREGATE and AP_LOCATION_ID_TO_AGGREGATE[lid]
+            if agg then
+                local cur = aggregate_best[agg]
+                if not cur or HIGHLIGHT_RANK[hl] > HIGHLIGHT_RANK[cur] then
+                    aggregate_best[agg] = hl
+                end
+            end
+        end
+    end
+    for agg, hl in pairs(aggregate_best) do set_highlight(agg, hl) end
+end
+
+local function on_hints(key, hints)
+    if key ~= hints_key() or not Highlight then return end
+    HINT_HIGHLIGHT = {}
+    for _, hint in ipairs(hints or {}) do
+        -- Only hints whose location is in this world (we are the finder).
+        if hint.finding_player == Archipelago.PlayerNumber then
+            local hl = HINT_STATUS_TO_HIGHLIGHT[hint.status]
+            if hl == nil then
+                -- Servers older than hint status only send "found".
+                hl = hint.found and Highlight.None or Highlight.Unspecified
+            end
+            HINT_HIGHLIGHT[hint.location] = hl
+        end
+    end
+    apply_hint_highlights()
+end
+
 local function on_clear_inner(slot_data)
     SLOT_DATA = slot_data or {}
     reset_all_items()
     local cleared = reconcile_sections()
     apply_status_badges()
+    HINT_HIGHLIGHT = {}
+    apply_hint_highlights()
+    if Highlight and Archipelago.PlayerNumber and Archipelago.PlayerNumber > 0 then
+        Archipelago:SetNotify({hints_key()})
+        Archipelago:Get({hints_key()})
+    end
     -- Suppress tab-following while the connect backlog replays. If frame handlers
     -- aren't available (older PopTracker), leave it at 0 so the feature still works.
     if ScriptHost.AddOnFrameHandler then TAB_FOLLOW_SETTLE = 2.0 end
@@ -337,6 +427,11 @@ end
 local function on_location(location_id, location_name)
     mark_location_cleared(location_id)
     follow_tab_to_location(location_id)
+    -- A checked location stops glowing (and its count line drops it).
+    if HINT_HIGHLIGHT[location_id] ~= nil and Highlight then
+        HINT_HIGHLIGHT[location_id] = Highlight.None
+        apply_hint_highlights()
+    end
 end
 
 -- Locking: when AP is connected the slot's goal/killsanity/questsanity are
@@ -357,6 +452,8 @@ end
 Archipelago:AddClearHandler("bg3_clear", on_clear)
 Archipelago:AddItemHandler("bg3_items", on_item)
 Archipelago:AddLocationHandler("bg3_loc", on_location)
+Archipelago:AddRetrievedHandler("bg3_hints_get", on_hints)
+Archipelago:AddSetReplyHandler("bg3_hints_set", on_hints)
 ScriptHost:AddWatchForCode("bg3_lock_goal",             "goal",             lock_setting_if_ap)
 ScriptHost:AddWatchForCode("bg3_lock_killsanity",       "killsanity",       lock_setting_if_ap)
 ScriptHost:AddWatchForCode("bg3_lock_questsanity",      "questsanity",      lock_setting_if_ap)

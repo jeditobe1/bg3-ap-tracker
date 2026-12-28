@@ -45,6 +45,8 @@ On connect the pack:
 - Bulk-marks every location in `Archipelago.CheckedLocations` as cleared.
 - Prints a one-line summary to the console.
 
+**Hint highlighting**: hinted checks in your world glow on their map pins and list entries, coloured by the hint's status: gold for priority, white for unspecified, blue for no priority, red for avoid. The glow clears when the check is found or the hint is marked found. An overview count line glows with the strongest hint among the checks it counts. A pin on an area's Interiors sub-tab glows only on that sub-tab. Needs PopTracker 0.32 or newer.
+
 ## What's tracked
 
 **Randomizer Options** (PopTracker gear-icon → "Randomizer Options" popup):
